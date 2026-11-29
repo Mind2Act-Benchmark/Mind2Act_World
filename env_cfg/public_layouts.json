@@ -2404,7 +2404,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-000",
       "seed": 100000,
-      "spec_sha256": "40d1f863b710261cc4fc550ba366e8413cb32344faa2bcbf5769295874f5026d",
+      "spec_sha256": "b97aed15318f86e4eb022293c446d7e091222573b4fc5ee37505a4d376e30af6",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2412,7 +2412,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-006",
       "seed": 100006,
-      "spec_sha256": "d5ced1692b8448dfda6f86ecc9df7f651fa898034ddc59162840b50fb7d8a5f4",
+      "spec_sha256": "2be75d6773cce7d9d25f65409454ffd15d3efbf3e561dd7f22f52aef0a85b92f",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2420,7 +2420,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-011",
       "seed": 100011,
-      "spec_sha256": "71e723c5abfed1710bcbd87828bbd8ab49d86260a6949c9e2953aca9e9fea061",
+      "spec_sha256": "600fceae0f3e871aaf694db8758fa5185092afd2d8438c8e96f11a01b14868c1",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2428,7 +2428,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-013",
       "seed": 100013,
-      "spec_sha256": "723f0212c3f499900986f3d69ae2175f7030eba3ea8f4ad370999ab4d87136fc",
+      "spec_sha256": "246f7aca5bcb681baf9e3d13d7a0f8290eb08d2b7b91917b9ff673d4beee21e2",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2436,7 +2436,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-016",
       "seed": 100016,
-      "spec_sha256": "89c72511e5a0a98f99d1fa5d6d66bec73c30854772fd3aaef61be96f811359cf",
+      "spec_sha256": "93cb19d634c6c7a23e6abf79e8dff3b69405e4793078d9f3592be0065fbb11cc",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2444,7 +2444,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-017",
       "seed": 100017,
-      "spec_sha256": "719fbf1e6d1b89cca3d7d6459be7d6d1e56182d8574b36532834a14740c969e1",
+      "spec_sha256": "04279aa0115e4fa45b76119f665832322b40f428f7662c15d5c0602f0a03903a",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2452,7 +2452,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-018",
       "seed": 100018,
-      "spec_sha256": "6aea4b16f9e5046d3c387a655bdb7b58def2324cda2a20e3aa1400a7fdc24bd5",
+      "spec_sha256": "d7f23f0a9e5a69fb96e5bd9c004f2b644ff4cfa4863b209f32cc9448518f913c",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2460,7 +2460,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-022",
       "seed": 100022,
-      "spec_sha256": "f92f93d60c4dcfdd9c8ae835bb16e18de6353992fabc801126a3467847221779",
+      "spec_sha256": "bf2f18c34596a0609cad7b008d4422b1e0dbd700408cd1525ec6bb9625ee38ab",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2468,7 +2468,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-027",
       "seed": 100027,
-      "spec_sha256": "c911f0a41081ddc8e3b4520d54b2557f91826cecd1ecbc27d0c879d3d35cf8a8",
+      "spec_sha256": "bc4673db9458f6635887344e7e691d990c5ad86eb281c31825a5c554cbb7b1e0",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2476,7 +2476,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-032",
       "seed": 100032,
-      "spec_sha256": "49a7312fd81a4da73bd25fbcdae1c49e28a16c1215fadb35b4ea7ba99b9c0753",
+      "spec_sha256": "9599ee967b7aacab550df12607bf48dab5c6fef587334c89f3d0e7e54a81ba2c",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2484,7 +2484,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-035",
       "seed": 100035,
-      "spec_sha256": "2fd68043a16461dc84d2b809ae789690841121f995102485ae9ac4d437bfc9e9",
+      "spec_sha256": "ba4c594e538601108fa1a6e72dea6e30c9cc6f0d4a82bc86f7e26305ca163d55",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2492,7 +2492,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-041",
       "seed": 100041,
-      "spec_sha256": "4191fdb930806215d5a0e6667acb68e22aa0fb4c103fb21e7f06e28e7b366d7d",
+      "spec_sha256": "c27ba479a47294e7e223b8702102cafe41419c4a86349f2bfaf95fa04f2e0edf",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2500,7 +2500,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-042",
       "seed": 100042,
-      "spec_sha256": "1957c30530e58d5a7c8edf099624960e193d0ba798ff820f569278d902ecb891",
+      "spec_sha256": "2ac1c94fa34fbdd009e3e4bd2b7cd68516b7dcf0cf6528689bb1bd5f3bc1a318",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2508,7 +2508,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-045",
       "seed": 100045,
-      "spec_sha256": "03c16c4fbac4432a8987d78b58401fdb6323b479a98f0176fd0cd20995d7bd04",
+      "spec_sha256": "ffc8cf89de08746f6326cca4367cd8206be444f2fc246097193dc3acea56571e",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2516,7 +2516,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-047",
       "seed": 100047,
-      "spec_sha256": "594c2f2d0ba9de008d4fcca2044176679f12a2b10956e9b6899a399038c7dc38",
+      "spec_sha256": "8ce2accf7bd341f385f349000d661b7a8f91e4f6e3ee31a9f9c1546f5c9390e0",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2524,7 +2524,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-048",
       "seed": 100048,
-      "spec_sha256": "270dab7b5f9155601449892395ac364d79be950c03778c33302a69f622bde219",
+      "spec_sha256": "3bf48290b6a33cf938a126e6fe8776627b8adee5ec6569e299409ca92f6f8a1e",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2532,7 +2532,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-049",
       "seed": 100049,
-      "spec_sha256": "d3d5c114e767e150ca575dbe4e555e772b9cebcc9fcce49ff424b593eae0720e",
+      "spec_sha256": "129956cc9abc580a61da2b40542f008ad7e8a2df6c7b7d61b02c2d6aebe13a50",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2540,7 +2540,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-supplement-v1-000",
       "seed": 610000,
-      "spec_sha256": "3e304f4af90a75b0ca500907eef9da256394b926df47770abe8b091fbd1b5d75",
+      "spec_sha256": "c4db239b73e36a6b7bfb21bfd6db1e0445a0c5731e67e89a37a4aadb73926621",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2548,7 +2548,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-supplement-v1-005",
       "seed": 610005,
-      "spec_sha256": "57cae565da61d1b8e4278be8069ed63598cec03789838649dd7b0cad0e376902",
+      "spec_sha256": "f50df7a695464e786d383e42ef4485008071f0c72250f25123d24ee3b742fc73",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2556,7 +2556,7 @@
       "difficulty": "easy",
       "instance_id": "cp06-easy-train-supplement-v1-006",
       "seed": 610006,
-      "spec_sha256": "6b112b309874c0aa6a2a524a0f31338c6573096d2cb57998bc0850812bc71b52",
+      "spec_sha256": "7a6ccae3f17c1f0d50516d6512588489fa9983e2de93e26900ccdf26c2a02411",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2564,7 +2564,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-007",
       "seed": 300007,
-      "spec_sha256": "19a395e31f6000638c151d3b143a2c1888058cdef767109bd41d32ace2e803df",
+      "spec_sha256": "eb0dcaf8009c9146fc04a7d74d87127ff8c41c24038e01e6212614d147fb2c15",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2572,7 +2572,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-008",
       "seed": 300008,
-      "spec_sha256": "bafa79bb0c019a62ed64452d8464b4a5d9565aa68fb9327010bb2a0fff7761a5",
+      "spec_sha256": "fec934c4485c4ef2a15e2a16d83855506a150928b053b8bc10c9dc51f9091a14",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2580,7 +2580,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-012",
       "seed": 300012,
-      "spec_sha256": "d19946da6e37e3d13e6f0468fedcc6bf218ef16001c10eb4c28d56cd1305cace",
+      "spec_sha256": "61654c8a856a8310998480cc2f6050ddbd966969eed2158e8b73dd429ea027cd",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2588,7 +2588,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-013",
       "seed": 300013,
-      "spec_sha256": "d70dba0a1d1051eca74ed30128b4596d525210be320e6af6cf88e0e17a21e830",
+      "spec_sha256": "828d417cc019924e94a365bf0e4590fbb6abdb7494609e02862424c166ac43a6",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2596,7 +2596,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-014",
       "seed": 300014,
-      "spec_sha256": "d3f76e8bc2ad92c8c040a8ed5a2556d14695c15cb4c2c01285d78acf66d69f03",
+      "spec_sha256": "239524c7f62f7ede1d98cf4519fc0b283ee3767c96035fa058c65675cefe0ae7",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2604,7 +2604,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-016",
       "seed": 300016,
-      "spec_sha256": "5cee16f5446fccbdf77e0de4264fc4416ab311adb4ff70eddbc939d697f7a213",
+      "spec_sha256": "bff18eee455d3932e1a92cd8f8574b1560c73303f0477530e4c960811f5ecd2a",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2612,7 +2612,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-018",
       "seed": 300018,
-      "spec_sha256": "c64435889112fec3fb65da83190c13b90c7d66979a5f6d4b95bc95b695251727",
+      "spec_sha256": "02a6b1ed7318ba9cdd5c5c7ac42866f0bd84a8a956928e62fb371a0aa1e5fb95",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2620,7 +2620,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-020",
       "seed": 300020,
-      "spec_sha256": "bc8fead76c8e6f0edd12e7bc2dfcfac3f53e91ec78942239051e983071b2eeef",
+      "spec_sha256": "07e47e19f6b190fae1ebeaad7c82a0ff6c164afaf8fe0de4e930bb2dfb05cc8b",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2628,7 +2628,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-021",
       "seed": 300021,
-      "spec_sha256": "8d6bdc9bb9cc877f10b7c0ffebaeccde1106599a7532aed72deeb934ae09606b",
+      "spec_sha256": "beb6c58abf3c1c9c031c486ae0401e488b38a5a531a5b5cdefae9a5933cae35c",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2636,7 +2636,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-023",
       "seed": 300023,
-      "spec_sha256": "83b85d6317b3da117fe198a0099d2a913e4b28235a1883dfb2e14fb67d727e20",
+      "spec_sha256": "90c2a48216c9d4a6ce3c512aa203ba17e9cab53d6bbb01b51869966e1769124b",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2644,7 +2644,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-025",
       "seed": 300025,
-      "spec_sha256": "c612d09bb932e0117b3d058258059b9514d4dfa3fb9577b6fa257aa4a24ff39e",
+      "spec_sha256": "f595df3c0edaaca39990d4a9deeb6a73ed1358aafcb7fc8a20a57bf2ae82f9c4",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2652,7 +2652,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-027",
       "seed": 300027,
-      "spec_sha256": "6077001af702856ec53b1989a75e5c7e5eb542cf2449cde25746fdfc4ef87c5f",
+      "spec_sha256": "6ee8fdebad87cfb5f3a2773d4a29ee40f9ff4626564a495c5725b2e67daafa54",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2660,7 +2660,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-030",
       "seed": 300030,
-      "spec_sha256": "394158304516239929b5242a885d497d2f6b7da349b003d2613e83eea5095f3c",
+      "spec_sha256": "255c1bb9ce6f54cdc6e3f229c2196cbcc00a6cf6e52169322021cd0a700af90f",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2668,7 +2668,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-034",
       "seed": 300034,
-      "spec_sha256": "e15f26e037ff17caab5934ddc158563763b247a83425dea8337694ccdec84adb",
+      "spec_sha256": "242d5bbfb9424643c882c764a84b157f7ca96f669b68cfba90736e64888d4847",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2676,7 +2676,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-035",
       "seed": 300035,
-      "spec_sha256": "cf2af8ffa1110cb819f18c507b2d4d941c30729f61367d78c22e81a969b87db3",
+      "spec_sha256": "4171562830ca2feecac89f03dcac3810c800b2eeb0c40188ede5ee05105de898",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2684,7 +2684,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-036",
       "seed": 300036,
-      "spec_sha256": "f0848030f4977ea868494c95d2b841f0af2538f76ad7e5eb4c4cb2b0db86d606",
+      "spec_sha256": "9342003a699283ddc40d73936279e75f2e2ef101f88de037ae91e68e632239bc",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2692,7 +2692,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-037",
       "seed": 300037,
-      "spec_sha256": "c23aaff8e781e37cfb190a4889920b926b1eaca606ae8dfc01786949ea5ca591",
+      "spec_sha256": "3990983a9f3ab64133048392ec3f2342f12d4489736a1f1a1dfb21d85320748e",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2700,7 +2700,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-041",
       "seed": 300041,
-      "spec_sha256": "201a4abc0b30b33b4630b9dddf9fdd8efb81756923f1d19a6d926a95481433d9",
+      "spec_sha256": "e25481cd6903276abc781914e3108bb45da48a6047e3270f51867019066d90db",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2708,7 +2708,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-047",
       "seed": 300047,
-      "spec_sha256": "536c4a7a93d90c736db0fe683c59929bb9b63dea52b1688242247a14c13d85db",
+      "spec_sha256": "f52386f5226b565ede5cf25e25496cc815860def1c4e8799b041dcbaf06b972e",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2716,7 +2716,7 @@
       "difficulty": "hard",
       "instance_id": "cp06-hard-train-supplement-v1-000",
       "seed": 630000,
-      "spec_sha256": "e2b3fd86835927e2f5d423b1e3565c82b667d1e441e4fb5b7e7366587abe8f09",
+      "spec_sha256": "662af152420fae7db65167c8f71fa036333333c50e0d22474b827c9899387d18",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2724,7 +2724,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-003",
       "seed": 200003,
-      "spec_sha256": "041141b429bccef7589b6a9a328f670b7d9a8545c17bbcda9e2a5325567ca4fb",
+      "spec_sha256": "6b995e3028d758e2d5a2ac8fda559b769b759b2a78ae414650bf7fa6b60efac0",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2732,7 +2732,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-011",
       "seed": 200011,
-      "spec_sha256": "f6770846253da0c6e84d659e27e8c1d344431def7fce65764eb96f4920a4f891",
+      "spec_sha256": "9130cbb76f77cecf145851487e7620471cd1b3d7dd5f56804fa23fe45296976e",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2740,7 +2740,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-013",
       "seed": 200013,
-      "spec_sha256": "ab7d351e6a1506ad2e9fd72d0aee3619f3dda506fefef91d503929af9bacbcff",
+      "spec_sha256": "5ad10e3936d25350f7b9150e56803fb558c7d15d4c47d27d5224f802bd1192a2",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2748,7 +2748,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-014",
       "seed": 200014,
-      "spec_sha256": "2c933127432dda942a2198028f37b2a69e71635eb5dce77e984a14edbb78f493",
+      "spec_sha256": "fdbf31a7df4d6c15d2de729963b51361043eb228098cae184ebb4070e42692f0",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2756,7 +2756,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-017",
       "seed": 200017,
-      "spec_sha256": "933a61ceb1766b48c856c4c140538f408d3721ffbd437a040b9c542d6f8c7c8b",
+      "spec_sha256": "9e7ab2465324bacc174cd70f13c607991ebbecc0ad56aa5770a0bba4a89fbae8",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2764,7 +2764,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-019",
       "seed": 200019,
-      "spec_sha256": "cbb2733427c7a6129e3a399d80d9e7bae1c3846b9781c64a631e4837785be6ad",
+      "spec_sha256": "0b6797394f38b8cadc40fefa4dafbac6eccb8f5b6cc3f3ca74a67215d98592ec",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2772,7 +2772,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-022",
       "seed": 200022,
-      "spec_sha256": "19a1c8a44fb5084ed69e067b0bac4ae6376c7d8afd3dd018a1bb7de8278cc987",
+      "spec_sha256": "8efb4133b997f11b4a507af7bc606bcec92d438698bd08409f8d6ca05b306438",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2780,7 +2780,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-024",
       "seed": 200024,
-      "spec_sha256": "564a3c608c95d75bfdf724bd1c77aa11d1ab425f3dcb96b4674db47a8e519d52",
+      "spec_sha256": "90dad90f952ea2cf37b1c5e21a36c45c4e17b656177dddc80c2ccb5701d5c1c5",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2788,7 +2788,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-026",
       "seed": 200026,
-      "spec_sha256": "61a6191c6bf6341cf30698a9fee102af5030de75fd67bce3b9f9937e2592c24f",
+      "spec_sha256": "e371666f16e5d773624d137fd082b2b7d2554ee2bab39dc765a2c1f03ab43944",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2796,7 +2796,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-027",
       "seed": 200027,
-      "spec_sha256": "786f7d8f64d9c8e0e9efac10ef790ec142cd083aca5c80ae279f06ef196d339b",
+      "spec_sha256": "73b57444a77463b044473b2cfa4d606dd9a2f3d1ec991a668106dbe52d3f80d0",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2804,7 +2804,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-030",
       "seed": 200030,
-      "spec_sha256": "9818d894cc6186e2dd563a5b915b7bf2291299ff8632f3a25fb849f29ccee945",
+      "spec_sha256": "fc255f029a3dce573eb3f683ff7e88cec8fe268d7a701e1623210d2c79e0e746",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2812,7 +2812,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-031",
       "seed": 200031,
-      "spec_sha256": "285bcb3ad436186a52ca7feab38a31310bb1b94129b816a77408c8f347b5dec0",
+      "spec_sha256": "8de59cb6ca81f0278c155044f8aa936a2e783635e3e18c52b004e07bd4e60e3b",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2820,7 +2820,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-032",
       "seed": 200032,
-      "spec_sha256": "5e102b00d783fcf961b8842049e150c3c329a22d55700474130e3d6e0e0a1aa4",
+      "spec_sha256": "05b9f29028ff601d1393396afcf4cedb6245d7fd3de3cf3ebf0034133f3805fe",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2828,7 +2828,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-038",
       "seed": 200038,
-      "spec_sha256": "cb001eb750d87b82da58de0abaf06dec1b9696c74034e2345aad515381e98622",
+      "spec_sha256": "f8fc2e03959ad13e4c76ee62f9ca45e5679df2490dbe24d385e21e7736be4913",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2836,7 +2836,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-042",
       "seed": 200042,
-      "spec_sha256": "82b5db6998b1dc0ca40defc05a033df3ab6636ac71130ccfa2d6b33cec8abd8f",
+      "spec_sha256": "ff9eff52bc8d1651ac22ed15d0dd31be61100b82bd92b6f5f8049802ad143f53",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2844,7 +2844,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-043",
       "seed": 200043,
-      "spec_sha256": "40d5465401a6e21ebca3cadbf990bea29ff996fc95c893fef247bf1f9603a437",
+      "spec_sha256": "84715fcfb8e2db3a96056774a19f9501ebc041247e082dd0aaac3c41ee1de971",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2852,7 +2852,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-044",
       "seed": 200044,
-      "spec_sha256": "3b92de03de1d66aa2e9d19e976b0bce2856b1fb12c83ff4cf31be896808daf41",
+      "spec_sha256": "2991202dbefcdc341685897b3905d07d7ea766ded2b17d80c18b0c232538eeb4",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2860,7 +2860,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-048",
       "seed": 200048,
-      "spec_sha256": "d0d00cb004f59819d99b6e4028d3f4f60f4a401c5d6603dda53660bbfa9440f1",
+      "spec_sha256": "34a46114eebd55873a2f7f18ab76533c21e7241011d1389a14173262247c8c97",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2868,7 +2868,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-049",
       "seed": 200049,
-      "spec_sha256": "ab5259abd35bd1d31f38ebf0fe879303951fac7330ae7bbbe2bf248bac92c77b",
+      "spec_sha256": "47c3ed5c91b33b7c48607c66491ca4d7f54dc13cb117a3ac51f295a826189d72",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2876,7 +2876,7 @@
       "difficulty": "medium",
       "instance_id": "cp06-medium-train-supplement-v1-000",
       "seed": 620000,
-      "spec_sha256": "776f3d6911f2d606090388b8814dba569530d055a9dacdc418c705805bc96249",
+      "spec_sha256": "2ea7f4613526008032d2108cd3c50dc595259d9973dc59cacc7594d2ae088dad",
       "split": "train",
       "task_id": "CP06"
     },
@@ -2884,7 +2884,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2002-source-semantic-coverage-v1",
       "seed": 2002,
-      "spec_sha256": "41ca9c7e8eda5de738b8e11539a8eb55819f5fe589a495c90909ab9305e5846b",
+      "spec_sha256": "92b90d0bd45f880965e6f6716d8c7ac6dda0c55062f703ab913a4e184b6d5810",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2892,7 +2892,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2004-source-semantic-coverage-v1",
       "seed": 2004,
-      "spec_sha256": "dc972f3b7c72371d946ecd2af927b36f3c10210abcc078d7dacf08564688cc15",
+      "spec_sha256": "3903b2d36f6ea4f546fd2a2fcac6f80493329cb53de587460daf71d0ead14d97",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2900,7 +2900,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2006-source-semantic-coverage-v1",
       "seed": 2006,
-      "spec_sha256": "1a75cbbfdcc35b96ce2b6b9e7f21afd4063ba1e8469aedc76783f7fe9d08d09d",
+      "spec_sha256": "0474b5277c1a08d4b1903f501023f625f677d689427f2c43bc00ef78b35a88cb",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2908,7 +2908,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2007-source-semantic-coverage-v1",
       "seed": 2007,
-      "spec_sha256": "78aa8c406b5ad0f849d825370800a997ad002af848756777ae481f3d78ac1861",
+      "spec_sha256": "0e174defeb17870731b26c13ce39a271cd03768fd664bb685262b8dbca94371a",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2916,7 +2916,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2013-source-semantic-coverage-v1",
       "seed": 2013,
-      "spec_sha256": "4043bbf46f473b44e5f6a8c92d2fa1939b1d0a755c155f22357768a94bde4c00",
+      "spec_sha256": "0ed9825ffe133619deee71bb00bcf78e11d9897aeea567bba9f461753b4d9388",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2924,7 +2924,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2015-source-semantic-coverage-v1",
       "seed": 2015,
-      "spec_sha256": "053099a61cb742e7f0aa4ca8b0162d2e15363cbe10ef7da5c86da47431a72f58",
+      "spec_sha256": "768943c131b413ecb335d0e1582f05b8e4a0b7d5d32fc257c76151451c56370f",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2932,7 +2932,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2016-source-semantic-coverage-v1",
       "seed": 2016,
-      "spec_sha256": "d572591abf84bc341b49828710551036fbde35597e660e279e68c3d449244de4",
+      "spec_sha256": "7c99a5667cb7de36d8657a11f587a684b654d6e677428c5df3340850dda9cbc4",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2940,7 +2940,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2019-source-semantic-coverage-v1",
       "seed": 2019,
-      "spec_sha256": "553bb0dddad3c269d39c19d34dcc6fa9df94a0b76f78aaadd54dc6b450f4fb0f",
+      "spec_sha256": "9ce12803fcb69c31ac118edfbbfff17588b5bb07ef7c09f81bfbc7bb4231f921",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2948,7 +2948,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2025-source-semantic-coverage-v1",
       "seed": 2025,
-      "spec_sha256": "2f98957c885b517459a5980770ec36765a7961e826091c81a95b21c7fea715b5",
+      "spec_sha256": "073bd95cecdff058915473054ea5d14e8e23dda136c61ee34228b27af4465d96",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2956,7 +2956,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2029-source-semantic-coverage-v1",
       "seed": 2029,
-      "spec_sha256": "6b3c3f3ba3ced27201c930043d778ebf56369c9d78b02f4dbfcf7149c3cc3c58",
+      "spec_sha256": "a56b97a70b0b3cdb72e11b4d1d3d17787659fb6ea208a12569101e0d99af7c48",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2964,7 +2964,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2030-source-semantic-coverage-v1",
       "seed": 2030,
-      "spec_sha256": "6a7d12659555dfee7f51f5fc87f1738d768dbeec5dba5922633a697e35b0801c",
+      "spec_sha256": "366b4811108e8dc4c60ab75643812ec64846c48defec2eacf5c47de799aa0650",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2972,7 +2972,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2031-source-semantic-coverage-v1",
       "seed": 2031,
-      "spec_sha256": "4b8c59742c794c85f0d57e9a2661cb976fbdf897fb1b1d636631f7cd96051101",
+      "spec_sha256": "2a9ab9695d6a6f5a95d8f613cb596a96a5bb2a469a3823ef4b3fbd8a79e43542",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2980,7 +2980,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2042-source-semantic-coverage-v1",
       "seed": 2042,
-      "spec_sha256": "04dc7e223d3c08cef2742f125400eb098c616e0d517bb4432bc18d46f5c8de6d",
+      "spec_sha256": "de2f7888f2d0daa857e260d0fb0c0c91b8a008079d9f45a77777d697903a0f2c",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2988,7 +2988,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2043-source-semantic-coverage-v1",
       "seed": 2043,
-      "spec_sha256": "b0e4de29903242a132bbd4fd6ee24aba2b07452a696dfa6e5b45c1d6f10fbf3b",
+      "spec_sha256": "a7c7b7358ee4bf2ca2e60cbcdda3622463f0151372b6ce2df2535d3890602841",
       "split": "train",
       "task_id": "CP08"
     },
@@ -2996,7 +2996,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2047-source-semantic-coverage-v1",
       "seed": 2047,
-      "spec_sha256": "d4670a5c4c72213316ad972fedabb63cd776d7e5078d8ae4e5ddea2e31146a88",
+      "spec_sha256": "ac75bdcc8c72a4b26251c7c00a34e3141c436bd5f89d619ec23a74c43fdaa220",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3004,7 +3004,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2054-source-semantic-coverage-v1",
       "seed": 2054,
-      "spec_sha256": "66014007e6c06a8e037d9b9ccc1593537fe4252cebfca1fb1ced5b20465d44cc",
+      "spec_sha256": "701641b666082f8b78b45a5d23278997cf3bb729298cce1e830d7a32b566619b",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3012,7 +3012,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2060-source-semantic-coverage-v1",
       "seed": 2060,
-      "spec_sha256": "a6ed328495a5233340b1f64858d5ab5bb2c391c8388dde53f836fec0be0b325b",
+      "spec_sha256": "1e856f774404eeb4ec7c93cfcb470f863ba908745fbf210a3a1e12b91cdc3b63",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3020,7 +3020,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2061-source-semantic-coverage-v1",
       "seed": 2061,
-      "spec_sha256": "477cf0923bb92eb39870108f1239d0c3cc9f18f71dcfc9d3898e59f460acb2b0",
+      "spec_sha256": "af714fa2cd99e12bf6c48980c237d36a85c31bcd31223fed389c5085f502d62f",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3028,7 +3028,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2071-source-semantic-coverage-v1",
       "seed": 2071,
-      "spec_sha256": "df37eac53a491efeb2414134d76ceddae07990b00197611b3831977d51f88017",
+      "spec_sha256": "fc08987d15a0df007894daf546ccabb182efa6390179659ae18d1490f38d5835",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3036,7 +3036,7 @@
       "difficulty": "easy",
       "instance_id": "CP08-easy-train-2160-source-semantic-coverage-v1",
       "seed": 2160,
-      "spec_sha256": "8b2605cd7094a24ae30f094f50877039993e21b7ab260d05c5aef04d7af04034",
+      "spec_sha256": "0d51bb2e301a1e79458cb16f1fb7da0ed9efec1dc9a3ed74e3c6c778c76b204c",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3044,7 +3044,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2001-source-semantic-coverage-v1",
       "seed": 2001,
-      "spec_sha256": "a71aad00fc4a982b30bc91896c0d41040adedafe969860f25e2d444d46fdc76e",
+      "spec_sha256": "975ef3614f8e7b27ab99a8813fe1c764a6a2889f54dddaa4c4e5189533803ebc",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3052,7 +3052,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2002-source-semantic-coverage-v1",
       "seed": 2002,
-      "spec_sha256": "dc316c68da5d04cebecbe1c9648648d3d6f5fa5d49e65f286d55284feae7d9e9",
+      "spec_sha256": "e8100b91176a0db0d0a3e1bf65185cca8cd33286795b0aae40492d884aa6cc3a",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3060,7 +3060,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2003-source-semantic-coverage-v1",
       "seed": 2003,
-      "spec_sha256": "1c7f48662fd00b3d66705a2f8d2f18c5121a2ddd8f40d056c302eb0f138cd300",
+      "spec_sha256": "437e8e10aa42704596116132c73144215a371d3db1366e973f64f88edcaa6935",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3068,7 +3068,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2004-source-semantic-coverage-v1",
       "seed": 2004,
-      "spec_sha256": "41b8f046b1ba35879fc7ee7dfd3d471191d257b6db725f6ca1fc75cbaa90669e",
+      "spec_sha256": "fbe63287d9205844e4dfe79e4e5ff39bd33c432c23815d7078ae9224843fd434",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3076,7 +3076,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2007-source-semantic-coverage-v1",
       "seed": 2007,
-      "spec_sha256": "65d32e5e992c9bea882e96f0890ad967622785e510ff755015c56dae403dbdaa",
+      "spec_sha256": "d516eabc77f93fba17fbf28cbfa93d11c71166283a338c4d938993ae6bf1ec40",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3084,7 +3084,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2010-source-semantic-coverage-v1",
       "seed": 2010,
-      "spec_sha256": "474b1e8614b5e85162f971b5548f764f98fec03185529444e488004555c0aa33",
+      "spec_sha256": "b908a0ec6f7f579f8ae2aa4a06730dba5edf1514160769d6933b232eabbe6ba2",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3092,7 +3092,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2013-source-semantic-coverage-v1",
       "seed": 2013,
-      "spec_sha256": "5decd596126b27b1ae97ee96953ca9fa626b49a0ce7c5ef21df65c6e2e15a5a4",
+      "spec_sha256": "6d96e7d0f7ea3338fbf6aae5a50fc278a7f667824478c9bf8ede9828b39880e8",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3100,7 +3100,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2016-source-semantic-coverage-v1",
       "seed": 2016,
-      "spec_sha256": "496a2beaf1e15ae4467e6c4ccc613f875158581409f95aace32b250244a90d83",
+      "spec_sha256": "705bed3fa5b9e7c41010c38c6a1efe83ad9234217a57d3fc9f24565c4f0b6771",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3108,7 +3108,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2024-source-semantic-coverage-v1",
       "seed": 2024,
-      "spec_sha256": "183610bf5220cdae5d1e5ffbe8dabc641c09a0680361eb1202c233b7890bb48c",
+      "spec_sha256": "7d87331f271545c1a9e35b6177399c23bd01486f1799832be77bf28093390fac",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3116,7 +3116,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2028-source-semantic-coverage-v1",
       "seed": 2028,
-      "spec_sha256": "9f751314c2aa0d02e8f9534131fc3c7f8830e038ff69d98a72d97780c028520c",
+      "spec_sha256": "9a30f49d80f563d37a3c9219ee3d4e1a49421ee739de5803eba163d8bc089723",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3124,7 +3124,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2033-source-semantic-coverage-v1",
       "seed": 2033,
-      "spec_sha256": "c832e603ef646680e234836f9850d9b8b27b14e723a25804ac0daed828aa7a2f",
+      "spec_sha256": "f724a7cbfaea730ab25f63d53530489c5d717164c201ad8e74e2a523b3dbca3f",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3132,7 +3132,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2036-source-semantic-coverage-v1",
       "seed": 2036,
-      "spec_sha256": "a3fa13904996dc269aa878df973cf294456d06c3e9bea15cc83865beb7e8e34f",
+      "spec_sha256": "ff19920924a90525279debf3635cae6bd78a65d0c182321e4e4303e98406f5fd",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3140,7 +3140,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2047-source-semantic-coverage-v1",
       "seed": 2047,
-      "spec_sha256": "605c9f9620d555c5cbcf8a41cbe066987b58f07aeeb7b7de7f409ebde7e976ae",
+      "spec_sha256": "84f7bdedf5f988dbfa01f43f0328703fabfaa8e0c42ea5b4bc60827d0fa85870",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3148,7 +3148,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2057-source-semantic-coverage-v1",
       "seed": 2057,
-      "spec_sha256": "6c971a0070fa282d5c26e6a3fbc3be144ef30deab6b4c07965e26a8955c79d87",
+      "spec_sha256": "fd6711848e7f4b6cd47df75d636feb21032dc96f7b0781149029c4749fac1285",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3156,7 +3156,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2060-source-semantic-coverage-v1",
       "seed": 2060,
-      "spec_sha256": "7c5d070ff72b5064e28f65ba07e964a56d269262e0815f306ee7fb9ce9f5878a",
+      "spec_sha256": "96634cb6add3e179547d51c0f57887359147c8d0f2c7b453fc2be3d627ba7799",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3164,7 +3164,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2073-source-semantic-coverage-v1",
       "seed": 2073,
-      "spec_sha256": "417e3677bec8e1e4cb33479df1bb7c6837f4233d4cd283123843bc3f17be80e2",
+      "spec_sha256": "0b5237611cbab9e388e02c37101ef78e9a48f51441833a0d517380a9adc627d0",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3172,7 +3172,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2124-source-semantic-coverage-v1",
       "seed": 2124,
-      "spec_sha256": "19ab79c9523c00fb1b5699a4b2a5bc66180e0fe5c25b9263bb0e8bf35a64de69",
+      "spec_sha256": "c1cdaf22aee7fdf16aa197625f2c3c3a9d6c6cce1acba6eb625a27ff4a97fc78",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3180,7 +3180,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2125-source-semantic-coverage-v1",
       "seed": 2125,
-      "spec_sha256": "b55eb1ac64c783ca6c28d2731bc524d7efdb14698e5489fa9948522aa70805f7",
+      "spec_sha256": "926350cf81c280fffa318a01f7789082d85c1d07107232559e8c04fef43cfc30",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3188,7 +3188,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2142-source-semantic-coverage-v1",
       "seed": 2142,
-      "spec_sha256": "4fd24395757d5002aee355371a7c8ecae7b2e65c29d2f1949973cdc9a0541074",
+      "spec_sha256": "9d473f811820bc36c2abc04e01ccf1c4b0b1ae3fa3a87158aca3bd11ceadece5",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3196,7 +3196,7 @@
       "difficulty": "hard",
       "instance_id": "CP08-hard-train-2143-source-semantic-coverage-v1",
       "seed": 2143,
-      "spec_sha256": "aa3f68192969a1bc8b1723cba6d67f3d917cb56df09b0264008c534b44340d4b",
+      "spec_sha256": "92c41610b0c0d573b340d24b3ce8f1831fb5c0c9894031bc1dae7369b7073a11",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3204,7 +3204,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2000-source-semantic-coverage-v1",
       "seed": 2000,
-      "spec_sha256": "2ff644b70f7c1cc774b72a1f2e0aba6b33864730ec37fb7f9f695e4e88f6d051",
+      "spec_sha256": "3e60ca09fb61abe1d50ca444ec2277263d5302832ca167f109bd4cded65132a1",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3212,7 +3212,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2002-source-semantic-coverage-v1",
       "seed": 2002,
-      "spec_sha256": "79e5fec934559fb6fef0a975de5e824fee49bb34aa943a049c5145867f88c71d",
+      "spec_sha256": "fae983e65e876641b66a02b64ffea1ff23e2be4fb1c3bd4d0fc836925b5b35da",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3220,7 +3220,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2003-source-semantic-coverage-v1",
       "seed": 2003,
-      "spec_sha256": "37e0104d8ce092494bd9746aec0a0bef07c994de957758f4c3884c4c930a3c52",
+      "spec_sha256": "2773907a55c02048c17d3ddfbc2da973d74e9b59b5c4be5018f8a5c1688ce3da",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3228,7 +3228,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2004-source-semantic-coverage-v1",
       "seed": 2004,
-      "spec_sha256": "ca7f0e835b6a5b5a2208e26afcb1c8a22859b131b0d890b0eb42f494fd221935",
+      "spec_sha256": "a1e854612fcff0b6db6e8ed26a58f3e9b9c43c2374ca8b8f093662dbc8a468b0",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3236,7 +3236,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2007-source-semantic-coverage-v1",
       "seed": 2007,
-      "spec_sha256": "56009e933726042e445e6f8d99943b1067e949cb2a6ab8ee26bea7dc356e3bf1",
+      "spec_sha256": "14947f760100538343b1e34b09ef805275b9308e40723da4a203c7a81c9594f8",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3244,7 +3244,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2009-source-semantic-coverage-v1",
       "seed": 2009,
-      "spec_sha256": "0e9b23ef445bfe14d98a9dfa8f20851f7be5298925e1b29d9d2759541100df09",
+      "spec_sha256": "1e3db68db3f52614c295e08e7cb0a0ddad2a253cbcd8539d2acbbdb1db3049e6",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3252,7 +3252,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2010-source-semantic-coverage-v1",
       "seed": 2010,
-      "spec_sha256": "1cce6e98a7bbde25744700eab1eb9d3bb37e49c7706fdf5d63884516ab8441d4",
+      "spec_sha256": "67c756cee8e64d9c8ece27ea9fadeeb4fbb089f1803fa89e929c805f60c1b288",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3260,7 +3260,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2014-source-semantic-coverage-v1",
       "seed": 2014,
-      "spec_sha256": "148075696dcd87816c186c094a7a1b707185aca48fef6677fe4926e744a6e8f8",
+      "spec_sha256": "519ba28f3e14d87f937cc1ba84502287bb3fa5b9c60e029fe4ceee3b50fc9374",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3268,7 +3268,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2016-source-semantic-coverage-v1",
       "seed": 2016,
-      "spec_sha256": "58eb270a8842d508ea213dcc6a03bf3e4b95ba952658d6a0c7f84486234b0b39",
+      "spec_sha256": "dfd9dd03f5669ca9ebd4608ae73d2a4901fd9f4280e3d7cf770edd561d3cc8ea",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3276,7 +3276,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2017-source-semantic-coverage-v1",
       "seed": 2017,
-      "spec_sha256": "7276ea59e039e4d8fc8dfcb5f3e0fab869caed1baeaa1ae8f98b9958a74ae009",
+      "spec_sha256": "d65fc0c47f643ce1946773b14f57b4e18acfb6288eb8e16fcf40919fa5e80fb8",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3284,7 +3284,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2023-source-semantic-coverage-v1",
       "seed": 2023,
-      "spec_sha256": "419a3bc8f00e993bd2e4d07187ff14edbfe600ba56d502265a39d6c0abdaab66",
+      "spec_sha256": "b3de24e7a8c37e1f4049c4b7c42b618aa131e14303858569dd0121c2c1eda4e1",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3292,7 +3292,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2033-source-semantic-coverage-v1",
       "seed": 2033,
-      "spec_sha256": "07ffda7c26602af384a9ccc1b916f0a70fe18580d8bd0d95a323eb3c9b221a6e",
+      "spec_sha256": "9c55d949d3471dbd3aae8b5db6ea876dae8b7f553c41e809d2cace0768228569",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3300,7 +3300,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2035-source-semantic-coverage-v1",
       "seed": 2035,
-      "spec_sha256": "33df783a0420711fe2db5db8959559b9d90ca9b88c6e0e14349cc4542267e58c",
+      "spec_sha256": "e257c451c11c2bd6cea361f30ddce1823c94479b0d334373344a5babe16f312f",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3308,7 +3308,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2037-source-semantic-coverage-v1",
       "seed": 2037,
-      "spec_sha256": "c3594d4035c26ea0aedd74b27f29ec7be62dd87c668da3bec7b18d14e5ca3f00",
+      "spec_sha256": "7d71c57272d436e848849739acfd65ada6e3e592400a4fb148175e107c226e6c",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3316,7 +3316,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2038-source-semantic-coverage-v1",
       "seed": 2038,
-      "spec_sha256": "87a4c5c39af73b263a794823c26603f23acde80d5d54c6a8ecde9e2b9d65b704",
+      "spec_sha256": "47fee2c7bd165b91329fd637e5d945c814d32c04c3091768a65e1040f1c3e2ca",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3324,7 +3324,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2061-source-semantic-coverage-v1",
       "seed": 2061,
-      "spec_sha256": "2c01d2b32bb102dd3486ef8923bd9d3412e348a2a2ffeaff92c2eb598eae2790",
+      "spec_sha256": "c4fd73fc232e0f11bcfa1a344071b90b673bc6b4d821ed84105ca4199f8863df",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3332,7 +3332,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2065-source-semantic-coverage-v1",
       "seed": 2065,
-      "spec_sha256": "22f824ba306a3550d86609dd303b8d9a210c35c5712b2bf35d6465b4a892a54b",
+      "spec_sha256": "4e6f0101b3d3436ff78a5a65a1a1e84b468346bce6db6a722655e765f5a424d6",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3340,7 +3340,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2071-source-semantic-coverage-v1",
       "seed": 2071,
-      "spec_sha256": "dd61117942235bfb6612ad9bbe09c7145256a816186c5d5600aa075d57396bb9",
+      "spec_sha256": "ded25cea396c7ea2033298bc3cdce1fcab2f569fd943e8e123cec4c9cc070555",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3348,7 +3348,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2089-source-semantic-coverage-v1",
       "seed": 2089,
-      "spec_sha256": "31f8b9bcc5801c3db7dbf97c04ca77049d0e2bd9e8984f79fd73d6ea5bc7cd06",
+      "spec_sha256": "0fb12a32be58057333d1fd0ca68c8e34281d7e3b51ba303d84848986d34220db",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3356,7 +3356,7 @@
       "difficulty": "medium",
       "instance_id": "CP08-medium-train-2106-source-semantic-coverage-v1",
       "seed": 2106,
-      "spec_sha256": "e3dcedc9c4bdc3ce91f474f35d9bf8a004b0d34f20019624745f2d9475189c6f",
+      "spec_sha256": "31a5802843c031dc2d261662f0ed82b4ccb47a0553aa05d301798b965cef8b66",
       "split": "train",
       "task_id": "CP08"
     },
@@ -3364,7 +3364,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed100000-train-supplement-v1",
       "seed": 100000,
-      "spec_sha256": "efc686376d024d8a964c1c74676430205f36468e9df60940db8236d115ae65cb",
+      "spec_sha256": "7d5aaf0444fdcb3333b05d31d216a130e8cd4392b5f42defc6e8e317f89d1942",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3372,7 +3372,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1038-cp10-semantic50-v1",
       "seed": 1038,
-      "spec_sha256": "fc2b317bb91eaaa9120f08ce2848d38e3eb9e45ff571c1d0aa93c86fe535fe66",
+      "spec_sha256": "86a04eb4f3154220af46091b2f7c390a3373afb40d1a75383916c41fc6e1e3dd",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3380,7 +3380,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1277-cp10-semantic50-v1",
       "seed": 1277,
-      "spec_sha256": "7f1db038ef60e2c627f215a504fc7d35209465f38a42ebb1b035519391bb4256",
+      "spec_sha256": "87817e5442feb7288d895185e4c70b393b938a685b18db46b5c722605cb78037",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3388,7 +3388,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1278-cp10-semantic50-v1",
       "seed": 1278,
-      "spec_sha256": "afbe572411781a5b7da884b0c0a5c88487a3f99c7809dc67ee276dbf26452f9f",
+      "spec_sha256": "52438b5418841dd910eadd190fde9941a4d123c4be86a6fa519118c7a8406d5b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3396,7 +3396,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1446-cp10-semantic50-v1",
       "seed": 1446,
-      "spec_sha256": "e06de5ae6b3ae74530cec76d51f689201271fe352f68eb12e7e861dfdb85e632",
+      "spec_sha256": "298b7036f69b6c1ab0d59918dfe76996d339d4e9596abbc0bd228c1035ae3ac0",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3404,7 +3404,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1517-cp10-semantic50-v1",
       "seed": 1517,
-      "spec_sha256": "6709517055308810189665b55b4ab8be4c814c8e37478e97507a59c59c24d0cb",
+      "spec_sha256": "2cfe5ae11d3fa0feb5edb29d85b5097b90eca1a56e11500aad1be2d709f765dd",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3412,7 +3412,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1555-cp10-semantic50-v1",
       "seed": 1555,
-      "spec_sha256": "feaf5bca58a4543eb8984a71a580b87cbd66f7d49e0143199981a32df64aa8c5",
+      "spec_sha256": "dec0272ba6222fa47a7403f4ccebc862113ffc5dd5f82e6b2e3a7d1529ec3302",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3420,7 +3420,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1690-cp10-semantic50-v1",
       "seed": 1690,
-      "spec_sha256": "8190f2734c4b29c756e4803635e49ec7bf677c89418799eaa82cb7a7eb6e234f",
+      "spec_sha256": "85a540e68481e97ff3610dae113ce016967c016ea5fe0df837b1abea74a81a79",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3428,7 +3428,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1701-cp10-semantic50-v1",
       "seed": 1701,
-      "spec_sha256": "a706de36fe300e3163845b64690d36cb4a1c266d78bd5b3d1997649e15adec22",
+      "spec_sha256": "dc878c157f3ba4ea61bd24283e76b2d9423d1e76cb4c1a0f0ad4be70ad01a691",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3436,7 +3436,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed171-cp10-semantic50-v1",
       "seed": 171,
-      "spec_sha256": "b5b059a2e42735405d3a833281d563d2aa52c72dbe2eddbfcefd1c45e37ff916",
+      "spec_sha256": "d81d31da303b8e1873f73b79da3a8ccc0c53a57057d23385371fc564e0825630",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3444,7 +3444,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1757-cp10-semantic50-v1",
       "seed": 1757,
-      "spec_sha256": "b7a2ea919377bcabfb71669b532f9a33f041c8b62852dc4a6a7a01e4a8a3e582",
+      "spec_sha256": "3d0d00e09aca693368479b9763f25ec04728b93a59d18cd77a580d29fcdd2c2e",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3452,7 +3452,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed1847-cp10-semantic50-v1",
       "seed": 1847,
-      "spec_sha256": "8a3966b7c2b66455d42f71eaaddfc6c590b54096a7b69e1d64cf7a272affc9a5",
+      "spec_sha256": "7ff9ee9b8ae418c6047666ef9d85aeedc24234f3f282bb78957a723dbfc8aca6",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3460,7 +3460,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed20-cp10-semantic50-v1",
       "seed": 20,
-      "spec_sha256": "be8c82eee99c02abf89f6de1765b92c60b1fdc39ac4956040cebdb0c87467f8f",
+      "spec_sha256": "0a4490cf5271575054af67a080e9b1afc82413e56633404f8b310b8f01015bbb",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3468,7 +3468,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed357-cp10-semantic50-v1",
       "seed": 357,
-      "spec_sha256": "2b3ebfeb011c382da98ac646bf052792df054c35a093ee9677f682c59426b747",
+      "spec_sha256": "f8a0f143d4de85bdc6285587f3b0ca9f58d429dfb07f0548cdc73ba2ef185ca2",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3476,7 +3476,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed416-cp10-semantic50-v1",
       "seed": 416,
-      "spec_sha256": "7dd0bf159b5ef93a5d0493630fbf92b33e992db03eace43ef216ee27692789e8",
+      "spec_sha256": "9ce0c3bdedffd55352cf44323ae580c84e49ae86a67da57f2c8f0d8af15f2440",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3484,7 +3484,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed496-cp10-semantic50-v1",
       "seed": 496,
-      "spec_sha256": "76e4d30123bc1e5636efc74e1d3396242cf158e65adba38fe7558c809fc6dbda",
+      "spec_sha256": "c97124c777c5f51c99731add32703be29052fe270c4aeaab829504a35ec12318",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3492,7 +3492,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed572-cp10-semantic50-v1",
       "seed": 572,
-      "spec_sha256": "e02c41fd4f3dabcf5c5e98d6250520348f203d1f7bbd3f20384e0f7785b64f22",
+      "spec_sha256": "8e420d0407d5cc1cadd159c8b260b7484974284c39215473085adcfadba4a6d1",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3500,7 +3500,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed617-cp10-semantic50-v1",
       "seed": 617,
-      "spec_sha256": "adaf4772847d14297631f72461fcb9088e585cd9ad2bc4aaabff1d9af8c29371",
+      "spec_sha256": "22318b514dabbee4d45c4cc3d55dac10b202961e4e5ef3ab1d2cb8774723f27b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3508,7 +3508,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed783-cp10-semantic50-v1",
       "seed": 783,
-      "spec_sha256": "cd879b1844a6ea1f3cee613df8c6b49c35354b7df91ff47671c8fad1bf40247e",
+      "spec_sha256": "522d980f7e782c34d35075ed09ea8a0f3a1ec3b7b66fe8f160d9968758ce7d94",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3516,7 +3516,7 @@
       "difficulty": "easy",
       "instance_id": "CP10-easy-seed955-cp10-semantic50-v1",
       "seed": 955,
-      "spec_sha256": "2d90022b60ccd9b4723dc4cbd24c44c60b4a21418facf0eab77f6961a8b36f8e",
+      "spec_sha256": "2c5cb9b5d0ed2f283c5e509f64da9b8a7bf9cb9cbc595a578890afc92ce40880",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3524,7 +3524,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100011-train-supplement-v1",
       "seed": 100011,
-      "spec_sha256": "61c9a65415c99d91e93bb9e73b6b1b885f4ef4f4e04b263cae0adb330700319d",
+      "spec_sha256": "ac399e808d60d5197d98b15a26e528a196e0cc4391e1a4e45376053b1506ca26",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3532,7 +3532,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100012-train-supplement-v1",
       "seed": 100012,
-      "spec_sha256": "e649a292963c0027669e1c8897430c1b546cd71380c52ab4c4f2d9bdc9d997bc",
+      "spec_sha256": "9f6819de419bfdd7cb6e6dc98b6f894509444e79bcc0c053749c6dba2f3e3f22",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3540,7 +3540,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100030-train-supplement-v1",
       "seed": 100030,
-      "spec_sha256": "c28373fc0767a2b531a61f2e0db88d234286b3b030b58e074ca1dd5548efba2d",
+      "spec_sha256": "fdfac19f9fd04f3f2b3714c1a380b3ea2e42d78ff70cb0c91bceff4f1ddf3c8c",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3548,7 +3548,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100031-train-supplement-v1",
       "seed": 100031,
-      "spec_sha256": "d73da30035c74644a37ce1be595294445ea60cee1e711c1761813f007c44c8e7",
+      "spec_sha256": "58b3c7680526f73d39ca637ac69a928d88c176b3a90b04bf7708a8425ccfc903",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3556,7 +3556,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100039-train-supplement-v1",
       "seed": 100039,
-      "spec_sha256": "f60f259aa3b4437fd650797a7f7e5c5a355af0c147e0bdd5b12669450d2c7270",
+      "spec_sha256": "0fbd4574d5c3fb720a7cf2898983556cc6afffe21454ff29f5a2ab06f24a88f4",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3564,7 +3564,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100042-train-supplement-v1",
       "seed": 100042,
-      "spec_sha256": "a4c3e1770f6ff6b977d09c3aa3893a954acbd807d46b1dc168df0aeca5f76caf",
+      "spec_sha256": "3c51bc40d4b78e08801cfbe161410982eb9d20e3b662fa44de2e14ec39ba3b8c",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3572,7 +3572,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100044-train-supplement-v1",
       "seed": 100044,
-      "spec_sha256": "bd0e7490de37d41200dbfc37bb84fec277e2ed65e3215fb08ec21b8eec76b452",
+      "spec_sha256": "f3044b65e8235aa893b66db2023d847b72e74fd93466c9c4743a84bf8b8dc18b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3580,7 +3580,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100059-train-supplement-v1",
       "seed": 100059,
-      "spec_sha256": "6050f8fade7ee0c99483b22c74b601434cd87d9c1821fad98dbece095ad5fda0",
+      "spec_sha256": "027a00a208eff827895f6aed1e5d337351b7cc7cac763a4e2096b2fce6056a66",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3588,7 +3588,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100060-train-supplement-v1",
       "seed": 100060,
-      "spec_sha256": "bd3654b6c7eadf56dcb3c16b1200865145c7e417f45824abffcc6ab06770c446",
+      "spec_sha256": "3b8015c6f85b972d81c096ea97e8c5e4c7f0f8dd3edf12cb5ab89f644f7041f8",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3596,7 +3596,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100069-train-supplement-v3",
       "seed": 100069,
-      "spec_sha256": "46f42dfd0f3346bddfa49375f625037658bee8c5adb872339ec62933b907e354",
+      "spec_sha256": "162dd8f0b6a622902327e6300301ec7eac2a673d74cddf25d948e5dbf7664ee9",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3604,7 +3604,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100075-train-supplement-v8",
       "seed": 100075,
-      "spec_sha256": "c276790ed7325687c2d0a22ed978a17c7829a6affd6898d67829d53df276f225",
+      "spec_sha256": "fa0d3bca1a164e6b0d9aa7e123f0954e01a3056ba08e6decf52a82e41617725b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3612,7 +3612,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100085-train-supplement-v8",
       "seed": 100085,
-      "spec_sha256": "fe1370d8dd9f0c3c379b733351b188f57805089b35c069b05a4527a4d9111018",
+      "spec_sha256": "58f770aaf95034104d15f230eb390a7056c4f42cae4c06ecab3b26eefddfde42",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3620,7 +3620,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed100089-train-supplement-v8",
       "seed": 100089,
-      "spec_sha256": "e7dc966d67ae8ec65985ff330940ad32703b638b7fdc3bb79117dbfce283bc2c",
+      "spec_sha256": "dfe711dbaa4af9ce88def1a0a651757fdab79dc2d12ad8172be3eb56f2971536",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3628,7 +3628,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed119-cp10-semantic50-v1",
       "seed": 119,
-      "spec_sha256": "92f0a3d5755d2f4ae942a773dacd77f595bd8a8779584315bf795c824d92d2d1",
+      "spec_sha256": "8f6d8f7f03975c9ec67610e270f677e5504d47d6883f99d67275667f31e79a5b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3636,7 +3636,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed1278-cp10-semantic50-v1",
       "seed": 1278,
-      "spec_sha256": "ddd055997b80710e09c92f7fad6b17bcca2c95e07b0ca4ebd2092c5106eb2571",
+      "spec_sha256": "fde6cc41cf200b3bb414d051673c429163121d85cec0091cf019d782cd88b227",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3644,7 +3644,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed152-cp10-semantic50-v1",
       "seed": 152,
-      "spec_sha256": "b8dd51f36ff9c58a7cba79e18e7afa4eaf804553825f4be30e230785fb17be39",
+      "spec_sha256": "c5dfa82151a9a218eb04d60b91dcb22cbbc29d4b9a5de1b7e9eda4abeb2e4431",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3652,7 +3652,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed1661-cp10-semantic50-v1",
       "seed": 1661,
-      "spec_sha256": "dc63463c95da655cda47eac4fe26d682394f8d859ca28f76abd94463fab0bcda",
+      "spec_sha256": "3879f28a8370611635a8b46a2a4fbc8b3a72ad73c3580c74ddc98d041326c7af",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3660,7 +3660,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed529-cp10-semantic50-v1",
       "seed": 529,
-      "spec_sha256": "48227e6b039404bf31e319de7a3c517a00709d5bc5b1cbbc18de684628e85d58",
+      "spec_sha256": "14ea08311c125f6b7aa8bd5d97b1864e1b114f591d24e20ffc3b91e77dc9371d",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3668,7 +3668,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed571-cp10-semantic50-v1",
       "seed": 571,
-      "spec_sha256": "49738f84896b06352f9eca0cbe70277e7559b3540bfca9a9ce7120b376e9fcae",
+      "spec_sha256": "a9abddf5cff2eea9683d5a46d0ad8e078606f6778c4110e08c75bac501340b44",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3676,7 +3676,7 @@
       "difficulty": "hard",
       "instance_id": "CP10-hard-seed858-cp10-semantic50-v1",
       "seed": 858,
-      "spec_sha256": "673b04bca6f5be569379326622d9d7319d2b5b8bb2bb75f4c62dbb7edaecc110",
+      "spec_sha256": "936a548d50486a8a7cd4d7be03724a5cd95962b9bc796708d931e5de5e190404",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3684,7 +3684,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1075-cp10-semantic50-v1",
       "seed": 1075,
-      "spec_sha256": "7c943b8bc89d108b971a38d9665b126f3da0cad6081a1e35628f3c9133aca752",
+      "spec_sha256": "096da35ba515e09583dfe246f4f8460baef3bc3fe360ff371207f7ae07621de1",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3692,7 +3692,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1166-cp10-semantic50-v1",
       "seed": 1166,
-      "spec_sha256": "c52970747bad289f3d448e555a00e5d19cf3dd1f70f34302608eebe547abc479",
+      "spec_sha256": "e9206a9b0982a7fad0126327efcf0e4314ecee71667bbfc098670baa4665be67",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3700,7 +3700,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1251-cp10-semantic50-v1",
       "seed": 1251,
-      "spec_sha256": "861922dd0a18a6d5a6ffc700615d45fff9e046a25a43e149349b7f2fafd2d715",
+      "spec_sha256": "ae95248dc8903cd187e1dc019c8c8fd120191911fd03be67946981c7cb5edcac",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3708,7 +3708,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1337-cp10-semantic50-v1",
       "seed": 1337,
-      "spec_sha256": "e125eb77a4d6ecd4205e7124b42592a7d662d7a27b32fbe58b6a70bd18bd7176",
+      "spec_sha256": "3415190b017fdca0ffe37d25fa23c120955fd3236fec1e74ec524b570c770335",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3716,7 +3716,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1378-cp10-semantic50-v1",
       "seed": 1378,
-      "spec_sha256": "3bfbdada4a2fd7c74acdd312a400e8057f796a73dcf2289f6b958f3f99475c54",
+      "spec_sha256": "6d4c478033f4b8bdca1579ca6aaaadec8abc21f2e379ba2f42754c76372920fc",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3724,7 +3724,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1516-cp10-semantic50-v1",
       "seed": 1516,
-      "spec_sha256": "d07a31afbe6a8db9bfdb7c02456a7974951d53c60b1600d3a186c073877c9579",
+      "spec_sha256": "014a01d69101e14fdc7d17da0f57b211fd5932d66db0dc416a1ef3a52fb5b904",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3732,7 +3732,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1552-cp10-semantic50-v1",
       "seed": 1552,
-      "spec_sha256": "40d6874df195195e73d7c68688936a3e61c50cf04d9aba9ca78e8b8c9e3c0f24",
+      "spec_sha256": "f51b9c7f2dd01add00dd18b1575ab33c9b370e7a09d194c43be818c494fd82d3",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3740,7 +3740,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1859-cp10-semantic50-v1",
       "seed": 1859,
-      "spec_sha256": "2b5c0f4d921861f14e88b26e3408c0d698971a9d01fd5975de5a392dedd791df",
+      "spec_sha256": "9eda3cf06e88c7cd5d434717787b580ba0655cf72daf3c4e616a73a9f7acb83b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3748,7 +3748,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1872-cp10-semantic50-v1",
       "seed": 1872,
-      "spec_sha256": "0bab51a8a101b6c86abc0f78a539644916fd304c5d8cc2cc36e9bd18888aaa99",
+      "spec_sha256": "3e2d9faf6d1e3894fb263e3e634f60a0e731135a4f379bd70404a1038a48ed76",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3756,7 +3756,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed1913-cp10-semantic50-v1",
       "seed": 1913,
-      "spec_sha256": "f3c9514fd6e24b02c24d852e613bb689578a765c70edb98a2ab2393848da5555",
+      "spec_sha256": "52a1b5743be2853e0b03303f093ebe01ffff62894968e03580903d2fd7c542c2",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3764,7 +3764,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed2002-cp10-semantic50-v1",
       "seed": 2002,
-      "spec_sha256": "8f774b5cd606516b468ac383b3ebee4ed72d5db79bc1bf9c94e3ddb4846a1472",
+      "spec_sha256": "437485e8524df730a6dd3215f53ba84691b7499011a60a1d67c8306d2365f912",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3772,7 +3772,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed2045-cp10-semantic50-v1",
       "seed": 2045,
-      "spec_sha256": "36365178ddd5e47e216faf779f68d1a3f6bb30da1eaf89e09964e7865808e46b",
+      "spec_sha256": "460b6983a82c94f11eeb37f013f76c9f622843bc94d43e5dd891e03e438e44a7",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3780,7 +3780,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed330-cp10-semantic50-v1",
       "seed": 330,
-      "spec_sha256": "c2048c4183ea0b4fa53e19ce8a4758508753122d731259fa1fcf0a2250d3a309",
+      "spec_sha256": "00cfc3bc295de1abf07db06c32a0d2def20f229706b7a26a4c9ee11a641e779b",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3788,7 +3788,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed360-cp10-semantic50-v1",
       "seed": 360,
-      "spec_sha256": "a613600322f11131ce24a3ee3cc56e599c70de41cb335ed6f5bde1814a5ecb54",
+      "spec_sha256": "2989f0bf0bd338ff831eec53b6829e985b4fd21698d188c4aed22f5c47ee6921",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3796,7 +3796,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed383-cp10-semantic50-v1",
       "seed": 383,
-      "spec_sha256": "e493e02cc98b88232cf14aa1cff9aad4190911947f988e395fc232a4641fccbd",
+      "spec_sha256": "3e7a1c16bcbe2d5fb3aa10443c2e7e8b8bb72ecf6670173c57339bd4457ee9f2",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3804,7 +3804,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed572-cp10-semantic50-v1",
       "seed": 572,
-      "spec_sha256": "f5b941588ba47ad1cf893e2f10e92197e57b5a95ae7e98a2189823241256895e",
+      "spec_sha256": "d66e6221966a9ff1e9969ed76a7cbb87350e2d3ce3c7288df8c36a66b1f7a129",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3812,7 +3812,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed582-cp10-semantic50-v1",
       "seed": 582,
-      "spec_sha256": "7c9b8c3a31ab32ac83444cc8bc9f1b13749316c794732da6551ff7c2c89b67eb",
+      "spec_sha256": "029b4802bf9206e1f183d37db6d720c254c813738a1ca0c64480deedd769b58c",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3820,7 +3820,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed851-cp10-semantic50-v1",
       "seed": 851,
-      "spec_sha256": "6bac3081be000ac93091a559c169d88c6f010d02e1726a3eb71be16f1ced7161",
+      "spec_sha256": "af458e79af34b48d030472051f0c330078b0c896e19ad6ff0465487cd8e444c2",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3828,7 +3828,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed900-cp10-semantic50-v1",
       "seed": 900,
-      "spec_sha256": "cf1058ec2f052802cc27db831114ba6d6cc1e638cfa1fc69273bcc03821c1904",
+      "spec_sha256": "e21b2e3b31268707926d81a1361795836c5ecd97c8c176436f0f2f1863e08483",
       "split": "train",
       "task_id": "CP10"
     },
@@ -3836,7 +3836,7 @@
       "difficulty": "medium",
       "instance_id": "CP10-medium-seed951-cp10-semantic50-v1",
       "seed": 951,
-      "spec_sha256": "c3d8192762c55e38a2a2eef6d69724464cbe7b43d4e4d84d5495e6f37819bb62",
+      "spec_sha256": "fcfbfc5dacbbfcbea0a96dda2c0128b0d2fa33a97c81e7ae6cd9fadaaaa26df5",
       "split": "train",
       "task_id": "CP10"
     },
@@ -4804,7 +4804,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0141",
       "seed": 0,
-      "spec_sha256": "9d37722df6f6621095ff997b4e12fae82aa5a786ccfb7ee179046810f2cdefb1",
+      "spec_sha256": "9fdeda8154569648022d602cc4deb9d33b616535621b36c01a17da6ba3334fe7",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4812,7 +4812,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0168",
       "seed": 0,
-      "spec_sha256": "3ad79e61ba1ff232386d9f7d014980ad92f46f397e4b41bae4b87f37b5dea3e1",
+      "spec_sha256": "6a442978e840d2d3b0027199cdb1523809fd4140f89fc60b8ff4abedf5b532d3",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4820,7 +4820,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0302",
       "seed": 0,
-      "spec_sha256": "bd367cc051803c5e097af4c1d9790547498d34da7f965715b6661604d4275dae",
+      "spec_sha256": "a468cf1230e710df377ba0a8cf58d4d30efd8814edcb44de47cdc1406370b572",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4828,7 +4828,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0329",
       "seed": 0,
-      "spec_sha256": "afcd68f9536b856bc39aa624a1ad911ad4c79aa9418dd33a73c16c96226e6e66",
+      "spec_sha256": "3ce95d3803fb6fcb94e9d96829cdc4881216e21caf0fed175cbf171c7acf959d",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4836,7 +4836,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0356",
       "seed": 0,
-      "spec_sha256": "541d8390ddeab49392f5cb7811a39520217ff2edbc5f3709ed239fadad67969d",
+      "spec_sha256": "c1934a83feadd503a205764f747d33e9a5f03cceb332849c2b9736bda841c0d1",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4844,7 +4844,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0409",
       "seed": 0,
-      "spec_sha256": "aedd4f90797ad17e595fb8aaeb638f77daadcaa9b79b8cc8c9e026057dc834d0",
+      "spec_sha256": "b787126d9c1a2c4512509f52dbf3958aa46f9aa9ed8055de32480bb8e1ead65b",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4852,7 +4852,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0463",
       "seed": 0,
-      "spec_sha256": "8cd6e1503d1115e926579075c19a34d0efe315c3ef9e4199534c32f455c7bc14",
+      "spec_sha256": "50715437d67a4360e505c612fc7223cb67bda227284c65460122c6ebea80fd0b",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4860,7 +4860,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0490",
       "seed": 0,
-      "spec_sha256": "59260c680b290398a0020ab15d648a87e49f1c2083a69becc7061d605dbed91d",
+      "spec_sha256": "97abd1f0b1de98532c97690b8bc510c52fd61d581bf0c704bf8f96b24e42620f",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4868,7 +4868,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0517",
       "seed": 0,
-      "spec_sha256": "e69d105428242b619ec6e5d8b81db1ab40cb91d8a737acb427c06f6314628b61",
+      "spec_sha256": "2b329a017bd2978f9d7b5ec5492274e475324c71947affa9953358c63ee6655a",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4876,7 +4876,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0678",
       "seed": 0,
-      "spec_sha256": "a864266689401e22023a999d9974e0a08fd133396a12cead361a09146bd5f2ba",
+      "spec_sha256": "d724df44f5b890f96a3ebbaf9c8b0bc3ca6e7b31b22b3ad61d8cfde12c6f7cd5",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4884,7 +4884,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0786",
       "seed": 0,
-      "spec_sha256": "710b4fd852529be992299ea8952affb446f3cd0c3ead5e8dd6935cfca3d707b3",
+      "spec_sha256": "2fc62e17bf259d3f15347721d20867c52ea2fdcb989fa35b6f2e113fb53dc8ad",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4892,7 +4892,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0813",
       "seed": 0,
-      "spec_sha256": "ad0d3bd007f4be6780bb1f41974dc8477066a8f67b3b2ea2269e20c5aa304c49",
+      "spec_sha256": "5922b6504e46d9cfe1ed2d012a3e01c0545666d5975eaab4735cc4bd84328f19",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4900,7 +4900,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0866",
       "seed": 0,
-      "spec_sha256": "59bb543fa60934508137620129eab02e80ba40e337891cc38cd34aaeff16281c",
+      "spec_sha256": "7d168a92ebc96e72345a622042690aaaea3747e251c3b16ef73078b66f225ba2",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4908,7 +4908,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p0947",
       "seed": 0,
-      "spec_sha256": "850c2026006299554c192a2eb85b9d24c79d6d69905cd7b98c0fbdd7865fa2fc",
+      "spec_sha256": "b268be7f7842d92f9dd3d03723d2974b498bc5f93993956783492568c341c59d",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4916,7 +4916,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p1055",
       "seed": 0,
-      "spec_sha256": "f1871ce50a8154045e2a6a80d5f17bef0d08d3fec19268ea2add83144125fd0f",
+      "spec_sha256": "b9d1edb0fed384f431be4d8acf988521f9517108d2ba3bbd486606539f40a656",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4924,7 +4924,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p1135",
       "seed": 0,
-      "spec_sha256": "ab06a1de2ab63f953aa48d67428e96b8094626f5fc6d84fa5fac13d8e3c99f74",
+      "spec_sha256": "343201671142a56c22b3629d69796a8cdb3406c00612322b51cc283e45113bd7",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4932,7 +4932,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p1162",
       "seed": 0,
-      "spec_sha256": "29485e132e6f63b930fea6ff9a18f6e55c7b0e7efee263732727590c5ad7c6b4",
+      "spec_sha256": "fca487081a9c8607fda2c8d5a75d4516e4378b529cb93924fa76e8602f0422b4",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4940,7 +4940,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p1189",
       "seed": 0,
-      "spec_sha256": "ef7fc61204a65bfc7eab4faed3062ec223668712c01b2bc090a0fd42247e9830",
+      "spec_sha256": "29e3911dd3d3f39f1c3dd7f5d786f386404b2cec75cff62bfcf01234760380ee",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4948,7 +4948,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p1243",
       "seed": 0,
-      "spec_sha256": "2b55d259c4adb836602710f34c1c4b910da217ee8fe13e45c0de92fccfbb542a",
+      "spec_sha256": "58b8d3f7a3bfea7db4894332ca0fb03544645f3a251c0e3f3025f21c3eb1973c",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4956,7 +4956,7 @@
       "difficulty": "easy",
       "instance_id": "FR3-phase-v1-easy-p1323",
       "seed": 0,
-      "spec_sha256": "8849712bafdaf89093a1befaf06cb640f1d8ad42f9baf3aaa732ef340544afbe",
+      "spec_sha256": "727f3798e272ceac0e879d1af6964e83cd52068b7cb78ebf727ba8a280130f55",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4964,7 +4964,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0011",
       "seed": 0,
-      "spec_sha256": "0696da7ddc89a1104e18d499f9892fd1a316f18ccaf74a7f1aa3b9c622713f6b",
+      "spec_sha256": "25429923f1a2355b39de2ef6f171eeb932a5f1046b5b77c6ac291f201cd64129",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4972,7 +4972,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0055",
       "seed": 0,
-      "spec_sha256": "678038a75c0aa8f7c444170af8c136071ae8a2111538abf35db8702399835327",
+      "spec_sha256": "c5e90ba83519b2679223128a6b9ba3620100b346de1673dd6cbf69a8dd8aa6c8",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4980,7 +4980,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0099",
       "seed": 0,
-      "spec_sha256": "b8f653aee85d8ab859e15f86c2fe07454996c3bb82c524a408f523d30ff190e8",
+      "spec_sha256": "6c5f85da82a3b664f75dbec65e215b08dcaef0fd3e206ad332c6b148a9b1f609",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4988,7 +4988,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0320",
       "seed": 0,
-      "spec_sha256": "32121ddde226820a8da28c0fc5d677a08d5029e3a087628f3a7a6ea3e397d5b0",
+      "spec_sha256": "c09f282bf3363ced60ea99c9a7f53907e092ed2705587d5f04b1a5eeaa34ebd5",
       "split": "train",
       "task_id": "DR3"
     },
@@ -4996,7 +4996,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0364",
       "seed": 0,
-      "spec_sha256": "4eeaf52707094762e5680b92b44750e0ce2ed952cf9bdd2b8ddbb18229833b77",
+      "spec_sha256": "e60bbe29400dd38eed6a995c14f2c122cd2d3fe289ece3466e48549163afd05a",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5004,7 +5004,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0408",
       "seed": 0,
-      "spec_sha256": "37dd6a586653b1ec2529f70861b259a6ca45d852b9fea39e4cd045842410271b",
+      "spec_sha256": "d9de3852b82b3a87e970645e20fb93196b75a90395c9ca182f870723d9e1f3c5",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5012,7 +5012,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0452",
       "seed": 0,
-      "spec_sha256": "5781ccc6ec850ddd5de83bda08bfe90c2b1a99b362907f02456da312beb41f1b",
+      "spec_sha256": "3ed77028e490861dca567408d48a252b381b07860d3045252e804ab95745e744",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5020,7 +5020,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0496",
       "seed": 0,
-      "spec_sha256": "55bfa5ae3db3004128df464d5133dd7cf1ddc8e7a58b8be51ce61069442d9810",
+      "spec_sha256": "7c14dafe92b13bccc1a503ea7e4ba8ef79eb09fe6dbed231f5394d8c5968210b",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5028,7 +5028,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0629",
       "seed": 0,
-      "spec_sha256": "a6080d67ff20433ff0a34ed037d84b0b3a253c01c428367ec9a8ac280e4b6eb7",
+      "spec_sha256": "8bf01920fd60262ccfc9e64321d81d243c1715cfe9a77b7b47fc0c99be340b72",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5036,7 +5036,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0717",
       "seed": 0,
-      "spec_sha256": "acd11b3107efc625be9d0b24762b838fc77ef4eea61afe2c133ea036d270c5d7",
+      "spec_sha256": "19528213f3e42649b8b6911e40c5665aabbc96c237b6f6801e4a3c9dd7af75aa",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5044,7 +5044,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0850",
       "seed": 0,
-      "spec_sha256": "cc166eafc1f20bb18dfe3d28807ff0e759ca4b9fbb5b8ed4acc2a349500c1683",
+      "spec_sha256": "c69e284881777e1961968e334a454591c87e5817d350f67910d6462bf2a0b2ee",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5052,7 +5052,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0938",
       "seed": 0,
-      "spec_sha256": "f0e7265dec5d2261ff38a9ec82042664dc96c53b981859df49da5f4e8024d5de",
+      "spec_sha256": "a8c2acb2ebd940b3637ddfa168a3702e7eb89b8d34d54fc5123055950ec84232",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5060,7 +5060,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p0982",
       "seed": 0,
-      "spec_sha256": "9a9ef82e56ab87d47b1e98a04773abe336237a77769469ef90c4e7fad6a44a3a",
+      "spec_sha256": "7938546a812d25022a21ddb5bc92f377ceecf83b13f7187f023192e265a4c8ac",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5068,7 +5068,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p1026",
       "seed": 0,
-      "spec_sha256": "c373cb05e8d1b3e714a92c60ef94544875a48e050a199b43e77404dabefa0d22",
+      "spec_sha256": "8778d56ce5f1265f4f633d081f7122996037ec76ba568347b8ef4a272cc511aa",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5076,7 +5076,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p1115",
       "seed": 0,
-      "spec_sha256": "d88866d139a8c65a5d13b3a5f7cf775365229a869f22c52088842648ec9d11b9",
+      "spec_sha256": "df297436fd9510f452b17ed1894eca7660066177eaccf8d8e4c0ee6a0aa67ab2",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5084,7 +5084,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p1380",
       "seed": 0,
-      "spec_sha256": "5e7109209701ec34e44f3d0fa98c47e615cf6cdf4bb3aa4f2f9017dc364dc65c",
+      "spec_sha256": "b522bbd96fb98cec47ca3071997f3f0a8de3d874ded7567f0b5dfc94290121ef",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5092,7 +5092,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p1468",
       "seed": 0,
-      "spec_sha256": "84541ee9ab1db8ec36fa38d4999af5b33ed026cbcb301e265846e116ef443b3e",
+      "spec_sha256": "0670f9f06c84b3d6615e32ccf9d22555bb894ab45aee79c93f5efbdc305d8c53",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5100,7 +5100,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p1689",
       "seed": 0,
-      "spec_sha256": "6b11f41771bab9ed31a0718651be0bb879ffc9d2cc7bd1dcce82d523495adcc3",
+      "spec_sha256": "92680fa2f11be37e605bd0a65410e1a9afe6abde4e8420935ab5f8374b8607fe",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5108,7 +5108,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p2130",
       "seed": 0,
-      "spec_sha256": "f62f378362bacc060304aedee55b7c0eb04063292cc52a21dd8ad9acd2b3c7d0",
+      "spec_sha256": "dd2ef6942ba75f67a224b385dc39cdf976d6a75dccf4954ce6abd4e9de76a2e8",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5116,7 +5116,7 @@
       "difficulty": "hard",
       "instance_id": "FR3-phase-v1-hard-p2174",
       "seed": 0,
-      "spec_sha256": "bdb1c1c1bfbe74215f6e86fc0a2193a8e22f224b73d3853ad605257312d88d73",
+      "spec_sha256": "dc119d832919637d17c5a8d028940c6a56bb9e509b31fccdf720699dfef24707",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5124,7 +5124,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0006",
       "seed": 0,
-      "spec_sha256": "2e0753781d934fc569d10eb003ee0a746d54851ebe4a3ad1b6ed38b8bbd059b8",
+      "spec_sha256": "5e13247f0d81a2b6b84eb9545460b255a3f8927b2d3e0f72e5fb37782087bdfd",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5132,7 +5132,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0108",
       "seed": 0,
-      "spec_sha256": "33787ac029e21a3b98b686e26536fbc26c747e33d3215525357bed044bc3ad38",
+      "spec_sha256": "dbb8381c5ab06f9cd6791462c2d0991142f9d96ca3367703af426347d0596904",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5140,7 +5140,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0133",
       "seed": 0,
-      "spec_sha256": "6f3c1ee61d23b198177b50596c190281bb771f8a2764f25cab63a41c3da4be7e",
+      "spec_sha256": "9a3ffda2bd7f1a73e82952c593d48b464c0f2d53dc7cf689c3a9fa6e33b50348",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5148,7 +5148,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0209",
       "seed": 0,
-      "spec_sha256": "e2cafe4918a2e1ce2ab2fc9f9be838e165a65337f5d6d70624df2d33581f95ea",
+      "spec_sha256": "48a60c52cb330fe320e611d6503f1a08aab1f4745829a9538499f0bd986ca5ba",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5156,7 +5156,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0311",
       "seed": 0,
-      "spec_sha256": "c27316b8a83d555d8014054d50130c17880063e5f82eabdfdfc7dc9e1f1a87ad",
+      "spec_sha256": "847d78aa6badfe5008cdedcca558c6af1df683bde23693a8293349b6b9799215",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5164,7 +5164,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0337",
       "seed": 0,
-      "spec_sha256": "0d7a3788ae06fb681eea4442e3b2ddf9296bc1060792672d9914fd5e580bc9d7",
+      "spec_sha256": "aea04c40c7c4fd0f74e35267d672d46c1ea55ecb5a381cd810c1152bfb8fabfb",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5172,7 +5172,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0413",
       "seed": 0,
-      "spec_sha256": "89326a6aaf9e9aa69b61c7d694d700e414fa0f705b4dfce12f22394cccac4be8",
+      "spec_sha256": "39050e55f70e65b860f518b149d927b5f43acb4408896cdd4b52127955b347e9",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5180,7 +5180,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0464",
       "seed": 0,
-      "spec_sha256": "ed8667c772ad09d08412420ddedda28fe5383733c0dc684fa5d2428dbd59e266",
+      "spec_sha256": "21f024d6138f4aa8d4a63fe9f1034e4c112368a6c9006b7a738b7ec9ccaba8d7",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5188,7 +5188,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0489",
       "seed": 0,
-      "spec_sha256": "5e36b604d766061cb91cd5e094a1534c98243d76a991b253add1d77d2884b80d",
+      "spec_sha256": "d3c50c00815a96dd6a5dae383463795e1f13529ee160e740be5109217d80f474",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5196,7 +5196,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0515",
       "seed": 0,
-      "spec_sha256": "318194a964d823d6812cd78790fa206e1b3200f86c2e558eb8b1815314df3527",
+      "spec_sha256": "dd2319cb2a42ef133e30a39f9e8315c9d0edd2bf5cce289d081c6211483ff661",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5204,7 +5204,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0540",
       "seed": 0,
-      "spec_sha256": "4732f03f897c49949e9c93675ffd004032299eef5814df26abaa6e727f59f903",
+      "spec_sha256": "eda5605f659b175f0b742c7e3cfa2556530c6b7cc701996268183bc3121fb363",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5212,7 +5212,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0566",
       "seed": 0,
-      "spec_sha256": "1a7a1bb9b814c11b4581d9e68d7e121c70bffe2b9e323c6b5b9712f8c3ac8e8a",
+      "spec_sha256": "a2e1eb961cfd5a9397e317db9a2eb17e76596f52ca1eaec93ef3bb4b8ae83cb4",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5220,7 +5220,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0693",
       "seed": 0,
-      "spec_sha256": "82ffc51aa400595224d180c0992cdd3b7ff0db81bf8ea9138ec2bdceb972f74c",
+      "spec_sha256": "10314344a9aca1d970adfa791534a508f502920ecaee02df149b7e946470cb3c",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5228,7 +5228,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0769",
       "seed": 0,
-      "spec_sha256": "9713cc7a0ce4c0c5b97b25e6de537d227c5ab04954190e54c0bec0c3efefcc0c",
+      "spec_sha256": "35e1b894c85f0217a472be4b6e672d9686b69989c1ad71d177bd52895f160922",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5236,7 +5236,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0947",
       "seed": 0,
-      "spec_sha256": "0299f9b3a9809fed45d06cc0d10ff8b8ecb409ea299c5877872b9563fd50beae",
+      "spec_sha256": "598fa0b257d9bbb50358da45aa30762f87723ccae4986cc5b029d4eb0d5ba396",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5244,7 +5244,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p0973",
       "seed": 0,
-      "spec_sha256": "05599b19ea66768eed98b5b60c190abdcecb735b6aca7bfc5ec2402bf27cce6f",
+      "spec_sha256": "21e2e4a79c5b8fb236cc5f457b9a90d34261fc0a5cba107b7c6c15f2b63ab4d9",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5252,7 +5252,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p1023",
       "seed": 0,
-      "spec_sha256": "930b83ad2fcee1a8fca68569d8f1b6350c33c53117c6c20698c278bf1e670ea3",
+      "spec_sha256": "db770aa501c2dd32fca0d87d0982adf7f21f6e4a84bcc78d55913e2970f0b34d",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5260,7 +5260,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p1074",
       "seed": 0,
-      "spec_sha256": "b19c9baef206a9fc63e2894a1391a31e12cab852e89d385263f9f8d7163034d4",
+      "spec_sha256": "6d22021efa5f53fab72b8efcc75705a7e80d8e04c6cc09b3694be6d96abcd02e",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5268,7 +5268,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p1176",
       "seed": 0,
-      "spec_sha256": "fd66dba652ae999810b447c99e02612ae937b330e4ea345ea035b7fac0419cbd",
+      "spec_sha256": "659dbe264e70b00fe2859612035c69e3f47dffa033dbf80398ad4e857507eb5b",
       "split": "train",
       "task_id": "DR3"
     },
@@ -5276,7 +5276,7 @@
       "difficulty": "medium",
       "instance_id": "FR3-phase-v1-medium-p1202",
       "seed": 0,
-      "spec_sha256": "cdc9a29f8dece92f55a6b4f3c40dfac25d980c6141678105fb2a952cf5a8c23a",
+      "spec_sha256": "62b9f3583e8debabb6f21177d1d2127b8b8f002cfeb3534bff45af19ad6dd586",
       "split": "train",
       "task_id": "DR3"
     },
@@ -11524,7 +11524,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-002-source-semantic-coverage-v1",
       "seed": 2,
-      "spec_sha256": "1d81c13d541faa94ed28051d70e70710cec1e665c6ac4d9030c30555dbd86c3b",
+      "spec_sha256": "4b4410fb5b5bf1a03281ec6a0da4eb86723875d6803bee45e91e899aa0c90965",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11532,7 +11532,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-005-source-semantic-coverage-v1",
       "seed": 5,
-      "spec_sha256": "ea167c383f9852e8a13643d38feae4b7f48a671a4acd8b2447dcf6f0801e10cb",
+      "spec_sha256": "35f784cdb20666f4ee2373561741382082b258a82179bafe161c5005208d681d",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11540,7 +11540,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-006-source-semantic-coverage-v1",
       "seed": 6,
-      "spec_sha256": "2f9c1148f7595bc176f4be7df893bc5846cd5b820d48c0d895a7e9bfc4542fbd",
+      "spec_sha256": "d6b391f7fb7865fddd1b19f14787212d3f678028af205bacbbb2436a0c0530c1",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11548,7 +11548,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100001-distinct-card-y-v1",
       "seed": 100001,
-      "spec_sha256": "3a61211491ab745ecace9d31d8cb3098b304c91553012106784a797896bdf41a",
+      "spec_sha256": "87be8b721932cdf3d8f5f2bda6262eefbd5f2628ef6eec248598d37ead69c538",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11556,7 +11556,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100004-distinct-card-y-v1",
       "seed": 100004,
-      "spec_sha256": "e72a4018d3bbbc56b3f8181ac81f85cf96250b96b73943c6904097aa000e75cb",
+      "spec_sha256": "1baa6d7607bda8fac3e1e90feed081cf5fd70efa6c1728164a411e41eca79f07",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11564,7 +11564,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100007-distinct-card-y-v1",
       "seed": 100007,
-      "spec_sha256": "c0e1786a33335e289d5acd50df2d952a56030d210c4c0d5d1fcc988496635e00",
+      "spec_sha256": "d5ace578af8c5671dc12337571ebf0ea7baeb136044137bc0c61091ea8752671",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11572,7 +11572,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100008-distinct-card-y-v1",
       "seed": 100008,
-      "spec_sha256": "fd7db18162d46ae59f79d626824fe2b7b0ace001fdfce674ece61ca9167f4d93",
+      "spec_sha256": "1bbcbe13c589b79a458bf700cf83de5df65e5b5e3670c3d3d2910400fc2f2008",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11580,7 +11580,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100009-distinct-card-y-v1",
       "seed": 100009,
-      "spec_sha256": "d316f3c37dfcde04428770db9d991d6b2a665b03f211f4b5451f698aa5bc5ad6",
+      "spec_sha256": "00cbb96d17e6a4955a94233462720101f2dd5a6210b1fe489972f9363862f10b",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11588,7 +11588,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100011-distinct-card-y-v1",
       "seed": 100011,
-      "spec_sha256": "c877d76b4733d8c97b4fb5f4041f2f064912ff82a51eacfa9bc155244784463a",
+      "spec_sha256": "79ab2988804d79f956a6efeff846f59c9ed30ee29d21825c9ca0682af246b5b1",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11596,7 +11596,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100016-distinct-card-y-v1",
       "seed": 100016,
-      "spec_sha256": "6b937b842d6ec5c1bc011bd83a6733917787195b1c851a07ebdb3fea180aff6f",
+      "spec_sha256": "43127d66e1934d4ae4a98eb7c05d6089897745f73fb7faed7b781617ee1e6a19",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11604,7 +11604,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100018-distinct-card-y-v1",
       "seed": 100018,
-      "spec_sha256": "daaecf7150505e97a7b84810c70ac0d014f55d7a039e8289a336302d2b6d4ee3",
+      "spec_sha256": "dea73c2998ad8a1f64fcec707f9d66a86b694cca1f4cca3ae5af778fa2bfae36",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11612,7 +11612,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100019-distinct-card-y-v1",
       "seed": 100019,
-      "spec_sha256": "a748b2644143a17f7706a3831c38dd6ea47765bacd2967dc27a10e686799e407",
+      "spec_sha256": "12c8d23ffa114ef8f030206291e5512e9c2feb4a135a92b543d0303adc7788c9",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11620,7 +11620,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100026-distinct-card-y-v1",
       "seed": 100026,
-      "spec_sha256": "abb5042ecc8443ec72a943846601a721a3e508ca2f01dac5ef53b323f675c89e",
+      "spec_sha256": "c7fcad26b3660dcd98071d14cf7dca9009ffa79127746b8377b6aa933ea4bcc2",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11628,7 +11628,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100028-distinct-card-y-v1",
       "seed": 100028,
-      "spec_sha256": "43e24bb91cc2bb1f0bf89a0f62b778a70b6193eb321c57ece65afd088821a1e0",
+      "spec_sha256": "68b9ccf9db316fa836aa018d3883265de12697ed8715e848e4bdd832698d17f6",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11636,7 +11636,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100030-distinct-card-y-v1",
       "seed": 100030,
-      "spec_sha256": "e4e6711f546bcf84af25113e148cf8e9ec1c4fb4a88c72b3885a685e4b77802b",
+      "spec_sha256": "ecbc3a66e3da072bf49a0be535904d86d575df824fa1c906ca43061f0fe8168c",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11644,7 +11644,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100037-distinct-card-y-v1",
       "seed": 100037,
-      "spec_sha256": "3c848378971e7c5b270de46a9390ff630fd6d599a4ad0b1a5041e8417c9513d2",
+      "spec_sha256": "55c1c12eebd51e51d7348eef11897b7c055738971fdc80ad50f9468b2d3569b0",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11652,7 +11652,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100040-distinct-card-y-v1",
       "seed": 100040,
-      "spec_sha256": "e8fe2997ce600fa4b028c5702782e15f13842554ffb739f5294626d3c834ff0d",
+      "spec_sha256": "bf30057b819211604396449b5ea110cf542a21511285faffed9fca234c5d1768",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11660,7 +11660,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100047-distinct-card-y-v1",
       "seed": 100047,
-      "spec_sha256": "c06549a2e198f805970a9b414df1862592d8faaf4ff17eb3fc844ec6efb0640d",
+      "spec_sha256": "8ea5fe3d62cbe9870f6daa25bbfd9ced2edcabb9d61e8277d89d733b7aa90ecd",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11668,7 +11668,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100048-distinct-card-y-v1",
       "seed": 100048,
-      "spec_sha256": "729372cfa15d60abbb602373af11736ade52f1c40f9dea6f62d89d20e6570578",
+      "spec_sha256": "8c64894f0ee51f70748172406becb37e7f2f29f2a19f3cb2ded91e01d10a5303",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11676,7 +11676,7 @@
       "difficulty": "easy",
       "instance_id": "PR5-easy-train-100051-distinct-card-y-v1",
       "seed": 100051,
-      "spec_sha256": "6faf6161de06eba88cbfd43cdac9e27ef3629feef9710c3fec158b8be535b7e1",
+      "spec_sha256": "22b84d8c8546fa2f34ecb49514c8b8ef3e11e68487f9bedabca2be477346d13d",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11684,7 +11684,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-004-source-semantic-coverage-v1",
       "seed": 4,
-      "spec_sha256": "94e6bf2c4156720de2b994ba2029ddafa64d83b123f9a9a051845b88b05f8c70",
+      "spec_sha256": "eecc7d488b116fb06b354eb88579df4d144afc3d9e48ac11dcd3c9a3eaf4634c",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11692,7 +11692,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-010-source-semantic-coverage-v1",
       "seed": 10,
-      "spec_sha256": "a16f0e4aaa6cee7c8a35db936fd17b5b04378f79ccd207e988c2750b0fdfc1ea",
+      "spec_sha256": "0211c09ee0e93f298c1bd4315ad4ec0bf88f30cdf2811ecabc082e9fb5d37379",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11700,7 +11700,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-023-source-semantic-coverage-v1",
       "seed": 23,
-      "spec_sha256": "15ab00d47841ff0272dadce89bd48a6217a9c1d99d2f9f5005cd32a504fad545",
+      "spec_sha256": "0bfb5b9c293dba7245b27f0f992e70efd286819e65572ed273f7aa5f0c0d3785",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11708,7 +11708,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-049-source-semantic-coverage-v1",
       "seed": 49,
-      "spec_sha256": "92d78367d9379665f2a2c2a2b82811af3efd1028de0fda4a9f1ef498be04ea2a",
+      "spec_sha256": "2c1ef3e661156550ffe9c84d22c4a15d32c5e0a55a78f5047f63e95204ab102d",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11716,7 +11716,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-061-source-semantic-coverage-v1",
       "seed": 61,
-      "spec_sha256": "6c8ebcac19a226c01e847b2031b1ad4718142fa6d9dda9f3d638a5a67a91c007",
+      "spec_sha256": "c0d232e0311826683e7a942538dd9b46a1486c1a4e32b8327ba2bfceba93fa8c",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11724,7 +11724,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-074-source-semantic-coverage-v1",
       "seed": 74,
-      "spec_sha256": "0729988fb77298f2cb446eaf12260ac4509ab415e4366dead3d4bb4d433fac2b",
+      "spec_sha256": "63edc8250cda29c888bdddccee8e8b1ea82916e744974f87075bdf1a2e551cd3",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11732,7 +11732,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-100-source-semantic-coverage-v1",
       "seed": 100,
-      "spec_sha256": "d4e467b8fd17ff91f946baae0a42993e6702fec1f8a2d76906c0931f6764bd29",
+      "spec_sha256": "d8332fbe90a940293ae3844a83bcc9fe491f2043b5d104a1d5589b54efbfbdfa",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11740,7 +11740,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-119-source-semantic-coverage-v1",
       "seed": 119,
-      "spec_sha256": "0009ab91f199dadf522dc498da12a398d303c4b8b34032381ba824db9cfe39d1",
+      "spec_sha256": "93d00d4d66071a45f0301a592b18d6388a2a1ea6496a570f0cb398c01185cfe6",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11748,7 +11748,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-125-source-semantic-coverage-v1",
       "seed": 125,
-      "spec_sha256": "d5df19557454cd2a5e7762d6eecd36b70f15ce871904da9f2b81b4be2b9bcbcf",
+      "spec_sha256": "74671cc077008328fd276fcf57d2346c2dbe42068751e0b670b08c4813d1b251",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11756,7 +11756,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-131-source-semantic-coverage-v1",
       "seed": 131,
-      "spec_sha256": "b9e184d0f530c8e92d814df13c2d92046764a9c809d405cfe28e3f4da320ba48",
+      "spec_sha256": "ec47835c4712b6ddc25f46e666607272ac652f0638e9074676c0cc42cd594b05",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11764,7 +11764,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-144-source-semantic-coverage-v1",
       "seed": 144,
-      "spec_sha256": "e16ce7f34eb1a77267350b322742bdd2366f82b9e35fb115edbd164d66bc4af5",
+      "spec_sha256": "5c5f3e762a3c7b55e7b8e16f80da1523d46067f527bf2fec4a702d737d48fefb",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11772,7 +11772,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-150-source-semantic-coverage-v1",
       "seed": 150,
-      "spec_sha256": "1b9f534a143f0a4e71f9eea3baf6403b400b109a2509868635e3a1a12ecf0be3",
+      "spec_sha256": "affa043c2afe1176541c0de0c49ab6d6ee369186e5849fa8c803eca10bdd9de6",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11780,7 +11780,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-171-source-semantic-coverage-v1",
       "seed": 171,
-      "spec_sha256": "b83da429db58ea90d7a6aa667ff0efe8f9e420e2f3591cc753f4c3d6a3eae40a",
+      "spec_sha256": "62db048e6dd1d0f14c74f90345a24d20da7c94d20ad5a229fcb51db74183b1c5",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11788,7 +11788,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-210-source-semantic-coverage-v1",
       "seed": 210,
-      "spec_sha256": "9c7f29f2dabb9ff0ff4c825fb1a7eea93f44e83fda36eeb8c13eff89d52621d5",
+      "spec_sha256": "b974a32d98dc88810b7ab613d1006b303a834453ced783243d67c2b953569210",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11796,7 +11796,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-229-source-semantic-coverage-v1",
       "seed": 229,
-      "spec_sha256": "29c7e348669d7d6b22c1a605191e85c8c851f741b602dde657df2741b7f98b96",
+      "spec_sha256": "f7e8aaba091e6b24fc7103a121524066e0aa2d32143459f14ba87d63bc24187f",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11804,7 +11804,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-235-source-semantic-coverage-v1",
       "seed": 235,
-      "spec_sha256": "6f1d1d9468c026c560350d1a597ab92740949169b8e1d32bd88a79d04bff3fc3",
+      "spec_sha256": "0dd3c457194d8a5ea4938735807858f6e88b722847812990a90c9601833470d8",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11812,7 +11812,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-261-source-semantic-coverage-v1",
       "seed": 261,
-      "spec_sha256": "3010c9ebc15d9d7c419ae9066ef3df6c064af7860d2f82bc1b9d35a6099a3ab7",
+      "spec_sha256": "fa87cda6e7d08917485c48d4000e4314d2897140584da9924bc0dfc4f7e45cea",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11820,7 +11820,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-267-source-semantic-coverage-v1",
       "seed": 267,
-      "spec_sha256": "b85af2ec1ecc9fd57458a135c8788a8e77537f9e29b4067948f50115331901fd",
+      "spec_sha256": "3db396de3e97dec2af429495ef809f3280b0cc4bbcf75c2dde04efcef9837027",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11828,7 +11828,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-292-source-semantic-coverage-v1",
       "seed": 292,
-      "spec_sha256": "3bb1e3ee5f2f9fcc16ab4303dc469cc7712796ed6be4c0ff7ead5d904a12f91e",
+      "spec_sha256": "9cb8b3333107ada6806096422e5de86b05fcc3bb039d07c677418f33ae9c643a",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11836,7 +11836,7 @@
       "difficulty": "hard",
       "instance_id": "PR5-hard-train-298-source-semantic-coverage-v1",
       "seed": 298,
-      "spec_sha256": "d706eaad776bd40dd516ee61c7385fe4109ea8a49648c674fbe6c5530a303b35",
+      "spec_sha256": "f2cfc89c4f622057862684666e003aabf36adff951d643899eacb0f29153a98a",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11844,7 +11844,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-000-source-semantic-coverage-v1",
       "seed": 0,
-      "spec_sha256": "6eac3f3814d39bc2ec532ff90cdeb73898bebd9e71cb4104d3facb4c3c11b544",
+      "spec_sha256": "35fa9dbc70b0f525bef9d67edaef5fb686bf92667d85f44902c9d64f82944809",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11852,7 +11852,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-001-source-semantic-coverage-v1",
       "seed": 1,
-      "spec_sha256": "af69e8292f0d6625ff2cecd92885e4e7d8d305c49307a7dace5b6c2f91d0f569",
+      "spec_sha256": "0862e1426a5a85819c6bca5cc9bcc333e940f053eb857edb813b390a5891e715",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11860,7 +11860,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-002-source-semantic-coverage-v1",
       "seed": 2,
-      "spec_sha256": "2263bb8bbedfbd37fa1f230ccef48417a57bb0cc0bdb493f0c3f80e02fc517af",
+      "spec_sha256": "52a3eb4517588ab79304b51acf0c8f67545b010ee7e133cbf9fb799c354a1197",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11868,7 +11868,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-005-source-semantic-coverage-v1",
       "seed": 5,
-      "spec_sha256": "95c967a55cfe2e18b39bdc598560f044a0414425e1486e39d2237b2cfb027b0c",
+      "spec_sha256": "ef9b0f6c0fb96035b50d6a36f5ed1b0888386c4decd027e9ee9900578dca9d75",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11876,7 +11876,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-009-source-semantic-coverage-v1",
       "seed": 9,
-      "spec_sha256": "97acd5a907e525875884004c20aa9dd11fd0a9f73ccb9199fd1cb0847fd26fa4",
+      "spec_sha256": "a35341a8ca632ca509a72ae6fe6dc23ac99aa558f972d32a80fbaaf7a0b908a2",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11884,7 +11884,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-011-source-semantic-coverage-v1",
       "seed": 11,
-      "spec_sha256": "107f888d4fddc89d44053e49f112899852cd858f1539df89f5b34e09350600d8",
+      "spec_sha256": "56f42037dbdfb3b2d5236f6943d159815edd48db62a96789fa91f33a874bd917",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11892,7 +11892,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-013-source-semantic-coverage-v1",
       "seed": 13,
-      "spec_sha256": "64c58cec004f99c3b279eaac98e5d785a0d1916926481821aee9accf7861757d",
+      "spec_sha256": "027c9a6caeb681ccbc02f9c335b64d86ea94580e9fc45c7434edf1848bb32516",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11900,7 +11900,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-014-source-semantic-coverage-v1",
       "seed": 14,
-      "spec_sha256": "edbec4fde277c1394febea281a70a82ed875e041fbc7ebc12e7e0685ac51afd1",
+      "spec_sha256": "248c754e2b77a07d0afc82d25829b112844a74c1468f9a6a1664f8473a40c546",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11908,7 +11908,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-023-source-semantic-coverage-v1",
       "seed": 23,
-      "spec_sha256": "baee1035d9e8885cbec84b092275629881a5f1274c8378e133dd955154666e76",
+      "spec_sha256": "fa72c0594dca4a032d4e0e46ed6232bdd0488f85f45ab3fee3ca6234f43d982e",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11916,7 +11916,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-025-source-semantic-coverage-v1",
       "seed": 25,
-      "spec_sha256": "71ea4a16fd6b11e72b652059de4a4ae0a5bcb6abd1778226f00c6337940d1ff4",
+      "spec_sha256": "4ee8c0a7abf7349f7e241eb7844d3ba3297b827d9ae9b8865ccfb93e02f1f7e5",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11924,7 +11924,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-030-source-semantic-coverage-v1",
       "seed": 30,
-      "spec_sha256": "4216e7439ac13588ac8cd734855fc289429841b2176b008f85bc50d43773a5b0",
+      "spec_sha256": "9347b0a15ec1a2dbe86ab339d69df24b5a90776be7f5bff5099348c6b384ae43",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11932,7 +11932,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-031-source-semantic-coverage-v1",
       "seed": 31,
-      "spec_sha256": "0a4a17e271ceff32608f351063a3c937850c250a53123dbca548e30cff58d742",
+      "spec_sha256": "db9b8085d194b020f7b47f527ce1fe918794d94e2ceec3e787a28dc237989199",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11940,7 +11940,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100001-distinct-card-y-v1",
       "seed": 100001,
-      "spec_sha256": "40a70d7c5c7ce18047f73d878da69587b87b0c73b60efb7150d5571a7f913e2e",
+      "spec_sha256": "8fdcbd415484fb8c6e99a4a851927d68167942b10f55976f2d27334b3519effe",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11948,7 +11948,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100002-distinct-card-y-v1",
       "seed": 100002,
-      "spec_sha256": "e0f64cf760bed0394801ed03f369a98b78bebf6364b0adf3777b6d08a6eb0f8f",
+      "spec_sha256": "95c47196fc33894a37cd893714f331c2c9249469038a51d48f39fb46a470b41a",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11956,7 +11956,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100003-distinct-card-y-v1",
       "seed": 100003,
-      "spec_sha256": "3cb00fb90fd690db1948f6afe4ffa2945364d586d878aac799e549f452d09485",
+      "spec_sha256": "eed81885823f64b5a184f9046ba8fd254a19f9c181d8d9233326f82ae6a7205e",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11964,7 +11964,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100005-distinct-card-y-v1",
       "seed": 100005,
-      "spec_sha256": "9f15cc9e573353e4ab5cfdd769b1afa5611b1a057241edbf2247b8b1524566d3",
+      "spec_sha256": "d048cafef28c884859a1b5a6ebb0639ecb66bf6f6d45b1c6da2d874626d2838a",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11972,7 +11972,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100008-distinct-card-y-v1",
       "seed": 100008,
-      "spec_sha256": "4b2489fa4bcebfbc7e70f02649c9ff33249731b4650d9f9b2aec820d9e98d6c9",
+      "spec_sha256": "b37c2a9e039331a991dcc822d514157d3d27520d9eaadc7b13a206537fbe2074",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11980,7 +11980,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100012-distinct-card-y-v1",
       "seed": 100012,
-      "spec_sha256": "29b1a1ffd5dc0394f55e8b91fa5b55a273792ef57671683420c5a5a8eadd7e97",
+      "spec_sha256": "a5ba41c2f5db3ed05fcd0f7db07d407d83cc513c005a293ab52c2191999dbf65",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11988,7 +11988,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100013-distinct-card-y-v1",
       "seed": 100013,
-      "spec_sha256": "e9bc2e918d361bef290757d9626c77c5c9ee65937a0b9e5f89edc06c52e649df",
+      "spec_sha256": "d3ace51d8c23c6a9541be89c37069541dfe8704c53eee04923cc9f25c2a7f927",
       "split": "train",
       "task_id": "PR5"
     },
@@ -11996,7 +11996,7 @@
       "difficulty": "medium",
       "instance_id": "PR5-medium-train-100016-distinct-card-y-v1",
       "seed": 100016,
-      "spec_sha256": "1b29a42c650ff6afa6fb1172464402eb88b393658661cf206cb8fdead19f1593",
+      "spec_sha256": "ab9791f263d264ed0c4ed1d776774195c0e518c64e770694d4522f70001ccb1d",
       "split": "train",
       "task_id": "PR5"
     },
@@ -15711,7 +15711,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7269017764ddaec90f13c1fe68ce99a9a60fb28e8d832d4b99eba5cd24099573",
+      "spec_sha256": "98ecdc0c65e1bf92df87895195c3f535adf1ce08c7ff9559397ebbf2e87d855e",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15728,7 +15728,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "9f3c7109ca6824702bbf573fe958b1727fdecc748233023cdcb1ec2bad47d008",
+      "spec_sha256": "61e5c947325d88d6ac86a913e8d68432afec09d20538d60c13380d1e3e97e9db",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15745,7 +15745,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "fbeaa84a8672b49308f7b5f26e80c0acbc0d6a05c4d5cbdef6ffa5c790ed8cfc",
+      "spec_sha256": "18c076e095b53c80e480716a72f2681f176e5b997685e0cae21f43d88475a9ab",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15762,7 +15762,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "3c648d517f2febbf2560d92e6565de1b8941ee319520df5355fbfbcb44a2a1dd",
+      "spec_sha256": "e04fa3161b8b0db19360c3b8800490cd44f03fe94249909a2cbfdde0a40bf262",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15779,7 +15779,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f01aeb93f61ffa820ac6b39cd526d4bc6e71a22d83a8bb4f747bb751c2ffad8e",
+      "spec_sha256": "f6c36f83ca6deaf884284b7a646aa02b10af7d2c915dc5371015abf044b2bf09",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15796,7 +15796,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "1708cc928b38090ca99c392ebb458cc45d9291877a43cd1241125829fac43f31",
+      "spec_sha256": "1cdb100ecf60d7a2ba429bec89e7ccbe87d346210b7c9a2de4f87b2218e91272",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15813,7 +15813,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "976d4b06b8403a4b1dfd356d78e89761c4f66effaa062c35c5b04fc85837dbe8",
+      "spec_sha256": "98608953434f1e9f520a12217dc45467a9466562984d22912d1f239c88a10dc3",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15830,7 +15830,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "deb5de923fc18c9a77a832ad51c7e8cacc196ac1f8b33148373bf101cdf1631e",
+      "spec_sha256": "df069391287d6dae02cf62c8863e74ab427d8e8f19cd0f62afadd31c81c9fa64",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15847,7 +15847,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "fcef52ab7b57e7f8a829c3e097d2c26d5404348949454051edda519636451a7d",
+      "spec_sha256": "9e6cc23cd3ea166e8b55546ec4721bb843fec6109f606a5e7f36ed47dff03e0b",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15864,7 +15864,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "fd2d7742e5e85affaddf5cbfc44d3b63784ea7d2fda41ec70b322be42e008de9",
+      "spec_sha256": "242a29b1169f3966feea6699d9d2155c8100c819faa8c976992e1cfdaf0b04c4",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15881,7 +15881,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "bc0ff80421516a71a458af8768ac251e7ec12a80910b70d91dbc86e6ef0fca6d",
+      "spec_sha256": "8ea45d4158bd1cff270480d520d2c1714fc599f1ee0da13e453cff0c3704ad94",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15898,7 +15898,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a976f709155ecd114f0525de9d69df89a7a1d76000a1f69b0287d9cb514349c0",
+      "spec_sha256": "a3b6a07eeb72842fdab024655414db3b40a349f7f6184977b6619c39d491d730",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15915,7 +15915,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "31cc123f958fc2ffa4ab975cbe7dcf8f9a8c38d73e38819eacf2a6681fc87b94",
+      "spec_sha256": "d7cd446959e9f8b9dda76fc638e1ddc39e5b237c6a3e12de3f4fdd73b70288d0",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15932,7 +15932,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "094a5814fdaae94f15febbd2e60193bffdbb20d6340daa36016d8d081e852345",
+      "spec_sha256": "944474d68b3ebbea10b297da02045e49eca166a3355defe3762aeaecb56d8779",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15949,7 +15949,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "50dda6edb2a7cc847de9611968f8daa8d5bce156bec0b42ac0f8356b3db0b64e",
+      "spec_sha256": "996211e2e01efae578c43a8a9518f8238f3c52f374d9bc86fc862130183c0302",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15966,7 +15966,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "8e41504d8c875475fc8f3c046a942df68075ac4573318a8446af2b41ee59baf3",
+      "spec_sha256": "934499db63ca09aa303d2c954c31860ff6a675f2e5054a9dd97363bdfae23131",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -15983,7 +15983,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "aa7a746120a5bbfd1fc5485da855a4a512236388b0b8c6e47687d75220f484eb",
+      "spec_sha256": "3b2156140d00218485e5215096a8ec7fa6c598115733c14c45dc7228ed89ae39",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16000,7 +16000,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "71ac20da2fbccd36932fafd81192ee7e93fe7ec0f300da5a314f8605b7515ef5",
+      "spec_sha256": "d6b67d2e61bf1c30ee7ff69a48a527e52a40d1b8369886b131010e6a29c1f73d",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16017,7 +16017,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e2d8e8ea80149779f6bb952c4b8303e7ffd2dc06e7604247e59e504e1a057ffb",
+      "spec_sha256": "38009003f7c0782c463a35d2dd0da89e9e0a1c97abb1cb9a94b8f11541c47d07",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16034,7 +16034,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7576321645f72c150de90d73f67bbc350b4e1364aba2d717cccb160cdf004d63",
+      "spec_sha256": "0fa5ce0b6dc5ecfffd22880bc74b12799140236a9836cd7a58d30bca86f72764",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16051,7 +16051,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a2132b23be1711e32cb256392e118e329a0f2a68f3d9fcb0195c12bc3f8e02a5",
+      "spec_sha256": "cb4756da1a208ed66686242a032e1516dea631d060f9cafbf1120de068743147",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16068,7 +16068,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f154fff9cb11c543d4aca7e98bb36855cfd6dca6935080c5342d21734531a151",
+      "spec_sha256": "472cc67ee7fd51c0c39e222b82041e9e6ab1d9ece100284025a793df7d3cc603",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16085,7 +16085,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "25c1b918b1052910c256c0f273b984ae7334e99c277e2ce06e39051087186226",
+      "spec_sha256": "7d21d556a3e0dc9addbf15d9901c195f26592b0a4f52ce5d83b108fd763afbef",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16102,7 +16102,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "978ef5c5ad5c1f0ca89d58c99aa529044be3d295bb7dc6575ce28723ff08944f",
+      "spec_sha256": "2b90dccf2a0533d13f3870295c36a42a478adb158402b0f9c92e93e1356b8aa5",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16119,7 +16119,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "dcc98baf3b57eded21d8bbba4f1ccb1368f58e49c75bc680a7cc6f6e0085e65b",
+      "spec_sha256": "8ae6995c36032c0f4247f284177f1e2194d9e3c0d2f007daf2f2eb1cc39ea667",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16136,7 +16136,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "01e63b2b7eb9d24ce73d99101a8e9ec28b6c7d2b9c0959a4b790f87bc9e91f4d",
+      "spec_sha256": "eada95da4ea168bab3ab6a38e2ac363b9de14544cdce4c28c6cd77c8e11712ad",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16153,7 +16153,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "17af8562571a5f669343f0cfc774051e833096417b208dd7d3e616bd4565aa8f",
+      "spec_sha256": "11d1f07ca55406953b065321d483f0d6dba60e0a2f7cfea3ac49b4f69e05518e",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16170,7 +16170,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7b69ed97e1f7c32c8f4e4ff122fdd194f2f548b8ad816c39936f882c17efdb64",
+      "spec_sha256": "40c8a182f046b6e848929d30409cad7118fd8345926069cb44757633729a0a3c",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16187,7 +16187,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "6e49e32e585ccbb41730c15c6884524e55e98d12bc741a161c8396cdcd4e98c0",
+      "spec_sha256": "8c801344af9f49ed308b98c971d4a22d7699fa4dfb4937c6f4595718a4b0e880",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16204,7 +16204,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d2bc72554e10f2e8dfdf479eb2ef598c45f5d856b6be69845b7bee128204f2bd",
+      "spec_sha256": "cbc1e256aaff140aaaa9aab2765f706ba16a6c99f2f46ca322ec783a97661738",
       "split": "validation",
       "task_id": "DR4"
     },
@@ -16221,7 +16221,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "73b237ad6ae231543e6cb14c91c492021d8e1acbd35ac2ddd470e3c89d86eb5e",
+      "spec_sha256": "9dee317899b70088f291f39328a1c8fb47ce03de59a9ae9924cc3e9f562624cc",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16238,7 +16238,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c2afe4199aa20c5cedca2f96e99fd51837fe22d8243b981796d9a8f69669d043",
+      "spec_sha256": "4afb1bfdcd7ddf0ad7e3420000f6d95c9142617e2aa2f82b44cc4a9c2e6834cf",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16255,7 +16255,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "81299ac5c1f7ca75987b05fbbbb2aae2e41223955ca2e32b39d49f45c3c6fa43",
+      "spec_sha256": "986fb9cf90c8510f6c6428b9e436fbf2c976dd7c896605c472a1dbbf84587946",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16272,7 +16272,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "2855d62a4b738999096279656ec825b0afc00699d61cf6e8486496a42c4d7c66",
+      "spec_sha256": "a09cc359d812447b425d2ebdbb4e31a002d465184f9442ba9185fe42b9dfcaae",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16289,7 +16289,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d1a5bf16d9da4dfcb54c81a343bddbfc375480f8d996d1cefe6b593156f9d463",
+      "spec_sha256": "4b1ddb616b06159db27f3b990d168f5ab6fe71a378769b659958598553e4a865",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16306,7 +16306,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f56a16d065be227a680b4fcd0117dd5fa03e2cdba7c5b42237e377c9c41b0ee6",
+      "spec_sha256": "ac933d5b9ca676edc454414ee5028f571761e54d11a823990f8082096e04fbd9",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16323,7 +16323,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "120b3c3e2b5ce72d1f14c746c59ca62f9a70c48d039e42800ac2a12ea6789f59",
+      "spec_sha256": "6c2d10187f709ff9c93fe16ef2884027a6648f10cd83dcf289f065182577aa02",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16340,7 +16340,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e986d7b583df1058b55532347d378c88f96249a988f92bfbdb4de2aeaf465cbd",
+      "spec_sha256": "6d321e6ec3a7a0d2675b5dcfb64ca6c2251304693aa5e76ec3e40b146ff9db90",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16357,7 +16357,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e5a1fd725707cb741b688ad25b089c35c9208bd0e87cd75ab6fcf979a23e6262",
+      "spec_sha256": "360cb008eadfaa49723b9f14e9ef59cf10dde088dabc0242b101e18a5813456b",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16374,7 +16374,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "5e0ddb2400ce9a983518ab3e4daaa9b61fbcdaeed1bc829e194b1036f8bd02b7",
+      "spec_sha256": "5315fff4148125b590d13d0d7cd298db00f473597fa3de441174714b3b0c2a20",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16391,7 +16391,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "91da8915cf2dbceb86b06c8e49f7fd6c86a5a0fbbaae9d87237ee4d917d12984",
+      "spec_sha256": "bedfa80fafccac7edf31200bea704b2895a3beeaa9ccd53abbccdc6474bdc010",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16408,7 +16408,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a9ca8beb624a47e3fdf500568a8ca391e7edfb57cabbd7d16f0e6dc9cef05352",
+      "spec_sha256": "88dfde661bb3ba5618bbc1e7887a3e156577019cb2f0f73164f4351e0fc92efa",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16425,7 +16425,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d802b12bab39e34916418a86932ba52f0f47f5210d117801da9231359304f47a",
+      "spec_sha256": "c1bf08655e20966d2638acbe95215f021a2f63f09eecd7371e636bf6c68507a6",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16442,7 +16442,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d49afc41db52f6f536b1870b034992b0870885b6a0e0cdb436eaa77fdeadaa1e",
+      "spec_sha256": "8efadf16bf7e8d32b9d46a83faaddb49ba349be59a0dd223cee5d31714e8844b",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16459,7 +16459,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "49b6b4ee04abc2156467272b3e8dc7646e39aca01ba97fe10821aa224e1865dc",
+      "spec_sha256": "e5089b8c4ac816218ee93ca1c39da59748824a60d3e6dc74ca5e5222df9cd01a",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16476,7 +16476,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "2098a6689aafa5653f535fe77c4cdb5c4ed4570a3b20bbdca111d03929959c80",
+      "spec_sha256": "1730b0de0b4d31d4d98982839854a0c64de99f2e979c66ce3cf10bf36eac3eaf",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16493,7 +16493,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "443caa1ff6c05c1eaa680452f6ae3a57c7ccbbe13ff93e77dd5b9f4b70dc6e25",
+      "spec_sha256": "8a308e24717448e8a9f5ff72f1703f28eebb817372f574ab05321fd62cd8ab63",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16510,7 +16510,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "eb1ee7aa64369e7918d4e14f7d5d4db04f822a8d5886507a830d0db384016bce",
+      "spec_sha256": "acbc39c525b5518d974f982cd84b84a3bebb17805fc89a669938a12c3f7e9524",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16527,7 +16527,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "0ed3b9ff5b1f71a7933543de0a641af372da775e29f72343c9818c320eda3fc3",
+      "spec_sha256": "a1229e432250c7a210c8433ce235a210f1d561b395b0827ef64ef2843fecd659",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16544,7 +16544,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "8d3ef5a157d726c06335f112c967fc60360453e35b26c168c3d5bb47136373cb",
+      "spec_sha256": "3667acd9525afaee13504c8d82768632eb6b6ce500013e7741d0b66891d8d59d",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16561,7 +16561,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "0fab493841d94f6de076572b09030ebfe95dbda6abd3a6ec57b7d75c057ff61b",
+      "spec_sha256": "0c05bc13b2116bab28b9e74e7622cc38a24b1d7d122f44acd11ee20208c34cea",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16578,7 +16578,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "85c72f436a06a15f78e29501fac20354568641f1254d565cc5660ec8fbdc3fd8",
+      "spec_sha256": "b297d7d2ebed0d2936df1d2b7e99ec18ccc85ea9e1851bea3412b1b36b0b95fb",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16595,7 +16595,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f1b112d107fed28b82b109a6ea9c5c89f5db328ff503fe5f1144469ad958dffe",
+      "spec_sha256": "a1cf2f1dd1c3861db5cb5cd04b09bd2944d0c9c63627963a805f70fbd8b5d55c",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16612,7 +16612,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "9ce78516fd2183906fbdadbe9be716be7d0fd6401f5196ba97b7b0b4ae39df86",
+      "spec_sha256": "a926c2d4b357741582ece1b4993564a99177d6b0f9871de0772c74955c42a6fb",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16629,7 +16629,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "25a1750f33c14c034458a68b4462ca7cfbd67b6431859aa01c46d8354da7fbe4",
+      "spec_sha256": "487f1646f37a0710e084731bdce8a5792e0de18a9caf2bb845d627c430df2c29",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16646,7 +16646,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "917713c11b1e9411ad7cf298e8ccd601c0e225b7fe4096581b5620146b879469",
+      "spec_sha256": "de6b8bf2ee5a5d111f4c662afb43c4b1e220d487789afba4286f9a52d9cd8ef9",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16663,7 +16663,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7a1723e1849a6ec3608b3a2a29be346b81b2bbdcc78513adf626cc52b24f6f26",
+      "spec_sha256": "28efd42b6115834f6d240f9de58de2c4fcd0b37bbef82f1314e5562c555f6d95",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16680,7 +16680,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e34598a25b0a920ea522197c5e7d440dbbdae16b8eca72c0c4291137b5b0a84c",
+      "spec_sha256": "87fea693155459ed740aa1db094a16a7a1d81d154ce714129546e8c2bcfaee82",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16697,7 +16697,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "491004ca5c4f09816755b803459df40eb8807771a6d4953a8fcbae4024d04afe",
+      "spec_sha256": "f4c810fb3d541e8838b6f5eeae14369953828aa921c3fc79e98e4258cf556cec",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -16714,7 +16714,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b09e6e2564a17cdce666e4f7d9522cb74a7b502ccd87f0333ab7a5f32cb6e590",
+      "spec_sha256": "3fbdabd7b5af286abb2633bd7bd6cc7375b2b3ee1bb8514c011295d177e41aa3",
       "split": "validation",
       "task_id": "DR3"
     },
@@ -17257,7 +17257,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "926fa8f0977f18055f30b923c1cb89cf922c314de211d441b46a540961d7994c",
+      "spec_sha256": "1ef89acaff37d50ea4b968209a07e3b1f822149ba905054ef22d13244e51d035",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17290,7 +17290,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a909134d1b4b537dfbee4edee55c0fe94f3f69bcaac504386e3d757179f40029",
+      "spec_sha256": "b53d587c8f27ff13d4b8faa82de6df2d9fd52db35d3221a3b0bcf92945b62d73",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17323,7 +17323,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "6b84e50d18e702c0d64b47da7125650e54a6c10675c5de6ff97029667e3b1498",
+      "spec_sha256": "e65a81cd966c160a2c9405ab4e666d98862ccbed3a90d1ba2a1ab9c7a30257f8",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17356,7 +17356,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "cdf17825f27b4681a7293002c3564d3f0e2d6824d1aa1950c8afe55f3fe7f96c",
+      "spec_sha256": "3aed8fdc89eefb37f8195e2b40afcf88eb38a297aae89ef86bc9fa135ae2a983",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17389,7 +17389,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b637150315d935fec8bae02a01723ef05ebd356b8ef03dbe2342f088ca77a2f5",
+      "spec_sha256": "581f3096d0f0aa99e9aa1af35430db30514894e1a911fb24e95250f0c37d4bd5",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17422,7 +17422,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b5f0b75ef1e725c358d3f2f8e2a6fefe8900da22364feae11d49f6b76bfa2843",
+      "spec_sha256": "621f575bd3ede27e736568eb0cc45f51f058be309d584e60bba04108f3473ead",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17455,7 +17455,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e0930b4df7a891bffbd69f83d20cb43f08792ce361f6f8b73777985a3ef525c6",
+      "spec_sha256": "0726cd5312d7daa5567fb59e5f8c79ef8b39bc0148405e8f69587e94076602d6",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17488,7 +17488,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "6e21fb54d6d081c8008b17a0e26586f0b80a23347954c458aaf2f48cdd5be330",
+      "spec_sha256": "b9d8c7438c4aa343ca9d2d35b1be48d211bf1d6c496e13f24e45f66d95bc08ba",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17521,7 +17521,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "ed50afde314d50ab4c643e4879a96d5d57e762ab3bdcdabbc7fee64b226c1747",
+      "spec_sha256": "2bf468fa91a2898c539fdc47736c4e559f68f91b7e2d74028a180e89a615d0b6",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17554,7 +17554,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c9bd987dc0d6a91df85eaeeeb96cb32496e350f607989240ee37e4426952a0d3",
+      "spec_sha256": "d9bddb70431c4292fa652196db64cb227fe582e365222e2fab015c1372536fdf",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17587,7 +17587,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "caedf74e0ce581f8d280eb412f2f7a74bcdfdc81b2f276167d4f874cffc907b6",
+      "spec_sha256": "73d97c33a8069a5ff9bfa37c0d754b6b249af1e34a19176422aa1e6c9f4afd7d",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17620,7 +17620,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c36253db8ffbd59dbe5ad9602d38256be13512df1ffbe12d184a0113395908bd",
+      "spec_sha256": "3f0471fd7a38c1d5ae1fcdfff44ccec9c14d8fbae2e42e537a90fa7c99466635",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17653,7 +17653,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "bf66ab132e2179bd39c097862e003f1f7b29d3c3b17c6704b73cace60d2ed962",
+      "spec_sha256": "7c0decfa7a6b182a770348431320b0f707edbf1af7c22c44cbc1c46d4387c717",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17686,7 +17686,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c8ac630d33096fcbebbf08ad28d8c337959e87be53202925675cffefbfa9fc34",
+      "spec_sha256": "745e04e44ee819acfaa9abe43dc02121e33d59995ea02aa3bb206d196d1d46f7",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17719,7 +17719,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "bfbb3a9774c5feacce0a59d8107db76a961dab925633024d4ae8ee7d2be6707c",
+      "spec_sha256": "692f1f3634424ffda640379772afdef5d9899015feed68f48b7a574ff28b4112",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17752,7 +17752,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "66ca8457a4d3111631671a819cad9046868609b7681247aaa3675ca8e8b4880d",
+      "spec_sha256": "ce1ae0338634d40479de1357532e5688b2814995ff358fb04c29f8c1fbe47ee7",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17785,7 +17785,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a2391871287abc425342380127c54601f011e65ca27daefc8e4a5c6df54bf766",
+      "spec_sha256": "b9599212b633c8d76c731ebcdde4f891ee914783211b0a1e5712caf9dab817ad",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17818,7 +17818,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "29538ed7ec630ce2d30e8501fb0fba11ffe91337ccc0b4aff13918f0a47e0cd8",
+      "spec_sha256": "9f04e04e9585a5ae6948afeb170adb5aed0b92a30c02c6efea76af0ae2d73d03",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17851,7 +17851,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "034b49f71dc071d43f09896719dcb3c2d421782e58dea5add08af5b15874c392",
+      "spec_sha256": "b92dd2edd7456231e29da2296d04d0f530409374ace8a6b8cbb2cd32209b65bd",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17884,7 +17884,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "2745a7dde83224bdc815e7840b368ac68f1f28b2b9d54564d6339b329ba33f56",
+      "spec_sha256": "d861538c47427eec2f3f21cd3e673400d5c46d2848512125dbb661b26a23a0f4",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17917,7 +17917,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "98c053c6b88e65b1955f514a339e2b568bd9e962dd1a90db70c17b4a6a52f326",
+      "spec_sha256": "5b0cb71c84a41e558027cb5bd088b95050524f8b0bc180103d55009d6a149409",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17950,7 +17950,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a24a9ba183f797c37ed0206be1a1a384f37e048e89e912843ef73d32fefec46a",
+      "spec_sha256": "93ca8b91b08b3f55dcf3f8d1e3351e76f759388c5b70a64380c134cc9101dc41",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -17983,7 +17983,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "adad808d4a717ac6513c4d564c7b602fa9d5c4e70df9a58ff8de2c8b318f6c5d",
+      "spec_sha256": "fb1298e396195688aa938caed83be7951e6ca1dea6a28d7360ec0510446a9e80",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18016,7 +18016,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e21eb70e90684f4cf16fb3a9c084e16d94ab2033f4562187b4b6d55c79d2e23a",
+      "spec_sha256": "87f285febf161fca9729b117c1097d1f944da2974cbc376a66bd74acc7794ec5",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18049,7 +18049,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f09d65e7aecd257d2e4bd6ee2647d10ca5684a8acb590db42a13f2af50f4da87",
+      "spec_sha256": "359f3cbd8e1bc4ae35371f3fa02b6608c783b78bd03cacee7ae3aafdac96ee91",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18082,7 +18082,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "2535f4cf8773d220d77e2e8a2f65b24994a63d2cdca2e4914fe9bc090a17cf34",
+      "spec_sha256": "878e3f80371c94e6017fdf61abfbe978d4b73bd4ad7c1bb35dad53b4ff0d17a2",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18115,7 +18115,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "117392c918347de15440cfa7b3d07101d34b3dded2266e4aa04e2e79f997f401",
+      "spec_sha256": "d06af3558e6c3de554548282a4d85b0b5145c9e2c19bfa1105903af72b2d93b1",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18148,7 +18148,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "72e6fd92ba083f98cb83893379e449a76683b6391c2348a708be47467ab93b51",
+      "spec_sha256": "78134be953fa4eb98daa66e57011ab801ff9402b7b83d19e29690237a3cab5bb",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18181,7 +18181,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "af684268b92de71ae797424549697e9a9965195c814c1a92aca8c0ea68103d90",
+      "spec_sha256": "a8dbcd9e76618ab2b0dce2ada0c4139de32c0f320ea93dd6e21bf5da9523258b",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18214,7 +18214,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e985b86278d94848925408fef23ed381035b1e1b10724f0f55a15b396b3c9140",
+      "spec_sha256": "7b1bfb21002370e69d821cb34e3b5e41d8a719f63f89f010337727c92d814de7",
       "split": "validation",
       "task_id": "PR5"
     },
@@ -18441,7 +18441,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "48400da9c2141e3f8a6f654f897d2f3553acd2468b69a0452d0fe7865137202b",
+      "spec_sha256": "861bd841bf94f44bdbc1b1a21f2904250044737eff7c708ce4d8972cf61d287a",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18458,7 +18458,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "54b7d0f02e6bd5842805c45a5621000c8a13cc463597c48dc82d191d231ccd99",
+      "spec_sha256": "1ec19137dc69bd0ca0c2a1b2513f5da34d78d9898273bdb56e5c4f00e4a575ff",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18475,7 +18475,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b10abcb80ec6e7041525ae05619db15eec1f89e84b1941932ea4219ed05925de",
+      "spec_sha256": "28a9b372db360599d80d1be18dc0b38e492f9ce5c555a0c3f173337789240424",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18492,7 +18492,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "4bf2f28473abdafc675c75f6d9612ed823b4b7da8f6b79ff31e98403d9f84bec",
+      "spec_sha256": "46f201a8160a1e0cd4719f0dadeee942ec09697e92bab76e52a8f63be0e33c36",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18509,7 +18509,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "423f94421e60b244eaf322d6f3fb76a22e02b0f6a9f0a8c605ec81abf8ef5f94",
+      "spec_sha256": "27a7747d2b58e123988c7b22be897a5c83f0218e94e38d0e656df067a242c9b6",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18526,7 +18526,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7ee2c39ea04d668aa1ac9f45b55465a9dfd5b42827d8439d789ec1449be6e8b8",
+      "spec_sha256": "c1a564576cb08a304ee9afd97dfc188c97621ad5a286e98dd04a7e9c60e613e4",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18543,7 +18543,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a4cebee106a5b277b8609afc57e83cdd741b9688f180b96b0f7cd9428d5d6021",
+      "spec_sha256": "ccc4c83626c2866d524e7ff11e9f46821846027c2c97d9585b231cdcc22d4ef9",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18560,7 +18560,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "5831102e769626ae44bf1448156158d591212cf69fa0eaea463cea85bb52beb5",
+      "spec_sha256": "34f1a5aa3d106c88c93bca5ae226705a0033dda719f9745d206fd0c505e161dc",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18577,7 +18577,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "70bcbc282685c0eae00e7bdc667d0b2985cebcd4ffd45bfc1682debd17ad3c3c",
+      "spec_sha256": "97c83c9d1c8c460e46e68d0c2037658a5074e7112b2e9ff96b1143dcfd296584",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18594,7 +18594,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e80afcc78e1f4abca0c273d0d0497a748634c2aaf79be934d278f2032e4130e2",
+      "spec_sha256": "3c697635418f046ca56c602192bd8253097a6d30ceedb5868ead2a93c8e1bb58",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18611,7 +18611,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b9950c3243090c1d9a94723ddf49908a498cf0388adf51c1132a6ff2b77bfe75",
+      "spec_sha256": "3e16844c172072b1182b1aa637f523b470a9ca03baf8f1daafe70c072ba14f21",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18628,7 +18628,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "4aa0912bbb8402fb72b8882d0087ce896f1198498d6b786bbfe1632ab244585d",
+      "spec_sha256": "bc7b921f1460c6d6816c9ac0ddf45d7a061903bc4ddae03dba72710cc1994561",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18645,7 +18645,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "95f81d20ec107eaf250deb60e3e9062096f4a28c011e8ae55a94313dd2b852df",
+      "spec_sha256": "45fc900d64d68274164706fab7bd485dc55aa7556284f5357bb20bc30d2aef06",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18662,7 +18662,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "0ae38f777120b63b4f4f6fa6012abce2cacb7c2710580fc6253a0354f634715b",
+      "spec_sha256": "71926b34772d4bcfbd07e52329954312c093e820d38637df431f236a613d17cc",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18679,7 +18679,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "355271ff12e0da6ee23f02448658c247f6fbb7a24307f2f481487cf528808f2d",
+      "spec_sha256": "41e236ddea9cad135ad34121291404914dceb5f16ba2505d02f52a23ab95e4ca",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18696,7 +18696,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "5b85864a2fd34e8e1ebc76c173461e88964b1b83e98b01bad2859efcdf5efd72",
+      "spec_sha256": "25377d3d4e002bb8bfba3b211352152f295ad3c125d85fe077ca669b826c6c09",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18713,7 +18713,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "68d148414c40db2133d8bed6c1da1f9d9095d65801a866049cf4da98eff5b10c",
+      "spec_sha256": "da5327acc039ef54c3d20369c52ce13ec859470c5518b6e7302d26abb331c19e",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18730,7 +18730,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "82eff0473022ea3a6d063d237c5f505141fec5f3b74c035d3599f07934b66d1b",
+      "spec_sha256": "d78ac4bc47aff878279c720a262dbed89417448bd95dc66384399999f4be6d20",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18747,7 +18747,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "877e6a61490ad721abc72aff0691e6ffc2cd236a86aa6d324bbb35bf1e137acd",
+      "spec_sha256": "5bc4fe5712ba7e7d8b58beba7550eb6ed6fe2e5a143e19c3ba575eb559b4de70",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18764,7 +18764,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a50c7f167a7281eef22f58fe1888ec71620ac5125958d02c1972bb5f0d7ba905",
+      "spec_sha256": "9da1af549b0fee0855efd2d2bf75adde9b8712cf1d8a5b5af4e51ecba5ad1dc6",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18781,7 +18781,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "8afa7f3be3ff21fd16d1d5d0840ce18b4ca91e801fffd2369068616183474ca7",
+      "spec_sha256": "d4603350fb215ff66a6ad128b51fe132ef522ee3138389f0522364eec1cfe786",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18798,7 +18798,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "cdfe80e8483230910b12c9e48db3ecd0fe9c9d24fbffc966ce44928bfc83449e",
+      "spec_sha256": "79630f06c7c6b6198a0c3eadb1e5a11fa129677a3466906ca6733cb5823639d5",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18815,7 +18815,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "bd71ecdf40cd4ecf3ac7d1cc9cae141a985a634612ed90f551110bd03b8d2547",
+      "spec_sha256": "dd3da59b835cc6e3921ec0364612aa9cda2c22951244d8c54ec859dd2025009b",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18832,7 +18832,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "da8aa7c04b2376230ac19726bb709f96c817e671f863bc9a9b5b90a0db5dc841",
+      "spec_sha256": "c57d6859ac26e8536b0ee1fa7f7b57401bbcf694e364dfc0ec25a4be0050817d",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18849,7 +18849,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "6bb01851e6b31b3a398dbd0e5b4f7924ca4250b816cc91836262ff47a62759f8",
+      "spec_sha256": "2d6e9d3c0461f6be90ecac7a664553dbfdcb6d68e32f7d27d1c3ae9acb68a749",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18866,7 +18866,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f01de843337311137edd12d20c5799e660ad86dadef8819809d2f7b469131a54",
+      "spec_sha256": "e936f303b403772de7207b494955d8115ba3bfc2d09cec14676c0e9d77c351c3",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18883,7 +18883,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "da630d6344b7929cb4a5af9c50a93cc995e45601ebab67702836705fef44aea6",
+      "spec_sha256": "cde2018d5a8e9381bcdd8f8806a6e7bb28c83307974cb2f5a3e5da4e9b52e531",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18900,7 +18900,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "24127414d9ae9909d166a9ebdaff16b370ef901071fbf0bfcb1b28da97e1046c",
+      "spec_sha256": "c406d902697d6797abff49df220de43a951fc884d880470dc817d3280413e951",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18917,7 +18917,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "00ade02e71b4b5f9429b7ef8c03285afc57cc6b06ee9f29c4151e0eb9dbe7dd9",
+      "spec_sha256": "e839db3ce938eca13ec71aa4847043dd2756065fccb40628d1184183b2103f62",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18934,7 +18934,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a176fd2daf1c48ff780f40e6f044c934e1590ec7fcfe47830741d6b87b5bd501",
+      "spec_sha256": "40a43515f0ddd971bf3268ae680679baafca5ebefd5e28766b7fefd712c9a19b",
       "split": "validation",
       "task_id": "DR1"
     },
@@ -18951,7 +18951,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a78cb92330ff8a63de2a8a9209580d389461fe57ea13932d7d0d02f4b2530d0b",
+      "spec_sha256": "97f1068b6586b9996072d69b447637743e839e90b788e0c8d801b642e2975a7a",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -18968,7 +18968,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e73fa0ffae41606a0e917eb449fa75ce453b058f9406bd478e2077dd5c945409",
+      "spec_sha256": "db60a38556931e97fdc2a63bb08472626e9c03df0b77d2a84ce9fe915b5682ef",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -18985,7 +18985,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "55f66af1ff28047eecbde52f4ed2c3ae775642e35b8a9ac7f1723c727a5b8b1d",
+      "spec_sha256": "65575cb153bb68a134b6c729398bddae0553e9b6bfeda7c04b911b7d6ae1cd5f",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19002,7 +19002,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "4c50b74ec3ef30bcc32bdc9f667d2ecda31be1b9463bb9b67bfd40443a702c40",
+      "spec_sha256": "ca8c6c500bd2d14345e71c2f284736fda0e2405c26d97fdce195c6fd82665a53",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19019,7 +19019,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "aaee0b9f7c54980b2eeba98a9b918712952b33a0027fead9d09735eaebf6995a",
+      "spec_sha256": "b865890df812cd16779ed9ed2def5d26a66768050540717e8dc5414e2b6a46f5",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19036,7 +19036,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "db093a21f5d65f088bb8f98c2892134ecfb782edf878bff2ea3cfec59f309a18",
+      "spec_sha256": "231b543f454af1f5262dd7a08438eac33c5c896df37d99cb43d0fbd227ae827e",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19053,7 +19053,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "69f0a539cc249e8b5c0a2e652e8d4992ef9503e1d84f704d04f9270d9eb4591a",
+      "spec_sha256": "29614db2d8df9093f5fa0e4bafcc53f29a4a84150648828c4b3af18d954058ff",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19070,7 +19070,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "8c2bdf15a904721a6cf1e5352f662ddd0314d7659b86fbdef5b2fdc607c34de4",
+      "spec_sha256": "bca698422c1c74bc74af4071f4cac9a904758ec62d9c9b0f1c6f58b1728ad045",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19087,7 +19087,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c36226f2f7d7a431ad9a46b97f746c0d0f833840a007d043d73db04158c08534",
+      "spec_sha256": "98f470366998260b0bad0db947025d40e86c5eb50f66e14e0ff8cf41608639a6",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19104,7 +19104,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "31a0f985a8643aa31fc177e88462310ec5073db3864264698893b996e095deed",
+      "spec_sha256": "2349b6971ec7c734594bd2dbe382d69ac06374f8b95e5bc8ed009b570778af2b",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19121,7 +19121,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "55bf43de244df2850105d81a8aff114350cbdef364b8fd9a99987d5a2bddd3c6",
+      "spec_sha256": "de8cf9de4cb9f6adddda7fdceeffb86e15e6f12425599597441fc570a2bc0f63",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19138,7 +19138,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d29c5786f6738fbb0e08b45765fbda8b78a6629d33acbdc920020a84c8b96a2c",
+      "spec_sha256": "1debfb751a20c89a55f7fea26bafa41c14b6aa173b629047fd37dbf28d4e68e6",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19155,7 +19155,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f860368f9fa291838f40f87554030abde38f43ecf09fafb10dcae47fd2bdbcc2",
+      "spec_sha256": "d075360c77ffccebc284c260ef6c28c303c70c0a0a65f827612579a03dea0172",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19172,7 +19172,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "e67916932377baf111069d1526b3ad8c5bae0d04b640492d1e9e24a55b47e768",
+      "spec_sha256": "bc14112a80e02b45c014f215228dddb09b8844a737ddc3a9aceda34f8321bca8",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19189,7 +19189,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f10c49c919a1def9cbd6d26c9c8c4dd1a4b7dc91284d0eca54f40734d911e5f7",
+      "spec_sha256": "3916e1dfa6b9cff318e852fa88b492721ba764378a68f8a03ac68ec270a964da",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19206,7 +19206,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "cf9f510a14d01abf92930774e021d8e9c943e6bcb1c0586a47cf2a169f6cc729",
+      "spec_sha256": "69c3ddde11e8776e6844fbb97fc13b6f55b020ea0319b6822b13b3b0240cc78b",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19223,7 +19223,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "88d8cca50d197af4bec16e4bd4021d9fc9d79e09f951436d3fa6425872f93f6c",
+      "spec_sha256": "047af58e2e20bb5ff423e90757052f66bf1496c0c9e56296cb54920781afd10e",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19240,7 +19240,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "f991476d859980c2a524d10733cbbb68be0e80d35294bb43685f924f76aacf94",
+      "spec_sha256": "356388e0ae7f2ea344c7bd83c32cce31d1c7ef2497a0b7482ef228ae04e63751",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19257,7 +19257,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "eb0b143572f11bd8db08991b1f115cdbafebbf5e08198356a76a73a6a541c25d",
+      "spec_sha256": "322ca2cf0e5f89ef64de6826b756c825c68fab2e2b504f8ee9503a9a66ce7d71",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19274,7 +19274,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7ea0acbed82683b4d40344a8aeed8cf3d7bb5691570fd1c71ba8cc6bbc88063c",
+      "spec_sha256": "772003970f1ffe91245b9f47e7042fcc41f1a26c56793ce6fce022f61925bd2e",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19291,7 +19291,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b762f0b60cefca54332517813d689a8efc2b4a842fd86fdc794bf49a782c8813",
+      "spec_sha256": "c155922bb45643d56437b5d10e93182817bf33831d2fdd1ebd0610ce0d0e543d",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19308,7 +19308,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "5ccd6d2f7f62a5cb5b3bd6c514ae06cdd1df048dd9b1fe800e20791bd397dce1",
+      "spec_sha256": "1820f153abff5cc31fd89244b951d560a5b0e57816d71d2543823d1da1c13e62",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19325,7 +19325,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a3873ac5d561a4ab81c7e6941eb0ecacacd3073c3c8f3305ae5ca8b68eb49699",
+      "spec_sha256": "ab4e8c2aea4fd4621b0d031121a316df0ea9d89918c898a921bead3768c6d6c9",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19342,7 +19342,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "45580f47ebfa0d323649f2b9489bd7885388652a25ac6649feef139c075ea92a",
+      "spec_sha256": "150943e63fd217020113363f0449d4a995b304677e39d5c62baf1387b5377238",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19359,7 +19359,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a8888c345f0c1673b6a7ed3028f1385ae224ddab38991322e83adb8d2ca0ca7e",
+      "spec_sha256": "8ee2ac56b67f12a3ae330e3cf9206593f4c6414961acaa2e9f0ac482add030cc",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19376,7 +19376,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "ae4d0ccbefb1d5f12628970c593f1e59a2ce53d63a21bd0d0900f85cea20cb1d",
+      "spec_sha256": "9fd33ca09e10e5edf886c6d4ea1e88f3bd7d5c6a5632bc628bfa95d1f647aefd",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19393,7 +19393,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d72b5c1a08592a220febde5dfee981042012451643c4bbed76f23750b20c5dc6",
+      "spec_sha256": "05d7ef94a763260f4498056fce23c94ae5926602dc71b008257db5b5a117db60",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19410,7 +19410,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "45033c542a000cbe89a71aaabedd2e204dae94aa87f3ef19531a1f534e25a75a",
+      "spec_sha256": "7d2e6a8f8992b29d67b73719a4ba7d82d51d0875ca1c6b88fe17dc6d073f0286",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19427,7 +19427,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "d92f9679a4a6ba07c68cf6d87bbef98e484a4846769ba463e43f16c1a5419c36",
+      "spec_sha256": "eee0074449cffaefa7b72a136db66c124d8e6affb21bc81feabf073d8e8ce7c3",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -19444,7 +19444,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "ab83c5b7ca84e592edc8bdadc3bd4ff6e3f9b09cd3efbbe9dc4d6443868ea280",
+      "spec_sha256": "80aff45f96a68b20347d85e4942fea0c335444c7520fd11ec9b5b327c9f16ff1",
       "split": "validation",
       "task_id": "PR3"
     },
@@ -22350,210 +22350,210 @@
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-0d5a3c891a8c8ed8",
-      "spec_sha256": "eb9aeb21cb02e00b2f2e495585b25c52990f879dca7632b10d2b3d594581c39b",
+      "spec_sha256": "d8be1c3d0075bae7857b6f032ce8f2e4917eb29587d0525b66f1badef72e5198",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-106bfaca5142f64b",
-      "spec_sha256": "30d946cc4fcd4e83d2f1a6acdc8600a7ddbaa17529dd6d326ff270fa31dc5cd1",
+      "spec_sha256": "038b826cbdf25f510984d47421fde12d319fa0e18e71e928edbb94a5a54ea1fd",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-11a6d83bc00a223c",
-      "spec_sha256": "d0eb3f19dbf9b624d424b3a614a9cf9594ef039f05b75849b8cf8a63634f45d6",
+      "spec_sha256": "a1cdbcf574e323bf0ad8c46773c2eb50f7892d72d3f883c0058eb43d38240f8a",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-2d584eb51dedd222",
-      "spec_sha256": "c26d683f75346ec03b748b512985c549e48f3fa3e8507613fd4181abf889b3a1",
+      "spec_sha256": "2f946461ffb5a5293e4f7e1ce7dcf99d42b0a2b9729f8a8d19b38a34381378ad",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-529bd6fb94ef7c82",
-      "spec_sha256": "4757b4b7d3803d128f0567bf60795fa949763cf7a7b8ebd5b575a528d25cfa1d",
+      "spec_sha256": "e09f0de37ee5f2a1005b36316cf077f0012059c257a1d435cce2fb71519cd131",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-53035371a950cf03",
-      "spec_sha256": "b2e979c78e7532c955baa4791f6ee1801bd33df154f8a4b9e749443c850ebe3e",
+      "spec_sha256": "0c0910dbee5cd059499b98b424401d1c27f95191ae7d679aba0680e8a730bda3",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-9b5148b876620d68",
-      "spec_sha256": "59a8c5a0455fe0c9e025389b93b02bf7a309b1aca996678c25de08ab65bddba8",
+      "spec_sha256": "bbb18fe179f0a329b82054760148e1d6ea05e7cf71ae00494cd139e427b704f0",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-a9226fab9a152e6d",
-      "spec_sha256": "4f80182c3fef4817d2466ea051db21a7b2399d5f1dc10df0e9d722b74ea8af25",
+      "spec_sha256": "9726e6cfac2e21ae453f431caf1d4f15285abdb3248fa0581bd88ad6596aa0f7",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-b9ef5eb9f3ec2b93",
-      "spec_sha256": "8b908b2549b327527223387885231a51348a1c9c2e03f294b20553a7f4a0ed87",
+      "spec_sha256": "9096d286f1401da9c690572fe13608202d7e1e569576794508bd078015a1acb0",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-CP04-easy-f15b96a171ac2aa9",
-      "spec_sha256": "eb6038befd4dd61ec8acc90d4f5bc334ca648406a62c529ec56cd6d3703450e7",
+      "spec_sha256": "e6318e1b7e43621a08e9a1eee90d7ce58149af3097cad5d73227c184564644b5",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-0b9b88e8641221d7",
-      "spec_sha256": "5892579d62ac12d465def5dda715755b882cd7f0cc77b51b1791332ac8940d93",
+      "spec_sha256": "55242d87145d6af076b26df436fd5796210e76014f926512249af1cb35207850",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-145cb9fd4974eb1d",
-      "spec_sha256": "668f3e4aefe275e6d72f68193a1ca401cc6cd7bcbd2247c088e07e08cdfe9987",
+      "spec_sha256": "d54ed426f2635ce4c2bcac52b27431ac1c612258d5f534460b1344df3493ea7f",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-1b30c770ea45a16d",
-      "spec_sha256": "b189b1bb155dadfb95431e41254a181569c7aca3740d22c5a7c314fe189cf21a",
+      "spec_sha256": "6ac1211369aeb11c4fbfb6e09d1d234f6217be1ab8a64f9476824698319b2882",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-211ba84a18746c79",
-      "spec_sha256": "c5656a958b5cd02a6a1572ecdd4d64174f670c05f3dc1f732b3a721b9b40b3bc",
+      "spec_sha256": "12c7eab01948721851d07d2a0bcfde5e5a507f31200c1c051867aac14fdff158",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-2de94bd7b6f66025",
-      "spec_sha256": "99350658e976200db0e10268a6b1ad8ad8b4426fcbaaa5546f793471449f4b62",
+      "spec_sha256": "fe31b0458a4e73d06a548e8abc01dcbadc03bddeb3e2b846f265cccde858ca54",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-7854948c2b5114a2",
-      "spec_sha256": "e60bdae9b02938c121fb167fe5ffdaceaeb74dac64b8b4326722c154224eeb87",
+      "spec_sha256": "f5208d9529c9d304f8a7a46342136a92661a8619078194ccfe3e4d2792dfaf75",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-a845a7c7acbdaa42",
-      "spec_sha256": "359063c11d79480587fef7caf0bdc280580dea51b21e10a3e41accbe5dbdc9cc",
+      "spec_sha256": "c1bc8164f1b3de285e88a51870adef4e26172b4daf983034baf1858d5bd8a512",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-c312e57f27b91287",
-      "spec_sha256": "aa03f690252d48166a61f9ff7956934c7c9c814ab771238d1e7db9941a5608f0",
+      "spec_sha256": "409e63bcd6ae7a69519e63777fe8a66586e2d55aced0b6699415e8f5c2826957",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-d94929ff4070ed15",
-      "spec_sha256": "278e677912c672d52e44a595967d54ff3954e8cfc8d774591b2398c74df11d8f",
+      "spec_sha256": "74cf7984b45898b96ad2659fc8e87bae1595e5f3d272e4a05b42b047132d751c",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "hard",
       "instance_id": "VAL-CP04-hard-e8ea86b1062c931c",
-      "spec_sha256": "9f254e4481cccc32df01fa78fbfddfa63d5b0899da7daf28d6f41774c9c2366e",
+      "spec_sha256": "3444d5033697aac0c9899c92b39dcac5dcd569750d8f3e1e93b7c47171703555",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-0b6d5cbb6f9edca4",
-      "spec_sha256": "001ddaca62771144d78013da2f0955994e8563b5490c116026e140203256d77f",
+      "spec_sha256": "e46f0a4007444c145b0a72d9babed84c07a03c69c070f0b50890242dcb3247c5",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-20ad7b457fa2fccb",
-      "spec_sha256": "f8b79b1e8d6a105732683bdb396298bb00aea73787fd28eb07cd5ebb1928bae3",
+      "spec_sha256": "32d607e97941950d5bf9f31b052a24b103b35165cccec15052119c893e291b3b",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-372b7fca90240739",
-      "spec_sha256": "dee6ac001ed3ef648fad8c2016b52daa8975edc5daf8c685b283b99d0cb7b3a3",
+      "spec_sha256": "c8dafa5850d251f5751032951150074386540b325dde80995eac7c69378a40b4",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-4c1a1a5b5d33b749",
-      "spec_sha256": "9e46de47c1c4a0534c1dc3a1aa255b9b44c724ed21c3764d77921f238e9716d9",
+      "spec_sha256": "cac9399167f8763b38e0b0077b6a8bb36199373e5739ebfce6fad8145c6e9bfa",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-53dea7b1fbc501a7",
-      "spec_sha256": "5de10d097ca2fc3f511721e9e16e499f10eaeb9417fc7d29bfd0104a22f05a4b",
+      "spec_sha256": "1e6206f76c5ff113070aba35aee285478ee1b24a0b7fbb8f023638cfbb6164e3",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-a1c39fd21c2dbcd5",
-      "spec_sha256": "0244cef90e8ce846bd1d6f3794c97ded6fc898cabfaa110d543fded8a89989ac",
+      "spec_sha256": "e84dbb7142e423da7c0c80bd320c50cc664b17dc2e411edc871ce0196a020f07",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-bffc1db83afd87c4",
-      "spec_sha256": "27c8164752789fe1d2c4a8478273c4fef82c580219686b46cc685728fdc12773",
+      "spec_sha256": "eecd5707a8c84293fefb546664de01a096879af76e0946408ae6d90f65f3927b",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-f04b5b025d24720e",
-      "spec_sha256": "c180c31c3b16f7a7280b100b5e746f3b1934f6c954d533832b525dec21b0b761",
+      "spec_sha256": "3248a1d0be0f1a8b4b3c187551ba4457a806113146a59f05ea2b0542748db64a",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-f0c43a4b6135d302",
-      "spec_sha256": "8dc640abe1fdd59fc4c7160bae1a1a84d5c9f62d99fbf35a3aa922a57dab305e",
+      "spec_sha256": "2dd06d45a0a656df3d8bd04b50efec95e15fe2e89328850dc909d388ebcec615",
       "split": "validation",
       "task_id": "CP04"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-CP04-medium-f312479ae76c63bb",
-      "spec_sha256": "33817e184b5f27a0609e8dd97b0cad2b64b4b7ac1c9d2bf1e8270f8c06f873ab",
+      "spec_sha256": "adb7e4dc9b87ff87fd8b9c9e0adb0f5cab34fcc44acf429bbd64934624bdff38",
       "split": "validation",
       "task_id": "CP04"
     },
@@ -23302,7 +23302,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "b13556fe86f021aeb9abeca6700eb041af6593aae90a2efc4af906e468ed7f81",
+      "spec_sha256": "c09f44ef00849f10616b2df84610808f1c553fce4ca988215583c027f615fd54",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23331,7 +23331,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "3894269de6f003e7401039c0c1397eae409690637ca2ea5f655daac24ecab1bb",
+      "spec_sha256": "8ac51c97e4dc6c10716d4c1e0f69182702b2379665b29e684b66b018585b7dd2",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23360,7 +23360,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "284573acb0e9af2d6175f98c800df247f4172ed414b4905b53ecf827a510ece5",
+      "spec_sha256": "c58badca086048aeeecaa49d5f2174a8ffff82e39aeb82840f584050cfaa64a9",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23389,7 +23389,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "0ad1ffa7c57a4c619ccd30a0bec58b80c226718c698ebef9e40a7d021375dc90",
+      "spec_sha256": "69041513a5c90e5b6b4f8eaf99075cc5b62428e0193c7a2bab1ff5726f3e6686",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23418,7 +23418,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a990db36f65f5a6cb485814746a62537fec658eec90480611f43cc7e79b82b17",
+      "spec_sha256": "1afc10e1bc666156e6145c702fe4b1f07e20b182266cf73a487e5f1ea292230c",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23447,7 +23447,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a53496555af78795840ebec4e1e547c72ae0cba7816b5f1e7ee18164646fa585",
+      "spec_sha256": "6306775cb86410bc5e2e379e48622db728f43844826313c2d7fc319c600f71a4",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23476,7 +23476,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "8ff35f13abc971b0ef327a9b3d4a58ed1d8b65f9240549e3524aba0791f34b2d",
+      "spec_sha256": "780f89c8afa2cdebda58c521861fbde95be51cdae66e3a56f041075e1bc279e0",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23505,7 +23505,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "239f8cb69ae93060062eba52491ba80a55d6a49515d23b6a1139102057077cc0",
+      "spec_sha256": "505f0f4ee875df91d2ba48d116de8e2952923dfca9d3aaa30a8a97ee761f5926",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23534,7 +23534,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "0c7038f0fb060f64e7933b3d439241ba4a9e27613ed252cde2a3a0e9aebd9df7",
+      "spec_sha256": "f3c0a67b60b665e18ba88eb8e68ef6f0deda49724c9c28bbaf9a62057f8d546b",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23563,7 +23563,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "730af1b27b6cba7b930c3d74934111f1fc4810dc79d838dc004c74ded846f336",
+      "spec_sha256": "bfdcd80e003330b1467efb672301716097398dfeeeeb06988e39769765df9f5f",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23592,7 +23592,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c16c72e599632c5c6c55078ea2897cf0d86ce14691d2920e609ef53649a94d8a",
+      "spec_sha256": "7e1155a4945b0d191398962850c65326bda3c2dd96dd43eb4e894290fac4bd7e",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23621,7 +23621,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "70f72e9072c9fedeca70c8d025dad2e001fadda756b05449685fb469913bbe1f",
+      "spec_sha256": "bdbc8021f55ca12452fd8d22ab0c165aa9430b9e80f9738da44f4bf9f1a7eb31",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23650,7 +23650,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "0400cd91eb8e3d761e9a0ac51c216ffee2822172cbe659edd3858ea8d87f1d3c",
+      "spec_sha256": "3ddf4439375611fec9fbcc07e85d35fd7fc229b4c8d35cc7c6f3cf1eff637355",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23679,7 +23679,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "64a83dae81b2c3846465b2db8ada3598bcb86aa3ea388d0471a8a9d169ca6916",
+      "spec_sha256": "027583bb52864de36a6150754659f45086b249022b522882bbd6bd0731768568",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23708,7 +23708,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c467d6690ee20687df9bd2836fd84dea11340eee05b3b927fbab3fad121246ab",
+      "spec_sha256": "48bea76e13355daa55fda32107f6c36ac8aa2f4194ced48b4a6baba88f777241",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23737,7 +23737,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "27e2b83fd735d5a0f85463fea00a2f43e024c2b26aca4f318470c1a55c0a0047",
+      "spec_sha256": "f353e5cd025363df7a9ebd59d43956313bd1ea66330632d69c4a7e7a2a8ada0d",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23766,7 +23766,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c4e20fecb5be4ec78f95f6a1110566e3440e30b6a70a5cd3b464e64d417e68d8",
+      "spec_sha256": "a6f013b702f99530b27c0c9dd9314460d0725c3ffe283caa8185746bdae83786",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23795,7 +23795,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "11143e3ce7d93ce090770c8e08778cb7a2f250ab76494499d6cdc435087c1b8c",
+      "spec_sha256": "4e9b3494c8f57f78e168dddbf636b1e6b7b37f904de9aed08d15d34e00fccd5e",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23824,7 +23824,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "fcc346eda179eeca1f1a99f45c933dc28eb92faa393bf2abd53c4af2034787b2",
+      "spec_sha256": "2cb9a9d4d42482f2cf7bae4e4713f72e089340dd41a82b4434be239911a92845",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23853,7 +23853,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a6441bcfe176a2c8e4998afcfb9a3d40e786fd421ee3943c1932916d8500c941",
+      "spec_sha256": "85d1d626e53d20218db38af2081995b22960c8ae5303cc805243b8b2dd3e7ca6",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23882,7 +23882,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "7b457c936015a3ca49f972fddb222fe53583c24db6f452f76e7a6fc2aab8267e",
+      "spec_sha256": "af00a05dfc604f3fa162c2f2d99f12e6aebd4194636e04beb7c57a0d3b08769c",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23911,7 +23911,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "5c4458045542096908254d6c571eca44719d67ca5ab42ccac5499119bbd2f2bf",
+      "spec_sha256": "2ee0824a350c2c82a8e8e635e79517682a4a43f78202b8dfdd5415e46fd64659",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23940,7 +23940,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "a9230d2c2920a9116e029940fd718ff44d86b4948a7e22f99c6a41d73788b818",
+      "spec_sha256": "1f869dc895d45b4e0473ae96fc94e16269dcf21d80fac300bd9e8fee7f7e4b86",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23969,7 +23969,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "22f9b7ec1d2c2d0a6065e2c38aec57e22639312df49c2a93a431b1af4d4bc032",
+      "spec_sha256": "20511d0b3990a8320585986bd4e902fd40be33c292f434516055725eac036316",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -23998,7 +23998,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "18190d0ae08fc70403c858d2c94d5be205209c45a75f513ec1e26481a4bad1fa",
+      "spec_sha256": "171f331dc3d3b386ff0a057d4dacd992ac65e6622f02f192c9e968585aae96ca",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -24027,7 +24027,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "ac283bf89cad57a4f7f08a6c2136a57d5a6b6869e85bf2ecc51c7eb9a3aab8ed",
+      "spec_sha256": "008f5f5c67351102f158fef3ed36ad932ede092652c27783822694a92b473283",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -24056,7 +24056,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "526ff02bc1798987035657a61f82672809e33e6cfc6ad581ab88fd9e29f5c260",
+      "spec_sha256": "1de685191db3348c61b0ab0bb1810ba766fd0f3da7f70f86bf0ae3b162da3742",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -24085,7 +24085,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "dc751dab6c5da1d21109c8514e88f405bc6ff6c44ef8298a584bd370cec9bfb7",
+      "spec_sha256": "75d4603e269b5144c0ef432bd282b1159772b84ecd5460f4b0d3fad0943fea6a",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -24114,7 +24114,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "c96ce1e53f24f69e45373ad0244d185362ce3ca788204bfff3291dd7ba862efc",
+      "spec_sha256": "7c76980ee2d9c9d5cb1e8b91c43008f75c732ee09b9bf06d692e9129a65c1afd",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -24143,7 +24143,7 @@
           "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
         }
       },
-      "spec_sha256": "005c53b614be51c562767568715890666d151724dd189cd088ff0f1bc8c20f71",
+      "spec_sha256": "aab4bce49a136623507d06c4579003c084f0983b5364b6f46ba1fc55ddf91ff0",
       "split": "validation",
       "task_id": "CP08"
     },
@@ -26414,140 +26414,140 @@
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-c7168181ce035b8a",
-      "spec_sha256": "170a40a37dfc57a905db54b97235047515113dadff3c83dd1ae845141457c3e5",
+      "spec_sha256": "a186011ecce3b9be1d3dd034b9d12699bb4a28bdcae3073c1c5cd68c68dca15c",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-d8e22604aeef9673",
-      "spec_sha256": "32615369bab6fb803799159050fe71bf7115fe8e7baf3d642ffd9e96574abc72",
+      "spec_sha256": "40253447facc47733aa81de9c51679f2f229d7cce2b5ab525773eed14aaf47f2",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-079cfc1120a625d9",
-      "spec_sha256": "8b24fe3d747459a07951c2294f84cbb5eab128369a10a07a53ed2dbf828281fc",
+      "spec_sha256": "756b62ee3b0e4ae88f18b76940199390f7068a74b51a7ef668396bc537604a81",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-e68199e5f883a625",
-      "spec_sha256": "f0728ad93ce0d9a21fa3e93966688e499abbf064a4eb2719c9f64c295e8ee375",
+      "spec_sha256": "051e53ecaf9ac1d63458130130c53cc2424172dd371a059fa725630cdb25ebe9",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-a30358aabc182af9",
-      "spec_sha256": "d59c48e6d05aafd4c10ee6b61dc7017ce7ffab5cba4af9e53a8f201665c107d5",
+      "spec_sha256": "204adf7ed9e1b3f655b2b06d90c19bb678edfca6390c956c9cdcbfed4244687e",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-dc85c390eeafd16c",
-      "spec_sha256": "c547d7e2df53ffb0eb7bbfe456d317335732e1fc4135bf1fca7011d5afb8e246",
+      "spec_sha256": "67d70b60990462ce7531622fc39657fbda70a35f2758aefea1d2e8134e9bb9ca",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-e3cfcba149c7f86d",
-      "spec_sha256": "1c0ab644e3c6b32e00818f253a91ea156c15530faf42caffeead408c823da57b",
+      "spec_sha256": "93d5e28c128cab2577af1c7604084ac0ed068e7efa4879e6956039b45b7bffd0",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-d718fa4c9940f2de",
-      "spec_sha256": "f18584647dde577519a00f4e40ce0c46b0ec09a2f24460d1ea0b3a9cbd873596",
+      "spec_sha256": "133856c31161b0b1a3781164cb14faad8bc4b291c35d2045ed7659f4bed70aaa",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-f9d50792af861fb0",
-      "spec_sha256": "cddf82fed84f076b11ae4ca64e871808ebb09e87f767bd526c522355e680108c",
+      "spec_sha256": "9f1e08e5f4de2df6aeb5e7a360ff2bd1e7e98d64fc6177eea1e97d4df1f811e4",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "easy",
       "instance_id": "VAL-F2-composition-easy-c7f5df6629f34eea",
-      "spec_sha256": "9d6f8436f9e5bf5e3132cac159612fe8a5377c6cc236286ed647dde9d6730415",
+      "spec_sha256": "8ed5a4b8c642e592d633b6f9444fa8cd65123017ff8a6ddcdc3c33e2b78f0774",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-bf227d5ecc335e88",
-      "spec_sha256": "4308a28970375d9562dc52b2eed4337fb97c8df1da61706ec1f94da33d79c498",
+      "spec_sha256": "2bfc1373cd30a23550100a7ff9e1cee6160513a05dead155a39ce5ac8f02a310",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-08e718d9027f581f",
-      "spec_sha256": "ded00ad29ed4d0eb3c0527a0ca4457b088f4ddc2b7cd469be077d547b3e6e2eb",
+      "spec_sha256": "34f565e7319ee24041067388486572328d7e046d20cdee4496d4333c82d19e69",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-6b82d27906c38cb1",
-      "spec_sha256": "a7b9aa8c8aec73c9cc420d3cabf96da34c0fda0df18de9d5e436615d139b62e6",
+      "spec_sha256": "fa6cae8dc822be60f4ce84723f470847e9d5ac095ce87980582ccf001db0fc52",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-20611522cf825771",
-      "spec_sha256": "2ef4b0cd1c94a2a4751363482b93aaa45d33d14adbfc406af52cb9a7ccc3a8d9",
+      "spec_sha256": "f57e6c6654663cb6ba4ffdd060b7283ac8261ac50d93911681a4a7787457600f",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-cde85ad47bee23cb",
-      "spec_sha256": "f768135d04f6edda27d1c1f711e8c7afe647f24eac7f1271e92e0c8fb86bdff6",
+      "spec_sha256": "fa1d021221b9c2304745836f0e8313062353b44bb34eb086fdce251e903b2821",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-753c3543011ef2f9",
-      "spec_sha256": "699405b3acf379b8e36259963d7295b73285542aa3721797c9d21118e1682e6b",
+      "spec_sha256": "2285116d120cbaf601adbebe062d8140a30d6beb3ac873d32c9a40c7da5a12cf",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-b7d8abc31c4a18b4",
-      "spec_sha256": "25b387d805072f9550f968d08206f1f477598444a6fc132dec68a25af635b208",
+      "spec_sha256": "c8472b2a8383d3dcd141b34ac518c2ea27b6800e904c94807e323cb61773984c",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-e0c768292ca5c931",
-      "spec_sha256": "430c28394afe38ecbd926b9a8911faeeeff89f250dc3ad5e1451bb743ea7eefd",
+      "spec_sha256": "7da1fa4002330f7c9ada25c70590b88495d7e9ff730114c8107358450c23f118",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-238c913659d96151",
-      "spec_sha256": "f5caee3e6229ee7167d306ea64a23193b925c332f9373bfc0451778e0d41a72d",
+      "spec_sha256": "4e1385e470e534a99e687cdc6a19560668c561bfb9e74b419ba96b5da5b7b25d",
       "split": "validation",
       "task_id": "F2"
     },
     {
       "difficulty": "medium",
       "instance_id": "VAL-F2-composition-medium-75545208dc663d5b",
-      "spec_sha256": "4d5af05d5731f97e925d95e34dc7c280b4839891989ccab7880f96d904e80107",
+      "spec_sha256": "12ddcbd7c9cef5f2e5276424efaa8cbe5ebb50f613a6a11ef9fcf20a7a78521a",
       "split": "validation",
       "task_id": "F2"
     }

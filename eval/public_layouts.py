@@ -38,9 +38,12 @@ def validate(spec):
 
 def verify(spec):
     """Offline: verify an unmodified example against the released catalogue."""
+    if spec.config.get('layout_split') == 'mini':
+        from mind2act_eval.mini_layouts import validate as validate_mini
+        return validate_mini(spec)
     from mind2act_eval.spec_identity import spec_digest
     raw = files('mind2act_eval.env_cfg').joinpath('public_layouts.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != '8bdc5923773eefe16308d2be543a957f9cb13d5b9de70671d4f1f8df2d25239f':
+    if hashlib.sha256(raw).hexdigest() != '43a843e578379a5c9347ce2428a84decb2724891320ac96197a982d5b5378f56':
         raise ValueError('public layout authority bytes differ')
     validate(spec)
     row = catalogue().get((spec.task_id, spec.difficulty, spec.instance_id))
