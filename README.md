@@ -30,7 +30,7 @@ Mind2Act World evaluates memory, physical execution, and tasks that require both
 
 ## 📰 News
 
-- **2026-11-28** — **[Mind2Act Mini World](docs/mini-world.md)** is open-sourced with [1,200 training episodes](https://huggingface.co/datasets/Mind2Act-World/Mind2Act-Mini-Train) and [720 Clean + Random evaluation episodes](https://huggingface.co/datasets/Mind2Act-World/Mind2Act-Mini-Assets) across 8 tasks (`M1, M2, DR1, PR1, CP02, CP05, CP06, CP10`) and all 3 difficulty tiers.
+- **2026-11-29** — **[Mind2Act Mini World](docs/mini-world.md)** is open-sourced with [1,200 training episodes](https://huggingface.co/datasets/Mind2Act-World/Mind2Act-Mini-Train) and [720 Clean + Random evaluation episodes](https://huggingface.co/datasets/Mind2Act-World/Mind2Act-Mini-Assets) across 8 tasks (`M1, M2, DR1, PR1, CP02, CP05, CP06, CP10`) and all 3 difficulty tiers.
 - **2026-11-19** — The technical report is on [arXiv](https://arxiv.org/pdf/2611.26444).
 - **2026-11-11** — Per-task costs and timings, with inference benchmarks for the evaluated end-to-end models, are on the [leaderboard](https://mind2act-world.com/leaderboard.html#efficiency).
 - **2026-11-10** — Results for the first four end-to-end models (π0.5, KinRT, X-VLA, G0.5) are [live](https://mind2act-world.com/leaderboard.html#board-e2e).
