@@ -1,10 +1,14 @@
 from __future__ import annotations
 
 from collections import Counter
+import hashlib
+from importlib.resources import files
 import json
 from pathlib import Path
 from types import MappingProxyType, SimpleNamespace
 import pytest
+
+import mind2act_eval
 
 from mind2act_eval.budgets import E2E_BUDGET_VERSION, task_policy_limits
 from mind2act_eval.contracts import ConsumerKind, InstanceSpec, Result, Termination, to_json
@@ -20,7 +24,11 @@ from mind2act_eval.mini_layouts import (
 )
 from mind2act_eval.mini_summary import _aggregate_subset, expected_scoring_version
 from mind2act_eval.public_cli import main as public_cli_main
-from mind2act_eval.public_layouts import catalogue as public_catalogue, validate as validate_public
+from mind2act_eval.public_layouts import (
+    catalogue as public_catalogue,
+    validate as validate_public,
+    verify as verify_public,
+)
 from mind2act_eval.scoring import SCORING_VERSION
 from mind2act_eval.sealing import seal_worker_outputs
 from mind2act_eval.spec_identity import spec_digest
@@ -447,3 +455,74 @@ def test_summarize_mini_cli_seal_mode_filter_and_m1_scoring_version(tmp_path, mo
         )
         == 2
     )
+
+
+def test_version_and_public_layouts_verify(monkeypatch):
+    assert mind2act_eval.__version__ == "1.0.4"
+
+    clean_spec = InstanceSpec.from_dict(REAL_PR1_CLEAN)
+    random_spec = InstanceSpec.from_dict(REAL_PR1_RANDOM)
+    assert verify_public(clean_spec) == dict(catalogue()[("clean", clean_spec.instance_id)])
+    assert verify_public(random_spec) == dict(catalogue()[("random", random_spec.instance_id)])
+
+    tampered_mini = json.loads(json.dumps(REAL_PR1_CLEAN))
+    tampered_mini["config"]["target_ohm"] = 29.0
+    with pytest.raises(ValueError, match="mini layout differs"):
+        verify_public(InstanceSpec.from_dict(tampered_mini))
+
+    raw = files("mind2act_eval.env_cfg").joinpath("public_layouts.json").read_bytes()
+    assert (
+        hashlib.sha256(raw).hexdigest()
+        == "43a843e578379a5c9347ce2428a84decb2724891320ac96197a982d5b5378f56"
+    )
+    records = public_catalogue()
+    assert len(records) == 2700
+
+    train_row = next(r for r in records.values() if r["split"] == "train")
+    val_row = next(r for r in records.values() if r["split"] == "validation")
+    synth_train_dict = {
+        "task_id": train_row["task_id"],
+        "instance_id": train_row["instance_id"],
+        "difficulty": train_row["difficulty"],
+        "source_id": "synthetic-public",
+        "config_version": "v1",
+        "asset_version": "v1",
+        "protocol_version": "v1",
+        "seed": train_row["seed"],
+        "clock": {"physics_hz": 120, "control_hz": 30, "rgb_hz": 30},
+        "config": {},
+        "assets": {"station": "s.usda", "x5": "x.usd"},
+    }
+    synth_val_dict = {
+        "task_id": val_row["task_id"],
+        "instance_id": val_row["instance_id"],
+        "difficulty": val_row["difficulty"],
+        "source_id": "synthetic-public-val",
+        "config_version": "v1",
+        "asset_version": "v1",
+        "protocol_version": "v1",
+        "seed": val_row["seed"],
+        "clock": {"physics_hz": 120, "control_hz": 30, "rgb_hz": 30},
+        "config": {"layout_split": "validation"},
+        "assets": {"station": "s.usda", "x5": "x.usd"},
+    }
+    synth_train_spec = InstanceSpec.from_dict(synth_train_dict)
+    synth_val_spec = InstanceSpec.from_dict(synth_val_dict)
+
+    # Exercises unpatched authority SHA-256 check on env_cfg/public_layouts.json before digest rejection
+    with pytest.raises(ValueError, match="layout differs from the released example"):
+        verify_public(synth_train_spec)
+
+    patched_public = dict(records)
+    expected_train = {**train_row, "spec_sha256": spec_digest(synth_train_spec)}
+    expected_val = {**val_row, "spec_sha256": spec_digest(synth_val_spec)}
+    patched_public[(train_row["task_id"], train_row["difficulty"], train_row["instance_id"])] = expected_train
+    patched_public[(val_row["task_id"], val_row["difficulty"], val_row["instance_id"])] = expected_val
+    monkeypatch.setattr("mind2act_eval.public_layouts.catalogue", lambda: patched_public)
+
+    assert verify_public(synth_train_spec) == expected_train
+    assert verify_public(synth_val_spec) == expected_val
+
+    mismatched_spec = InstanceSpec.from_dict({**synth_train_dict, "config": {"tampered": True}})
+    with pytest.raises(ValueError, match="layout differs from the released example"):
+        verify_public(mismatched_spec)
