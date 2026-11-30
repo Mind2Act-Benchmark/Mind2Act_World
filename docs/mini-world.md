@@ -1,6 +1,8 @@
 # Mind2Act Mini World
 
-Mind2Act Mini World provides `1,200` training demonstrations and `720` local Clean and Random evaluation episodes across 8 tasks spanning Mind, Act, and Mind2Act at `easy`, `medium`, and `hard` difficulty levels, together with unified scoring in `mind2act_eval.cli summarize-mini`.
+Mind2Act Mini World is an open subset for local training and evaluation: **8 tasks**, **1,200 training demonstrations**, and **720 evaluation episodes** across Mind, Act, and Mind2Act. Each task includes Easy, Medium, and Hard levels in Clean and Random settings.
+
+**Already have a model?** Start with [Evaluation Setup](#3-evaluation-setup); only the evaluation assets are needed. For training or fine-tuning, also download the [Training Data](#2-training-data).
 
 | Component | Repository | Contents |
 | :-- | :-- | :-- |
@@ -34,6 +36,7 @@ hf download Mind2Act-World/Mind2Act-Mini-Train --repo-type dataset --local-dir .
 ```
 
 Demonstrations are stored at `data/<task_id>/<difficulty>/<episode_id>/episode.hdf5`. Each HDF5 file contains:
+
 - Three `640 × 480` RGB camera streams at 30 Hz under `vision/{cam_head,cam_left_wrist,cam_right_wrist}/colors`.
 - 14-dimensional dual-arm joint and gripper states and actions, with normalized gripper opening `g = (q7 + q8) / 0.088`.
 - The English task instruction in `instructions`.
@@ -68,6 +71,8 @@ From a checkout of this repository, you can also install directly from source:
 ```sh
 "$ISAAC_PYTHON" -m pip install ".[isaac,agent,g05]"
 ```
+
+Before running evaluation, start your model service and create `config/e2e.json` following the [policy setup guide](../policies/README.md), including any adapter dependencies. The asset download does not include your model configuration. For agents, follow [Agent setup](agent-runtime.md) and use `config/agent.json`. Keep results from different models in separate output directories.
 
 ## 4. Running Evaluation and Scoring
 
@@ -159,11 +164,16 @@ Verify episode seals, scoring versions, and policy budgets, and compute the Mini
 ```
 
 Options:
+
 - `--mode {all,clean,random}`: summarize all `720` episodes (default), the `360` Clean episodes, or the `360` Random episodes.
 - `--allow-incomplete`: summarize partial runs during development (`complete: false` in the output JSON).
 - `--json`: print the full JSON summary receipt to standard output.
 
-`summarize-mini` reports **Overall Score** (`0` to `100`) and **Success Rate** (`%`) using the same weighting protocol as the full benchmark: `easy`, `medium`, and `hard` are weighted equally within each task, `clean` and `random` are weighted equally, and the cross-view total is `25% Mind + 25% Act + 50% Mind2Act`.
+`summarize-mini` reports **Overall Score** (0–100, including partial credit) and **Success Rate** (% of successful episodes). The terminal label **Weighted SR**, also abbreviated **WSR**, means weighted success rate; **Mini-720** refers to the 720-episode Mini evaluation set.
+
+For Mini, both metrics use `25% Mind + 25% Act + 50% Mind2Act`, averaging difficulty levels and Clean/Random equally. With 2 Mind, 2 Act, and 4 Mind2Act tasks and equal episode counts, the complete-set success rate also equals the percentage of successful episodes across all 720 runs.
+
+For a complete evaluation, check for **720/720 episodes** and **`complete: true`** in the summary. Use `--allow-incomplete` to inspect partial results while developing.
 
 ## 5. Citation
 

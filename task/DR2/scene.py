@@ -57,7 +57,7 @@ class ButtonScene:
         return bool(self.clock.done)
 
     def is_complete(self) -> bool:
-        return self.events_complete()
+        return bool(self.events_complete())
 
     def close(self) -> None:
         unsubscribe = getattr(self._sub, 'unsubscribe', None)

@@ -78,14 +78,14 @@ class RestorationScene:
             return None
         progress = replay.result()
         colors = progress['final_surface']['per_color']
-        current = sum(progress['measured_report_steps'])
+        current = sum(1 for step in progress['measured_report_steps'] if step)
         # Erasure or overpainting may fix precision for a missing marker,
         # but only that marker can add pixels of its color and raise recall.
         if lost == tools.keys():
             maximum = current
         else:
-            maximum = sum(f"pen{metric['color']}" not in lost or metric['recall'] >= .95
-                          for metric in colors)
+            maximum = sum(1 for metric in colors
+                          if f"pen{metric['color']}" not in lost or metric['recall'] >= .95)
         if maximum < len(colors):
             return current, maximum
         return None

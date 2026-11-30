@@ -124,7 +124,7 @@ class NavigationScene:
                                "measurements": self.rows.receipt(), "terminal_tick": self.terminal_tick})
 
     def is_complete(self):
-        return self.session.at_goal and not self.session.violations
+        return bool(self.session.at_goal and not self.session.violations)
 
     def health(self):
         from math import isfinite
@@ -145,7 +145,7 @@ class NavigationScene:
                     "prop_solver":self.source.get("prop_solver"), "contactOffset_m":.001, "restOffset_m":0.}}
 
     def is_success(self) -> bool:
-        return self.is_complete()
+        return bool(self.is_complete())
 
     def irreversible_failure(self) -> str | None:
         session = self.session

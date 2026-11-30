@@ -93,7 +93,7 @@ class StructureScene:
         if config['level'] == 'hard':
             core.remove('A')  # The preinstalled block is a full-success gate only.
         available = core - dead
-        current = sum(windows[name].stable for name in core)
+        current = sum(1 for name in core if windows[name].stable)
         settled = all(windows[name].stable and not blocks[name]['robot_contact'] for name in available)
         return current, len(available), settled
 

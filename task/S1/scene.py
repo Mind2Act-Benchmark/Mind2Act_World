@@ -103,7 +103,7 @@ class SScene:
 
     def is_complete(self) -> bool:
         result = self._terminal_score()
-        return result is not None and result.value == 100
+        return bool(result is not None and result.value == 100)
 
     def _terminal_score(self):
         tick = getattr(self, "tick", None)
@@ -127,8 +127,8 @@ class SScene:
         if result is None:
             return False
         dropped = len(getattr(self, "_dropped_blocks", None) or ())
-        return result.value == 100 or (dropped in (1, 2) and result.value > 0
-                                       and result.components["credited_units"] == N_BLOCKS - dropped)
+        return bool(result.value == 100 or (dropped in (1, 2) and result.value > 0
+                                            and result.components["credited_units"] == N_BLOCKS - dropped))
 
     def close(self) -> None:
         self._subscription = None

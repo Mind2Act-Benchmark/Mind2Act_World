@@ -81,10 +81,10 @@ class EScene:
 
     def is_complete(self) -> bool:
         rec = getattr(self, 'evidence_recorder', None)
-        return rec is not None and len(rec.results) >= N_BY_DIFFICULTY[self.spec.difficulty]
+        return bool(rec is not None and len(rec.results) >= N_BY_DIFFICULTY[self.spec.difficulty])
 
     def events_complete(self) -> bool:
-        return self.is_complete() or bool(self._settlement_reason() and self._has_credit())
+        return bool(self.is_complete() or (self._settlement_reason() and self._has_credit()))
 
     def _has_credit(self):
         return any(row['pass'] for row in self.evidence_recorder.results)

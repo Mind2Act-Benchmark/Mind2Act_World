@@ -81,7 +81,7 @@ class TrayScene:
         return self._health
 
     def is_complete(self):
-        return self.is_success()
+        return bool(self.is_success())
 
     def is_success(self):
         return bool(self.recorder.facts()['success'])

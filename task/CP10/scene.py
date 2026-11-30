@@ -165,7 +165,7 @@ class ArenaScene:
         return self._health
 
     def events_complete(self):
-        return self.machine.cycle is not None and self.machine.cycle.phase == 'complete'
+        return bool(self.machine.cycle is not None and self.machine.cycle.phase == 'complete')
 
     is_complete=events_complete
 

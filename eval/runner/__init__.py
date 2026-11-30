@@ -322,7 +322,7 @@ def run_episode(spec, task, ctx, adapter, *, consumer_kind=ConsumerKind.MODEL,
                     if not stop_on_success:
                         # Expert replay retains its historical coverage receipt;
                         # this diagnostic flag never truncates the trajectory.
-                        complete = scene.is_complete()
+                        complete = bool(scene.is_complete())
                 if complete and task_first_complete_tick is None:
                     task_first_complete_tick = tick
                 if complete and stop_on_success:

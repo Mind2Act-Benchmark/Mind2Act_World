@@ -95,12 +95,13 @@ class VoltageScene:
     def is_success(self) -> bool:
         """Check the latest measured reading without a release/dwell gate."""
         try:
-            return abs(self._recorder.last - self.spec.config['target_volt']) <= TOLERANCES[self.spec.difficulty] + 1e-12
+            return bool(abs(self._recorder.last - self.spec.config['target_volt'])
+                        <= TOLERANCES[self.spec.difficulty] + 1e-12)
         except IndexError:
             return False
 
     def is_complete(self) -> bool:
-        return self.is_success()
+        return bool(self.is_success())
 
     def close(self) -> None:
         if self._diagnostic is not None:

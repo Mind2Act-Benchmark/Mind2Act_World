@@ -43,7 +43,7 @@ class MemoryScene:
         return evidence
 
     def is_complete(self):
-        return self.game.tick > 0 and score(self.evidence(self.game.tick)).value == 100
+        return bool(self.game.tick > 0 and score(self.evidence(self.game.tick)).value == 100)
 
     def health(self):
         return Health(True)
@@ -58,7 +58,7 @@ class MemoryScene:
                     raw_physical=self.trace.receipt() if self.trace is not None else None)
 
     def is_success(self) -> bool:
-        return self.is_complete()
+        return bool(self.is_complete())
 
     def irreversible_failure(self) -> str | None:
         if self.game.tick > 0 and self.game.max_unmatched_faceup > 2:

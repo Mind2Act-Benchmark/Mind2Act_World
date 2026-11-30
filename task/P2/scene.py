@@ -77,7 +77,7 @@ class MeasurementScene:
 
     def is_complete(self):
         progress=getattr(self,'progress',None)
-        return progress is not None and progress.result()['task_success']
+        return bool(progress is not None and progress.result()['task_success'])
 
     def _prefix_ceiling(self):
         progress=getattr(self,'progress',None)
@@ -127,7 +127,8 @@ class MeasurementScene:
             return False
         stage=dict(valid_disassembly=result['valid_disassembly'],target_count=result['target_count'],final_conditions_met=False,
                    difficulty=source['difficulty'])
-        return stage_value(restored_prefix=result['restored_prefix'],**stage)==stage_value(restored_prefix=ceiling,**stage)
+        return bool(stage_value(restored_prefix=result['restored_prefix'], **stage)
+                    == stage_value(restored_prefix=ceiling, **stage))
 
     def close(self):
         self.rows.close();self.contacts.close()
