@@ -187,7 +187,7 @@ class CP02Scene:
             return None
         cutoff = spec["assembly_z_m"] - .40
         rows = raw["bodies"]
-        dropped = sum(row["position"][2] < cutoff and not row["touch_robot"] for row in rows)
+        dropped = sum(1 for row in rows if row["position"][2] < cutoff and not row["touch_robot"])
         cover = raw.get("cover")
         cover_dropped = cover and cover["position"][2] < cutoff and not cover["touch_robot"]
         # The hard-mode cover gates full success; only macarons contribute core credit.
@@ -210,7 +210,7 @@ class CP02Scene:
         ceiling = self._credit_ceiling()
         if ceiling is None or ceiling == 0:
             return False
-        return grade["credited_macarons"] == ceiling and grade["core_wrong_or_extra_items"] == 0
+        return bool(grade["credited_macarons"] == ceiling and grade["core_wrong_or_extra_items"] == 0)
 
     def close(self) -> None:
         self._ns = None

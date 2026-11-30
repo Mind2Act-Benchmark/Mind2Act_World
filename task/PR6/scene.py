@@ -77,7 +77,7 @@ class DominoScene:
         return bool(self.recorder.rules.facts()['success'])
 
     def is_complete(self):
-        return self.is_success()
+        return bool(self.is_success())
 
     def irreversible_failure(self) -> str | None:
         rules = self.recorder.rules

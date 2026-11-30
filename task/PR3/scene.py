@@ -107,11 +107,11 @@ class TraceScene:
         return score(recorder.evidence(tick)).value
 
     def is_complete(self) -> bool:
-        return self._ink_score() == 100.
+        return bool(self._ink_score() == 100.)
 
     def is_success(self) -> bool:
         value = self._ink_score()
-        return value == 100. or (value > 0. and bool(getattr(self, '_marker_dropped', False)))
+        return bool(value == 100. or (value > 0. and getattr(self, '_marker_dropped', False)))
 
     def irreversible_failure(self) -> str | None:
         if getattr(self, '_marker_dropped', False) and self._ink_score() == 0.:

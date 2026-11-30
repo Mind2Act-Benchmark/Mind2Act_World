@@ -92,7 +92,7 @@ class ConveyorScene:
             return False
         if len(ticks[-1]['parcels']) != count:
             raise ValueError('DR1 completion requires every parcel measurement')
-        return all(parcel_state(ticks, i, self._tray)['placed'] for i in range(count))
+        return bool(all(parcel_state(ticks, i, self._tray)['placed'] for i in range(count)))
 
     def _drop_state(self):
         ticks = getattr(getattr(self, '_recorder', None), 'ticks', ())
@@ -113,7 +113,7 @@ class ConveyorScene:
         if self.is_complete():
             return True
         state = self._drop_state()
-        return state is not None and state[0] == state[1] > 0
+        return bool(state is not None and state[0] == state[1] > 0)
 
     def irreversible_failure(self) -> str | None:
         if self._drop_state() == (0, 0):

@@ -108,7 +108,7 @@ class PScene:
 
     def is_complete(self) -> bool:
         result = self._terminal_score()
-        return result is not None and result.value == 100
+        return bool(result is not None and result.value == 100)
 
     def _terminal_score(self):
         tick = getattr(self, "tick", None)
@@ -147,8 +147,8 @@ class PScene:
         if result is None:
             return False
         missing = self._unavoidable_missing()
-        return result.value == 100 or (result.value > 0 and result.components["defects"] == missing
-                                       and missing in (1, 2))
+        return bool(result.value == 100 or (result.value > 0 and result.components["defects"] == missing
+                                            and missing in (1, 2)))
 
     def close(self) -> None:
         self._subscription = None

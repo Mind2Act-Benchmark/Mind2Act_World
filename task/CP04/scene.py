@@ -254,7 +254,7 @@ class CookingScene:
         settlement = self._ingredient_ceiling(evidence)
         if settlement is not None:
             current, maximum = settlement
-            return current == maximum > 0
+            return bool(current == maximum > 0)
         e = evidence.values['cp04_evidence']
         actions=e['thermal']['events']
         off=bool(actions and actions[-1]['mode']=='OFF' and any(r['mode']!='OFF' for r in actions))
@@ -262,7 +262,7 @@ class CookingScene:
         jars=terminal['jars'] if terminal else {}
         finished = bool(off and all(n in jars and jars[n]['in_drawer'] and jars[n]['in_tray']
                                     and jars[n]['detached'] for n in self.spec.config['recipe']))
-        return finished and ('difficulty' not in evidence.values or score(evidence).value == 100.)
+        return bool(finished and ('difficulty' not in evidence.values or score(evidence).value == 100.))
 
     def irreversible_failure(self) -> str | None:
         if self._ingredient_ceiling(self._observed_evidence()) == (0, 0):

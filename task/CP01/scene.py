@@ -171,8 +171,8 @@ class CP01Scene:
         if self.is_complete():
             return True
         ceiling = self._credit_ceiling()
-        return (ceiling is not None and ceiling > 0 and self._grade["credited_foods"] == ceiling
-                and self._grade["wrong_or_extra_items"] == 0)
+        return bool(ceiling is not None and ceiling > 0 and self._grade["credited_foods"] == ceiling
+                    and self._grade["wrong_or_extra_items"] == 0)
 
     def close(self) -> None:
         # Contact subscription belongs to ctx.sim; nothing task-owned outlives the episode.

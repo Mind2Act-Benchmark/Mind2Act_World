@@ -84,12 +84,13 @@ class RheostatScene:
     def is_success(self) -> bool:
         """Check the latest measured reading at a model-action boundary."""
         try:
-            return abs(self._recorder.last - self.spec.config['target_ohm']) <= TOLERANCES[self.spec.difficulty] + 1e-12
+            return bool(abs(self._recorder.last - self.spec.config['target_ohm'])
+                        <= TOLERANCES[self.spec.difficulty] + 1e-12)
         except IndexError:
             return False
 
     def is_complete(self) -> bool:
-        return self.is_success()
+        return bool(self.is_success())
 
     def close(self) -> None:
         self._recorder.dump(Path(self._ctx.output_dir) / 'PR1' / 'measurements.json')

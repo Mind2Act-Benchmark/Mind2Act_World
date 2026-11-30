@@ -118,8 +118,8 @@ class ExperimentScene:
 
     def is_complete(self):
         machine = getattr(self, 'machine', None)
-        return (machine is not None and not machine.pending_release and
-                (machine.status == 'success' or len(machine.attempts) >= self.c['attempt_budget']))
+        return bool(machine is not None and not machine.pending_release and
+                    (machine.status == 'success' or len(machine.attempts) >= self.c['attempt_budget']))
 
     def health(self):
         from math import isfinite
@@ -137,7 +137,7 @@ class ExperimentScene:
             source_origin_receipt=self.origin_receipt,measurements=self.rows.receipt(),initialization_physics_ticks=0)
 
     def events_complete(self) -> bool:
-        return self.is_complete()
+        return bool(self.is_complete())
 
     def irreversible_failure(self) -> str | None:
         row = getattr(self, 'latest', None)

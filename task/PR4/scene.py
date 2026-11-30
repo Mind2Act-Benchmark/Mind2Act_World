@@ -147,7 +147,8 @@ class ClothScene:
         shape = terminal_shape(points, self.recorder.triangles, case['level'],
                                origin['fold_target_center'], origin['width'])
         return bool(shape['shape_success'] and support_witness(points, self.support_geometry)['supported'])
-    def is_complete(self):return self.is_success()
+    def is_complete(self):
+        return bool(self.is_success())
 
     def irreversible_failure(self) -> str | None:
         row = getattr(self, '_last_shape_row', None)

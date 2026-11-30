@@ -122,7 +122,7 @@ class GateScene:
 
     def is_complete(self):
         # Expert replay records physical readiness only; it never truncates control.
-        return self._delivery_and_withdrawal_ready()
+        return bool(self._delivery_and_withdrawal_ready())
 
     def _delivery_and_withdrawal_ready(self):
         manifest = getattr(getattr(self, 'capture', None), 'manifest', {})
@@ -235,7 +235,7 @@ class GateScene:
         if progress is not None and not progress.route_completed:
             return False
         value = self._current_score()
-        return value == 100. or (dropped and value is not None and value > 0.)
+        return bool(value == 100. or (dropped and value is not None and value > 0.))
 
     def result_metadata(self):
         return dict(source_id=SOURCE_ID, condition=dict(self.spec.config['condition']),

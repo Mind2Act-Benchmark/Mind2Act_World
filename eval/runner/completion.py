@@ -1,4 +1,6 @@
 """Task completion interfaces from FINAL-VERSION's two termination classes."""
+import numpy as np
+
 from mind2act_eval.scoring import EVENT_SEQUENCE_TASKS, RESULT_TASKS
 
 
@@ -19,6 +21,6 @@ def completed(scene, task_id):
     if not callable(probe):
         raise TypeError(f'{task_id} scene must implement {name}()')
     ready = probe()
-    if type(ready) is not bool:
+    if not isinstance(ready, (bool, np.bool_)):
         raise TypeError(f'{task_id} {name}() must return bool')
-    return ready
+    return bool(ready)

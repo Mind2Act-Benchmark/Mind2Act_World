@@ -447,8 +447,8 @@ class CP03Scene:
         if not sources or not placements or len(placements) != len(sources) or carriage_base is None or touch is None:
             return None
         cutoff = carriage_base[2] - .40
-        dropped = sum(row["world_z_m"] < cutoff and not touch(path, robot_only=True)
-                      for path, row in placements.items())
+        dropped = sum(1 for path, row in placements.items()
+                      if row["world_z_m"] < cutoff and not touch(path, robot_only=True))
         return len(sources) - dropped if dropped else None
 
     def irreversible_failure(self) -> str | None:
@@ -466,8 +466,8 @@ class CP03Scene:
         if values["task_success"]:
             return True
         ceiling = self._credit_ceiling()
-        return (ceiling is not None and ceiling > 0 and values["credited_plates"] == ceiling
-                and values["wrong_or_extra_items"] == 0)
+        return bool(ceiling is not None and ceiling > 0 and values["credited_plates"] == ceiling
+                    and values["wrong_or_extra_items"] == 0)
 
     def close(self) -> None:
         self._robot_subscription = None

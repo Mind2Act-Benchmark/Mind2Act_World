@@ -63,7 +63,7 @@ class ArithmeticScene:
                                "normal_completion_tick": self.completion_tick})
 
     def is_complete(self):
-        return len(self.keys.digits) >= len(self.case["password"]) and self.keys.released
+        return bool(len(self.keys.digits) >= len(self.case["password"]) and self.keys.released)
 
     def health(self):
         valid = all(math.isfinite(float(v)) for cap in self.caps for v in cap.get_world_pose()[0])
@@ -76,7 +76,7 @@ class ArithmeticScene:
                 "normal_completion_tick": self.completion_tick}
 
     def events_complete(self) -> bool:
-        return self.is_complete()
+        return bool(self.is_complete())
 
     def close(self):
         self.measurements.close()

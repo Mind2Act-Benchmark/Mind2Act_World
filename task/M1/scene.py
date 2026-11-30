@@ -79,7 +79,7 @@ class RouteScene:
     def is_complete(self) -> bool:
         """The round ends at submission N (any station); later actions never execute."""
         tracker = getattr(self, 'tracker', None)
-        return tracker is not None and len(tracker.ledger.placements) >= len(self.M['case']['expected_path'])
+        return bool(tracker is not None and len(tracker.ledger.placements) >= len(self.M['case']['expected_path']))
 
     def events_complete(self) -> bool:
         if self.is_complete():
@@ -88,7 +88,7 @@ class RouteScene:
             return False
         route, expected = self.tracker.route, self.M['case']['expected_path']
         mistakes = len(route) + len(expected) - 2 * lcs(route, expected)
-        return mistakes in (1, 2)
+        return bool(mistakes in (1, 2))
 
     def _target_dropped(self) -> bool:
         recorder = getattr(self, 'recorder', None)
