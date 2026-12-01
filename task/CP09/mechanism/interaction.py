@@ -4,13 +4,32 @@ from pxr import UsdPhysics
 
 
 def release(env,side):
+ robot_root=f'/World/Robot{side}/Asset/'
+ contact_pairs=getattr(env,'contact_pairs',{})
+
+ def clear_released_contacts(root):
+  # Filtered pairs may never receive CONTACT_LOST.
+  for pair in list(contact_pairs):
+   if any(p.startswith(robot_root) for p in pair) and any(p==root or p.startswith(root+'/') for p in pair):
+    del contact_pairs[pair]
+
+ board_latched=bool(env.board_support.latches[side])
+ held_cap=env.caps.held if side=='Left' else None
  tool='eraser' if side=='Left' else 'pen'
  if tool=='eraser' and env.grasp_latches['eraser'] and env.contact_counts['eraser']>0 and env.original_ink_after_erasing is None:
   env.original_ink_after_erasing=True
  env.board_support.release(side)
  if side=='Left':env.caps.release()
+ if board_latched:clear_released_contacts('/World/CP09/Board')
+ if held_cap is not None:clear_released_contacts(f'/World/CP09/Cap{held_cap}')
  if env.grasp_latches[tool]:
-  root=env.tool_root(tool);env.stage_usd.RemovePrim(root+'/VerifiedGraspLatch');UsdPhysics.FilteredPairsAPI(env.stage_usd.GetPrimAtPath(root)).GetFilteredPairsRel().ClearTargets(True);env.grasp_latches[tool]=False
+  root=env.tool_root(tool)
+  env.stage_usd.RemovePrim(root+'/VerifiedGraspLatch')
+  UsdPhysics.FilteredPairsAPI(env.stage_usd.GetPrimAtPath(root)).GetFilteredPairsRel().ClearTargets(True)
+  env.grasp_latches[tool]=False
+  env.grasp_contact_ticks[tool]=0
+  env.lift_ticks[tool]=0
+  clear_released_contacts(root)
 
 def before_control(env, robot):
  for side in ('Left','Right'):

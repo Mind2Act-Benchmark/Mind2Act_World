@@ -88,14 +88,17 @@ class Environment:
 
     def _measure_pickup(self):
         for tool in ('eraser','pen'):
-            pair=self._finger_contacts(tool)
+            if self.grasp_latches[tool]:continue
+            side='Left' if tool=='eraser' else 'Right'
+            max_opening=.024 if tool=='eraser' else .018
+            pair=self._finger_contacts(tool) if self.gripper_opening[side]<max_opening else [False,False]
             if all(pair):self.grasp_contact_ticks[tool]+=1
             if tool=='pen' and all(pair) and self.grasp_contact_ticks[tool]>=24:
                 self.stage_usd.RemovePrim(self.tool_root(tool)+'/DockRetention')
             p,_=self._tool_pose(tool)
             lifted=p[2]-self.initial_tool_positions[tool][2]>.040
             self.lift_ticks[tool]=self.lift_ticks[tool]+1 if lifted and all(pair) else 0
-            if not self.grasp_latches[tool] and self.lift_ticks[tool]>=24:
+            if self.lift_ticks[tool]>=24:
                 self.pickup_verified[tool]=True
                 if tool=='pen':self.pen_verified[self.active_pen]=True
                 event={'tick':self.tick,'tool':tool,'color_id':self.active_pen if tool=='pen' else 0,'two_finger_contact':True,
