@@ -148,8 +148,12 @@ class BoardSupport:
     def contacts(self,side):
         tcp,_=self.env.kin[side].fk(self.env.robots[side].get_joint_positions()[:6])
         if np.linalg.norm(tcp-self.grip_position(side))>.035:return [False,False]
-        return [any(ROOT+'/Visuals/'+side+'HandleBridge' in pair and
-                    any(p.startswith('/World/Robot'+side+'/Asset/'+link+'/collisions/') for p in pair)
+        bridge=ROOT+'/Visuals/'+side+'HandleBridge'
+        def _finger_collider(path,link):
+            base='/World/Robot'+side+'/Asset/'+link
+            pad=base+'/CP09RubberPad'
+            return path.startswith(base+'/collisions/') or path==pad or path.startswith(pad+'/')
+        return [any(bridge in pair and any(_finger_collider(p,link) for p in pair)
                     and active and separation<=.00005 and (impulse>1e-8 or separation<=0.)
                     for pair,(active,impulse,separation) in self.env.contact_pairs.items())
                 for link in ('link7','link8')]
