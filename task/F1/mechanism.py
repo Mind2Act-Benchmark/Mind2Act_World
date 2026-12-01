@@ -82,13 +82,16 @@ class Timeline:
         self.ready_since = None
         self.deadline = None
 
-    def advance(self, tick, ready, show_goal):
+    def advance(self, tick, ready, show_goal, *, released=True):
         s = self.slider
         if s.stage == 'exploration' and ready:
             s.begin_reset()
-        elif s.stage == 'reset' and s.motion_complete() and s.pos == s.case['execution']['start']:
-            show_goal()
-            s.stage = 'execution'
+        elif s.stage == 'reset' and s.motion_complete() and released:
+            if s.pos == s.case['execution']['start']:
+                show_goal()
+                s.stage = 'execution'
+            else:
+                s.begin_reset()
         elif s.stage == 'goal_reveal':
             # Archived stages may still include the old reveal interval.
             s.stage = 'execution'
