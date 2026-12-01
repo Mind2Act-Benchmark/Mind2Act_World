@@ -1,4 +1,5 @@
 from importlib import import_module
+import sys
 from types import SimpleNamespace
 
 import numpy as np
@@ -38,7 +39,7 @@ def side(request):
 
 
 @pytest.fixture
-def board(monkeypatch):
+def physx_metadata(monkeypatch):
     try:
         from pxr import PhysxSchema
     except ImportError:
@@ -47,6 +48,9 @@ def board(monkeypatch):
             PhysxRigidBodyAPI=api, PhysxContactReportAPI=api, PhysxCollisionAPI=api,
         ), raising=False)
 
+
+@pytest.fixture
+def board(physx_metadata):
     support = import_module("mind2act_eval.tasks.CP09.mechanism.easy_board_support")
     stage = Usd.Stage.CreateInMemory()
     UsdGeom.Xform.Define(stage, "/World/CP09/Work").AddTranslateOp()
@@ -203,3 +207,128 @@ def test_storage_release_at_tick_600(board, side):
     sample_steps(board, 1)
     assert board.latches[side] and board.storage_released
     assert board.retrieval_events[0]["tick"] == 600
+
+
+@pytest.fixture
+def gripper(monkeypatch):
+    from mind2act_eval.robot import X5Robot
+
+    monkeypatch.setitem(sys.modules, "isaacsim.core.utils.types",
+                        SimpleNamespace(ArticulationAction=SimpleNamespace))
+    robot = X5Robot()
+    joints = {side: np.r_[np.zeros(6), .006, .014] for side in ("Left", "Right")}
+    targets = {}
+    for side in joints:
+        def apply_action(action, side=side):
+            targets[side] = action.joint_positions.copy()
+            joints[side][6:] = np.maximum(0., targets[side][6:])
+
+        robot._arms[side.lower()] = SimpleNamespace(
+            get_joint_positions=lambda side=side: joints[side], apply_action=apply_action)
+    return robot, joints, targets
+
+
+@pytest.mark.parametrize(("kind", "side", "opening"), [
+    ("eraser", "Left", (.020, .022)),
+    ("pen", "Right", (.008, .009)),
+    ("board", "Left", (.009, .008)),
+    ("board", "Right", (.008, .009)),
+    ("cap", "Left", (.011, .012)),
+])
+def test_verified_cp09_latch_retains_both_fingers(
+        physx_metadata, gripper, tmp_path, kind, side, opening):
+    from mind2act_eval.contracts import Action
+    from mind2act_eval.tasks.CP09.mechanism.environment import Environment
+    from mind2act_eval.tasks.CP09.scene import NativeSensors
+
+    robot, joints, targets = gripper
+    robot.bind_task_instance(SimpleNamespace(task_id="CP09"), tmp_path)
+    joints[side][6:] = opening
+    prefix = "mind2act_eval.tasks.CP09.mechanism."
+    tools = import_module(prefix + "medium_tools")
+    support = import_module(prefix + "easy_board_support")
+    stage = Usd.Stage.CreateInMemory()
+    UsdGeom.Xform.Define(stage, "/World/CP09/Work").AddTranslateOp()
+    UsdGeom.Mesh.Define(stage, "/World/CP09/Work/ActualInk")
+    UsdGeom.Xform.Define(stage, "/World/CP09/StorageMachine")
+    pose = SimpleNamespace(get_world_pose=lambda: (np.array([0., .31, .914]), [1., 0., 0., 0.]))
+    kin = {hand: SimpleNamespace(fk=lambda _: (np.zeros(3), np.eye(3))) for hand in joints}
+    env = Environment(
+        dict(stage=stage, case=dict(difficulty="medium", color_count=1),
+             target=np.zeros((8, 8), dtype=np.uint8), board_z=.9, ink_meshes={}, roots={}),
+        {hand: robot._arms[hand.lower()] for hand in joints}, kin,
+        SimpleNamespace(current_time=0.), tools,
+    )
+    env.tick = 600
+    env.tools = dict(eraser=pose, pen=pose)
+    env.board_support = support.BoardSupport(env)
+    env.board_support.body = pose
+    env.caps = tools.PullCaps(env)
+    env.caps.bodies[1] = pose
+    env._boards = env._measure_pickup = env.board_support.sample = env.caps.sample = lambda: None
+    if kind in ("eraser", "pen"):
+        root = env.tool_root(kind)
+        UsdGeom.Xform.Define(stage, root)
+        env.pickup_verified[kind] = True
+        env._measure_pickup = lambda: env._stabilize_verified_grasp(kind)
+        joint = root + "/VerifiedGraspLatch"
+    elif kind == "board":
+        env.board_support.sample = lambda: env.board_support._attach(side)
+        joint = support.ROOT + f"/{side}VerifiedFrameGrasp"
+    else:
+        root = tools.cap_root(1)
+        UsdPhysics.FilteredPairsAPI.Apply(UsdGeom.Xform.Define(stage, root).GetPrim()).CreateFilteredPairsRel()
+        env.grasp_latches["pen"] = True  # A held marker is the cap grasp precondition.
+        env.caps.sample = lambda: env.caps._attach(1)
+        joint = root + "/VerifiedCapGrasp"
+
+    sensors = NativeSensors(env, stage, None, tools)
+    sensors.robot = robot
+    sensors.before_step(600)
+    sensors._sample_grasps()
+    assert stage.GetPrimAtPath(joint)
+
+    def send(value):
+        robot.apply(Action((0.,) * 6, (0.,) * 6, value if side == "Left" else 0.,
+                           value if side == "Right" else 0.))
+
+    def readback(tick):
+        env.previous_finger_commands = {hand: q[6:].copy() for hand, q in env.commands.items()}
+        sensors.before_step(tick)
+
+    joints[side][6:] -= .001  # Both measured fingers drift inward.
+    send(0.)
+    assert targets[side][6:] == pytest.approx(opening)
+    assert not robot.gripper_open_requested(side.lower())
+    joints[side][6:] += .0001  # Increasing readbacks alone must not release the wide eraser.
+    readback(601)
+    assert stage.GetPrimAtPath(joint)
+    for tick in range(602, 608):
+        send(1.)
+        readback(tick)
+        if not stage.GetPrimAtPath(joint):
+            break
+    assert not stage.GetPrimAtPath(joint)
+    released = joints[side][6:].copy()
+    assert np.mean(released) > .020
+    send(0.)
+    assert np.all(targets[side][6:] < released)
+    assert targets[side][6] == targets[side][7]
+    sensors.close()
+
+
+def test_other_task_keeps_legacy_gripper_targets(gripper, tmp_path):
+    from mind2act_eval.contracts import Action
+    from mind2act_eval.robot import limited_target, normalized_target
+
+    robot, joints, targets = gripper
+    robot.bind_task_instance(SimpleNamespace(task_id="CP10"), tmp_path)
+    with pytest.raises(RuntimeError, match="bound CP09 task"):
+        robot.set_gripper_min_opening("left", (.006, .014))
+    left_arm, right_arm = (.1,) * 6, (-.1,) * 6
+    expected = {side: (*arm, *limited_target(normalized_target(value)[0], joints[side][6]))
+                for side, arm, value in (("Left", left_arm, 1.), ("Right", right_arm, 0.))}
+    robot.apply(Action(left_arm, right_arm, 1., 0.))
+    for side in joints:
+        np.testing.assert_array_equal(targets[side], expected[side])
+        assert not robot.gripper_open_requested(side.lower())

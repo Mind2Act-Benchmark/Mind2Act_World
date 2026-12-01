@@ -24,12 +24,13 @@ class Task(BoardTask):
         if arrived and self.bodies['slider'].quiet(self.config):
             self.stage_busy=False;self.motion_from=list(self.stage_target)
         pressed=[k for k,v in buttons.items() if v['depth_m']>=d['press_depth_m']]
-        released=all(buttons[k]['depth_m']<d['release_depth_m'] for k in self.return_keys)
-        if released:self.button_armed=True
+        unreturned = [k for k in self.return_keys if buttons[k]['depth_m'] >= d['release_depth_m']]
+        self.return_keys = tuple(unreturned)
+        if not self.return_keys:self.button_armed=True
         for k in buttons:
             self.press_counts[k]=self.press_counts[k]+1 if k in pressed and self.action_enabled else 0
         if len(pressed)>1:
-            self.return_keys=tuple(pressed)
+            self.return_keys = tuple(dict.fromkeys([*self.return_keys, *pressed]))
             self.button_armed=False;self.press_counts={k:0 for k in buttons};return
         if self.button_armed and len(pressed)==1 and self.press_counts[pressed[0]]>=1:
             k=pressed[0]; delta=d['cell_delta'][k]

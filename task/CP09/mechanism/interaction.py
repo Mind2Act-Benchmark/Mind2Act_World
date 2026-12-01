@@ -12,11 +12,13 @@ def release(env,side):
  if env.grasp_latches[tool]:
   root=env.tool_root(tool);env.stage_usd.RemovePrim(root+'/VerifiedGraspLatch');UsdPhysics.FilteredPairsAPI(env.stage_usd.GetPrimAtPath(root)).GetFilteredPairsRel().ClearTargets(True);env.grasp_latches[tool]=False
 
-def before_control(env):
+def before_control(env, robot):
  for side in ('Left','Right'):
   now=np.asarray(env.commands[side][6:]);old=env.previous_finger_commands[side]
-  # Match the source's existing >20 mm opening convention; ignore retained-grasp jitter.
-  if np.mean(now)>.020 and np.all(now>old):release(env,side)
+  # Readbacks reflect the previous physics step, which may jitter even at the floor.
+  if robot.gripper_open_requested(side.lower()) and np.mean(now)>.020 and np.all(now>old):
+   release(env,side)
+   robot.set_gripper_min_opening(side.lower(), None)
 
 def select_contacted_marker(env):
  if env.grasp_latches['pen']:return
