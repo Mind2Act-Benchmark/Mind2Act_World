@@ -38,7 +38,7 @@ class SliderScene:
         self._grade = self.judge.sample(row)
         self.rows = self.rows.append(row)
         released = all(depths[b] < self.protocol['release_threshold_m'] for b in self.buttons)
-        self.timeline.advance(tick, self.slider.ready_to_reset(released), self.goal.MakeVisible)
+        self.timeline.advance(tick, self.slider.ready_to_reset(released), self.goal.MakeVisible, released=released)
 
     def observe(self, tick: int) -> Observation:
         return Observation(tick=tick, sim_time_s=tick / self.spec.clock.physics_hz, instruction=self.instruction,
