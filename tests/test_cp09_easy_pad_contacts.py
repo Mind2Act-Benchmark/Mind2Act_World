@@ -265,18 +265,26 @@ def test_verified_cp09_latch_retains_both_fingers(
     env.board_support.body = pose
     env.caps = tools.PullCaps(env)
     env.caps.bodies[1] = pose
-    env._boards = env._measure_pickup = env.board_support.sample = env.caps.sample = lambda: None
-    if kind in ("eraser", "pen"):
+    def noop():
+        pass
+
+    env._boards = env.board_support.sample = env.caps.sample = noop
+    tool_grasp = kind in ("eraser", "pen")
+    if tool_grasp:
         root = env.tool_root(kind)
         UsdGeom.Xform.Define(stage, root)
-        env.pickup_verified[kind] = True
-        env._measure_pickup = lambda: env._stabilize_verified_grasp(kind)
+        env.initial_tool_positions = {tool: np.array([0., .31, .86]) for tool in env.tools}
+        kin[side].fk = lambda _: (np.array([0., .31, .914 + env.grip_height[kind]]), np.eye(3))
+        env.grasp_contact_ticks[kind] = env.lift_ticks[kind] = 23
         joint = root + "/VerifiedGraspLatch"
     elif kind == "board":
+        root = support.ROOT
+        env._measure_pickup = noop
         env.board_support.sample = lambda: env.board_support._attach(side)
-        joint = support.ROOT + f"/{side}VerifiedFrameGrasp"
+        joint = root + f"/{side}VerifiedFrameGrasp"
     else:
         root = tools.cap_root(1)
+        env._measure_pickup = noop
         UsdPhysics.FilteredPairsAPI.Apply(UsdGeom.Xform.Define(stage, root).GetPrim()).CreateFilteredPairsRel()
         env.grasp_latches["pen"] = True  # A held marker is the cap grasp precondition.
         env.caps.sample = lambda: env.caps._attach(1)
@@ -284,9 +292,26 @@ def test_verified_cp09_latch_retains_both_fingers(
 
     sensors = NativeSensors(env, stage, None, tools)
     sensors.robot = robot
+    collider = root + "/Grip"
+    stale_pairs = {(collider, finger(side, "link7")), (finger(side, "link8"), collider)}
+    other_side = "Right" if side == "Left" else "Left"
+    untouched_pairs = {(collider, finger(other_side, "link7")),
+                       (root + "Other/Grip", finger(side, "link7"))}
+    env.contact_pairs.update(dict.fromkeys(stale_pairs | untouched_pairs, (True, 1e-6, 0.)))
+
+    def sample_grasps(tick):
+        env.tick = tick
+        env.gripper_opening.update({hand: float(np.mean(q[6:])) for hand, q in joints.items()})
+        sensors._sample_grasps()
+
     sensors.before_step(600)
-    sensors._sample_grasps()
+    sample_grasps(600)
     assert stage.GetPrimAtPath(joint)
+    env.board_support.sample = env.caps.sample = noop
+    if tool_grasp:
+        assert len(env.pickup_events) == 1
+        assert env.pickup_events[0]["lift_m"] > .040
+        assert env.lift_ticks[kind] == 24
 
     def send(value):
         robot.apply(Action((0.,) * 6, (0.,) * 6, value if side == "Left" else 0.,
@@ -302,18 +327,39 @@ def test_verified_cp09_latch_retains_both_fingers(
     assert not robot.gripper_open_requested(side.lower())
     joints[side][6:] += .0001  # Increasing readbacks alone must not release the wide eraser.
     readback(601)
+    sample_grasps(601)
     assert stage.GetPrimAtPath(joint)
-    for tick in range(602, 608):
-        send(1.)
+    latched_lift_ticks = env.lift_ticks[kind] if tool_grasp else None
+    released = False
+    for tick in range(602, 612):
         readback(tick)
-        if not stage.GetPrimAtPath(joint):
-            break
-    assert not stage.GetPrimAtPath(joint)
-    released = joints[side][6:].copy()
-    assert np.mean(released) > .020
-    send(0.)
-    assert np.all(targets[side][6:] < released)
-    assert targets[side][6] == targets[side][7]
+        released |= not stage.GetPrimAtPath(joint)
+        send(1.)
+        sample_grasps(tick)
+        if released:
+            assert not stage.GetPrimAtPath(joint), "grasp reattached in the release tick"
+            assert stale_pairs.isdisjoint(env.contact_pairs)
+            assert untouched_pairs <= env.contact_pairs.keys()
+    assert released
+    assert np.mean(joints[side][6:]) > .020
+    if tool_grasp:
+        assert latched_lift_ticks == 24
+        assert env.grasp_contact_ticks[kind] == env.lift_ticks[kind] == 0
+        assert len(env.pickup_events) == 1
+        # A new contact report while fully open must not restart the pickup count.
+        env.contact_pairs.update(dict.fromkeys(stale_pairs, (True, 1e-6, 0.)))
+        readback(612)
+        send(1.)
+        sample_grasps(612)
+        assert env.grasp_contact_ticks[kind] == env.lift_ticks[kind] == 0
+        for pair in stale_pairs:
+            del env.contact_pairs[pair]
+    for tick in range(613, 623):
+        readback(tick)
+        send(0.)
+        sample_grasps(tick)
+        assert not stage.GetPrimAtPath(joint)
+    assert joints[side][6:] == pytest.approx((0., 0.))
     sensors.close()
 
 
