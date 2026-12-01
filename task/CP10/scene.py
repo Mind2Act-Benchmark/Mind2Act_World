@@ -14,6 +14,7 @@ from mind2act_eval.tasks._observation import observation, require_physics_hz
 from mind2act_eval.tasks.CP10.protocol import PROTOCOL_ID, validate
 from .machine import ArenaMachine
 from .prefix import PhysicalPrefix
+from .retention import inside_net_footprint
 
 ROOT = '/World/Task/Design'
 OBJECT_ROOT = '/World/Task/Objects/'
@@ -104,6 +105,7 @@ class ArenaScene:
                 physical_contacts=sorted(physical_contacts),
                 physical_robot_contact=any(p.startswith('/World/Robot') for p in physical_contacts),
                 support_nets={n:bool(self.ctx.sim.contacts.supported(path,other=ROOT+'/Nets/'+n.title())) for n in ('near','far')})
+        self._add_stacked_support(frame)
         q, v = self.launcher.get_joint_positions(), self.launcher.get_joint_velocities()
         frame['launcher'] = dict(yaw_deg=math.degrees(float(q[self.indices['Yaw']])),
             pitch_deg=math.degrees(float(q[self.indices['Pitch']])),
@@ -111,6 +113,33 @@ class ArenaScene:
             pitch_speed_deg_s=math.degrees(float(v[self.indices['Pitch']])),
             slide_x_m=float(q[self.indices['Slide']]), slide_speed_m_s=float(v[self.indices['Slide']]))
         return frame
+
+    def _add_stacked_support(self, frame):
+        """Propagate direct support only through released, unassisted balls in the same net."""
+        nets = {'near': {}, 'far': {}}
+        rows = frame['bodies']
+        for name in frame['emitted_balls']:
+            row = rows[name]
+            if row['physical_robot_contact'] or OBJECT_ROOT + 'paddle' in row['physical_contacts']:
+                continue
+            lo, hi = row['lower'], row['upper']
+            center = tuple((a + b) / 2 for a, b in zip(lo, hi))
+            net = next((n for n in nets if inside_net_footprint(center, self.config, n)), None)
+            if net is not None:
+                nets[net][name] = center[2]
+
+        contacts = self.ctx.sim.contacts
+        for net, heights in nets.items():
+            frontier = [name for name in heights if rows[name]['support_nets'][net]]
+            pending = set(heights).difference(frontier)
+            while frontier and pending:
+                lower = frontier.pop()
+                for upper in tuple(pending):
+                    if heights[upper] > heights[lower] and contacts.supported(
+                            OBJECT_ROOT + upper, other=OBJECT_ROOT + lower):
+                        rows[upper]['support_nets'][net] = True
+                        pending.remove(upper)
+                        frontier.append(upper)
 
     def _update_public(self):
         from pxr import Gf, UsdGeom, UsdShade

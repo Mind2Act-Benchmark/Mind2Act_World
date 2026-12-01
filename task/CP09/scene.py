@@ -113,7 +113,27 @@ class NativeSensors:
         from .mechanism.interaction import before_control
         env=self.env
         env.commands={s:np.asarray(r.get_joint_positions()).copy() for s,r in env.robots.items()}
-        before_control(env);env._boards()
+        before_control(env,self.robot);env._boards()
+
+    def _sample_grasps(self):
+        env = self.env
+
+        def active_grasps():
+            return {side for side, active in (
+                ('Left', env.grasp_latches['eraser']),
+                ('Right', env.grasp_latches['pen']),
+                ('Left', env.board_support.latches['Left']),
+                ('Right', env.board_support.latches['Right']),
+                ('Left', env.caps.held is not None),
+            ) if active}
+
+        before = active_grasps()
+        env._measure_pickup()
+        env.board_support.sample()
+        env.caps.sample()
+        # The attachment paths already store both measured joints on the latch tick.
+        for side in active_grasps() - before:
+            self.robot.set_gripper_min_opening(side.lower(), env.commands[side][6:])
 
     def after_step(self,tick):
         from .mechanism.interaction import select_contacted_marker
@@ -126,7 +146,7 @@ class NativeSensors:
         self.robot.verify_task_collision_overlay(self.stage)
         for s,r in env.robots.items():env.gripper_opening[s]=float(np.mean(r.get_joint_positions()[6:]))
         pick_start=len(env.pickup_events);cap_start=len(env.caps.events)
-        select_contacted_marker(env);env._measure_pickup();env.board_support.sample();env.caps.sample();env._boards()
+        select_contacted_marker(env);self._sample_grasps();env._boards()
         contacts=[]
         tool_states = {}
         # Every actual tool may draw; active-hand selection is diagnostic.
@@ -175,6 +195,8 @@ class NativeSensors:
             ink_contacts=contacts, tools=tool_states)
 
     def close(self):
+        for side in ('left', 'right'):
+            self.robot.set_gripper_min_opening(side, None)
         if self.subscription is not None:self.subscription.unsubscribe();self.subscription=None
 
 

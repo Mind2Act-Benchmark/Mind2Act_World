@@ -111,12 +111,11 @@ class Dominos:
                 self.pending_pushes[name] = action
         for name, action in list(self.pending_pushes.items()):
             if self.motion[name]['moving'] and (name in contacts or name in self.robot_contacts):
-                restart = self.pushes > 0 and names[0] in self.fallen
+                idx = names.index(name)
+                restart = self.pushes > 0 and all(prev in self.fallen for prev in names[:idx or 1])
                 self.pushes += 1
                 idle_ticks = self.tick-self.last_progress
-                # Only the first domino may be pushed; a stalled
-                # chain is stood back up and restarted from the first domino.
-                if name != names[0]:
+                if name != names[0] and not restart:
                     self.event('physical_chain_restart_rejected', item=name, pushes=self.pushes,
                                reason='push_not_first_domino')
                     del self.pending_pushes[name]

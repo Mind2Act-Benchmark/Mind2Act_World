@@ -179,6 +179,8 @@ class X5Robot:
         self._physics_hz = physics_hz
         self._arm_reference_slew_rad_s = None
         self._arm_reference = {}
+        self._gripper_min_opening = {}
+        self._gripper_open_requests = set()
         self._configured = False
         self._arms = {}
         self._mounted = False
@@ -614,6 +616,26 @@ class X5Robot:
             receipt["source_collision_overlay"] = deepcopy(self._task_collision_receipt)
         return receipt
 
+    def set_gripper_min_opening(self, side, floor_m):
+        """Retain CP09's measured joint7/joint8 openings while a grasp is latched."""
+        if side not in ("left", "right"):
+            raise ValueError("unknown X5 gripper side")
+        if floor_m is None:
+            self._gripper_min_opening.pop(side, None)
+        else:
+            if self._active_task_spec is None or self._active_task_spec.task_id != "CP09":
+                raise RuntimeError("gripper opening floor requires a bound CP09 task")
+            floor = tuple(map(float, floor_m))
+            if len(floor) != 2 or not all(map(math.isfinite, floor)):
+                raise ValueError("X5 gripper opening floor needs two finite joint positions")
+            lower, upper = PROFILE["finger"]["physical_limits_m"]
+            self._gripper_min_opening[side] = tuple(max(lower, min(upper, q)) for q in floor)
+        self._gripper_open_requests.discard(side)
+
+    def gripper_open_requested(self, side):
+        """Whether the preceding action asked both latched fingers to open."""
+        return side in self._gripper_open_requests
+
     def apply(self, action: Action):
         import numpy as np
         from isaacsim.core.utils.types import ArticulationAction
@@ -632,7 +654,18 @@ class X5Robot:
                 arm_target = previous + np.clip(requested_arm - previous, -max_delta, max_delta)
             self._arm_reference[side] = np.asarray(arm_target, dtype=float).copy()
             requested = normalized_target(getattr(action, side + "_gripper"))[0]
-            pair = limited_target(requested, float(robot.get_joint_positions()[6]))
+            actual = robot.get_joint_positions()
+            floor = self._gripper_min_opening.get(side)
+            if floor is None:
+                pair = limited_target(requested, float(actual[6]))
+            else:
+                if requested > max(floor):
+                    self._gripper_open_requests.add(side)
+                else:
+                    self._gripper_open_requests.discard(side)
+                # The target must still respect the floor if the finger has drifted inward.
+                pair = tuple(max(limit, limited_target(requested, float(q))[0])
+                             for q, limit in zip(actual[6:], floor))
             targets = (*arm_target, *pair)
             robot.apply_action(ArticulationAction(joint_positions=np.asarray(targets), joint_velocities=np.zeros(8)))
 

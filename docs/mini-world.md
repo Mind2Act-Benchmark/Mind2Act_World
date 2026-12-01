@@ -59,10 +59,10 @@ hf download Mind2Act-World/Mind2Act-Mini-Assets --repo-type dataset --local-dir 
 
 For a single-task smoke check, you only need to extract `archives/shared-common.tar.zst` and the matching `archives/mini-<TASK>.tar.zst` inside `"$MINI_ASSETS"`.
 
-Install the [v1.0.5 evaluator wheel](https://github.com/Mind2Act/Mind2Act_World/releases/download/v1.0.5/mind2act_dev-1.0.5-py3-none-any.whl) (or the wheel bundled in "$MINI_ASSETS/code/"):
+Install the [v1.0.6 evaluator wheel](https://github.com/Mind2Act/Mind2Act_World/releases/download/v1.0.6/mind2act_dev-1.0.6-py3-none-any.whl) (or the wheel bundled in "$MINI_ASSETS/code/"):
 
 ```sh
-export MIND2ACT_WHEEL=/path/to/mind2act_dev-1.0.5-py3-none-any.whl
+export MIND2ACT_WHEEL=/path/to/mind2act_dev-1.0.6-py3-none-any.whl
 "$ISAAC_PYTHON" -m pip install "${MIND2ACT_WHEEL}[isaac,agent,g05]"
 ```
 
@@ -109,7 +109,7 @@ To evaluate a multimodal tool agent, replace `--e2e --config ./config/e2e.json` 
 
 ### Run the full 720-episode suite
 
-Iterate over `"$MINI_ASSETS/SCENES.json"` and write each episode under `./outputs/mini-e2e/<mode>/<task_id>/<difficulty>/<instance_id>`. Completed episodes with an existing `score.json` are skipped automatically so interrupted runs can resume:
+Iterate over `"$MINI_ASSETS/SCENES.json"` and write each episode under `./outputs/mini-e2e/<mode>/<task_id>/<difficulty>/<instance_id>`. Completed episodes with an existing `worker-seal.json` are skipped automatically so interrupted runs can resume:
 
 ```sh
 "$ISAAC_PYTHON" - <<'PY'
@@ -127,7 +127,7 @@ for row in scenes:
         / row["difficulty"]
         / row["instance_id"]
     )
-    if any(out_dir.rglob("score.json")):
+    if any(out_dir.rglob("worker-seal.json")):
         continue
     shutil.rmtree(out_dir, ignore_errors=True)
     subprocess.run(

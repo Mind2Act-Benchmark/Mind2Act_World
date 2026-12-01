@@ -29,15 +29,18 @@ def floor_z(config, net, x=0.):
     return arena["surface_z"] - arena.get("collector_depth_m", {}).get(net, arena["net_depth_m"])
 
 
-def inside(body, config, net):
+def inside_net_footprint(center, config, net):
     arena = config["arena"]
     width, length = arena["court_size"]
     sign = -1 if net == "near" else 1
     mouth = arena["court_center"][1] + sign * length / 2
     rear = mouth + sign * arena["collector_length_m"][net]
     low, high = sorted((mouth, rear))
-    return bool(net in body.supported_nets and -width/2 <= body.center[0] <= width/2
-                and low <= body.center[1] <= high)
+    return -width/2 <= center[0] <= width/2 and low <= center[1] <= high
+
+
+def inside(body, config, net):
+    return net in body.supported_nets and inside_net_footprint(body.center, config, net)
 
 
 def contained_net(body, config):
