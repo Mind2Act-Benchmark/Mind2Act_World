@@ -59,10 +59,10 @@ hf download Mind2Act-World/Mind2Act-Mini-Assets --repo-type dataset --local-dir 
 
 For a single-task smoke check, you only need to extract `archives/shared-common.tar.zst` and the matching `archives/mini-<TASK>.tar.zst` inside `"$MINI_ASSETS"`.
 
-Install the [v1.0.4 evaluator wheel](https://github.com/Mind2Act/Mind2Act_World/releases/download/v1.0.4/mind2act_dev-1.0.4-py3-none-any.whl) (or use `"$MINI_ASSETS/code/mind2act_dev-1.0.4-py3-none-any.whl"`):
+Install the [v1.0.5 evaluator wheel](https://github.com/Mind2Act/Mind2Act_World/releases/download/v1.0.5/mind2act_dev-1.0.5-py3-none-any.whl) (or the wheel bundled in "$MINI_ASSETS/code/"):
 
 ```sh
-export MIND2ACT_WHEEL=/path/to/mind2act_dev-1.0.4-py3-none-any.whl
+export MIND2ACT_WHEEL=/path/to/mind2act_dev-1.0.5-py3-none-any.whl
 "$ISAAC_PYTHON" -m pip install "${MIND2ACT_WHEEL}[isaac,agent,g05]"
 ```
 
