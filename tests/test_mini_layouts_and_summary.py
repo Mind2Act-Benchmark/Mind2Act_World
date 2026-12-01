@@ -458,7 +458,7 @@ def test_summarize_mini_cli_seal_mode_filter_and_m1_scoring_version(tmp_path, mo
 
 
 def test_version_and_public_layouts_verify(monkeypatch):
-    assert mind2act_eval.__version__ == "1.0.4"
+    assert mind2act_eval.__version__ == "1.0.5"
 
     clean_spec = InstanceSpec.from_dict(REAL_PR1_CLEAN)
     random_spec = InstanceSpec.from_dict(REAL_PR1_RANDOM)
