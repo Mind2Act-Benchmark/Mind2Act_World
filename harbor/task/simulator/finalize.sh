@@ -5,7 +5,7 @@
 #   finalize.sh
 #
 # Exit code: 0 the episode has a result; 1 it has none (the server is gone, or 300 s passed).
-# The default paths are the container's; tests point M2A_RUNS, M2A_LOG_DIR and M2A_FINALIZE_POLL_S elsewhere.
+# The default paths are the container's; M2A_RUNS, M2A_LOG_DIR and M2A_FINALIZE_POLL_S override them.
 set -uo pipefail
 runs=${M2A_RUNS:-/runs}
 logs=${M2A_LOG_DIR:-/var/log/m2a}

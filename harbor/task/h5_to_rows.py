@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn one demonstration into the action file m2a joints takes. Reading and conversion use the official H5Replay.
 
-    python harbor/tools/h5_to_rows.py <episode.hdf5> <replay metadata.json> <output rows.json> [expected sha256]
+    python harbor/task/h5_to_rows.py <episode.hdf5> <replay metadata.json> <output rows.json> [expected sha256]
 
 At most MAX_ROWS rows, the server's protocol.MAX_JOINT_ROWS; the whole episode must be sent at once.
 """

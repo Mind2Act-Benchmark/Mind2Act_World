@@ -1,5 +1,0 @@
-numpy
-Pillow
-h5py
-ruff==0.17.6
-shellcheck-py==0.11.0.1

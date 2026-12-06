@@ -86,7 +86,7 @@ python3 harbor/task/make_task.py --layout /path/to/<package>/<layout>.json
 In a package made from the released assets, a layout's path is its `spec` in `INSTANCE-MAP.json`. Tasks are written to `harbor/tasks/<id>/`, which is not tracked. For `oracle` to replay a demonstration, first turn the demonstration into joint rows (this needs Isaac's Python) and pass `--rows rows.json` when making the task:
 
 ```sh
-python3 harbor/tools/h5_to_rows.py <episode.hdf5> <replay.json> rows.json
+python3 harbor/task/h5_to_rows.py <episode.hdf5> <replay.json> rows.json
 ```
 
 **4. Run.**
@@ -269,7 +269,7 @@ Comparable scores need a separate Harbor agent that runs the official loop; see 
   Still missing: one dataset of observation images, actions and joint states aligned by tick, and video.
 - [ ] **Count model calls.** Add a counting-only model proxy to the client container, see how many calls an episode uses, then decide on a limit.
 
-## Development and checks
+## Layout and development
 
 ```
 harbor/
@@ -282,59 +282,17 @@ harbor/
     examples/             job.yaml, env.example
     make_package.py       makes a data package from the released assets
     make_task.py          makes tasks
+    h5_to_rows.py         turns a demonstration into joint rows for oracle
     make_host_compose.py  generates this machine's configuration
     build_*_image.sh      builds the three images
     checks/, m2a_agents.py  scripts and agents for checking a task package
-  tests/               CPU tests; no GPU or Docker
-  tools/               check scripts; GPU checks of the Isaac backend and move_eef
 ```
 
-### Checks and tests
+The CPU tests, lint rules and GPU check scripts stay in the mind2act-harbor development repository and are run there before each sync.
 
-Lint, project rules and every CPU test, no GPU, about 20 seconds. Needs Python 3.11 with this repository installed, and zstd:
+### Running the server without Docker
 
-```sh
-pip install -e .
-pip install -r harbor/requirements-dev.txt
-bash harbor/tools/check.sh
-```
-
-The tests alone: `python3 -m pytest harbor/tests`; one file: `python3 -m pytest harbor/tests/test_server.py`.
-
-### One local episode (fake simulation)
-
-Needs Python 3.11, numpy, Pillow and `mind2act_eval` (`pip install -e .` above):
-
-```sh
-cd harbor
-export M2A_TOKEN=$(python3 -c 'import secrets;print(secrets.token_hex(24))')
-python3.11 -m m2a_server --backend fake --output /path/to/empty_dir --port 8765
-```
-
-In another terminal in `harbor/`, with the same `M2A_TOKEN`:
-
-```sh
-./m2a_client spec
-./m2a_client observe
-./m2a_client wait 60
-```
-
-To finish: `touch <output>/finalize.request`, or send the server SIGTERM / Ctrl-C. The result is `<output>/outcome.json`; the `finalized` file appears once it is written, and an episode with `valid` false does not count.
-
-The first source address that connects with the token becomes the episode's agent; other sources get `taken` even with the right token. Operators should therefore check readiness with `/healthz` rather than connecting.
-
-### Checking on a GPU machine (no Docker)
-
-Needs the Python 3.11 of Isaac Sim 5.1, the official dependencies, and a layout with a demonstration, e.g. PR5:
-
-```sh
-ID=PR5-easy-train-002-source-semantic-coverage-v1
-ISAAC_PYTHON=/path/to/python bash harbor/tools/check_isaac.sh /path/to/out \
-  pr5/easy/train/layouts/$ID.json <asset root> \
-  pr5/easy/train/demos/$ID/episode.hdf5 pr5/easy/train/demos/$ID/replay.json pr5/code
-```
-
-The asset root is the one the package's own `run_episode.sh` passes to `--asset-root`. Four episodes run: an interactive check, the official replay twice, the server replay, then a comparison (`ONCE=1` runs the official replay once). It passes only if the last line says "all passed".
+Needs the Python 3.11 of Isaac Sim 5.1 and the official dependencies. The first source address that connects with the token becomes the episode's agent; other sources get `taken` even with the right token. Operators should therefore check readiness with `/healthz` rather than connecting. To finish: `touch <output>/finalize.request`, or send the server SIGTERM / Ctrl-C. The result is `<output>/outcome.json`; the `finalized` file appears once it is written, and an episode with `valid` false does not count.
 
 To start one episode with `move_eef` (as in real tasks: no `--allow-joints`, only `move_eef` and `wait`), from `harbor/`:
 
@@ -343,7 +301,6 @@ To start one episode with `move_eef` (as in real tasks: no `--allow-joints`, onl
   --backend-config '{"spec": "<layout json>", "asset_root": "<asset root>", "planner": {}}'
 ```
 
-- The GPU (`CUDA_VISIBLE_DEVICES`, which the official code requires) and Isaac's EULA are set by whoever starts the server; see `check_isaac.sh`.
+- The GPU (`CUDA_VISIBLE_DEVICES`, which the official code requires) and Isaac's EULA are set by whoever starts the server.
 - The planner is a separate process the server starts (`planner_service.py`). It listens only on `127.0.0.1`, and its requests and replies have the same format as the official planning service. The robot description is cuRobo's own `robot/x5_v2`, by default in `/opt/curobo`; both arms' mount poses and the table height are read from the scene.
 - With the gripper at 0, the reading with nothing held is 0.185: the fingers' target lies 1 cm beyond the physical stop, and the reading is higher only when holding something.
-- To check `move_eef`: `harbor/tools/check_move_eef.sh <output dir> <layout.json> <asset root> <official code dir>`, which also needs cuRobo. It sends 19 requests through `m2a`; 15 must arrive and 4 must be refused.

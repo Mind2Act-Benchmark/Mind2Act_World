@@ -6,7 +6,7 @@
 The task directory is what Harbor runs (`harbor run -p harbor/tasks/<id>`): instruction.md, task.toml,
 environment/ (the simulator's compose file), tests/ (the verifier) and,
 with --rows, solution/ (the demonstration as joint rows, for Harbor's `oracle` agent; make the
-rows with harbor/tools/h5_to_rows.py). It is written to harbor/tasks/<instance id>.
+rows with harbor/task/h5_to_rows.py). It is written to harbor/tasks/<instance id>.
 
 The layout is referenced, not copied: the data package is mounted into the simulator at /data,
 so the layout's path inside the package becomes its path in the container. A data package is a

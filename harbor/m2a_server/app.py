@@ -1,6 +1,6 @@
 """Run one episode behind the API, then leave the result for the verifier.
 
-    M2A_TOKEN=... python -m m2a_server --backend fake --output /runs
+    M2A_TOKEN=... python -m m2a_server --backend isaac --backend-config '{...}' --output /runs
 """
 import argparse
 import importlib
@@ -48,7 +48,7 @@ def write_result(output, outcome):
 
 def parse(argv=None):
     parser = argparse.ArgumentParser(prog="m2a_server")
-    parser.add_argument("--backend", required=True, help="module under m2a_server.backends, e.g. fake")
+    parser.add_argument("--backend", required=True, help="module under m2a_server.backends, e.g. isaac")
     parser.add_argument("--backend-config", default="{}", help="JSON object passed to the backend")
     parser.add_argument("--output", required=True, type=Path, help="server-owned directory; never share it with the agent")
     parser.add_argument("--host", default="127.0.0.1")
