@@ -1,0 +1,84 @@
+{
+  "task_id": "PR5",
+  "instance_id": "PR5-easy-train-002-source-semantic-coverage-v1",
+  "difficulty": "easy",
+  "source_id": "pr5-eval-controller-v3-lower-lift",
+  "config_version": "single-square-head-arrow-tight-box-20261022",
+  "asset_version": "training-source-v1",
+  "protocol_version": "v1",
+  "seed": 2,
+  "clock": {
+    "physics_hz": 120,
+    "control_hz": 30,
+    "rgb_hz": 30
+  },
+  "config": {
+    "source_case": {
+      "id": "easy/train/002",
+      "level": "easy",
+      "split": "train",
+      "index": 2,
+      "design": "single-square-head-arrow-tight-box-20261022",
+      "angle_step_deg": 45,
+      "tolerance_status": "user_confirmed_20261022",
+      "stamps": [
+        {
+          "id": "A",
+          "card_xy": [
+            0.0,
+            0.025
+          ],
+          "holder_xy": [
+            0.02,
+            -0.2
+          ],
+          "arm": "Right",
+          "box_wh": [
+            0.1,
+            0.1
+          ],
+          "target_yaw": 45.0,
+          "yaw_tol": 5.0,
+          "press_azimuth_deg": null
+        }
+      ]
+    },
+    "source_config_sha256": "0ee926043c5e246c1ff18198648d97cff59c6819467b9bfa34695d6ee9e42d85",
+    "asset_sha256": {
+      "station": "2781fc84ee6e7603393e0e5a7ee97e75309da9c2b1245106ac9f5ae1bcdf888a",
+      "scene_config": "5466cb12735cb6107c1ef867f3e22d3e510dcf79e8dd78f8ee77e9d739b2c442",
+      "authoring_receipt": "2231cbd355943f99572bbdb0104df3101cc6669c93f8b6b455b752d95e6ee5a1",
+      "ink_clean": "5973da102140668303980740c2e145748e2397329cbb6148b5b36abefb552c84",
+      "ink_smeared": "9651d590573305a1f1468ac6dfdeaabed230663eb168059c17b0865617dfe6cf"
+    },
+    "instruction": "Pick up square stamp A and stamp once, fully inside the blue box, with its arrow aligned to the target arrow. Do not drag or stamp twice. Return the stamp to its holder in its original orientation and release it.",
+    "goal_recipe": "Goal: Pick up square stamp A and stamp once, fully inside the blue box, with its arrow aligned to the target arrow. Do not drag or stamp twice. Return the stamp to its holder in its original orientation.\n\nTASK RECIPE:\nA 100 mm target box; heading error at most 5 degrees.\n\nUse stamp A to make exactly one complete impression fully inside the blue box. Maintain stamp-face normal force of at least 5 N and tilt no greater than 10 degrees for at least 0.1 simulated seconds. During contact, do not translate more than 3 mm or twist more than 5 degrees. Align the stamp arrow with the target arrow; opposite or quarter-turn directions are not equivalent. Do not drag or stamp twice. Return the stamp to its holder in its initial orientation. At episode end, the stamp must have horizontal error less than 4 mm, vertical error less than 2 mm, yaw error less than 3 degrees and tilt less than 3 degrees relative to its original holder pose. Holding or releasing the stamp is allowed.\n\nScoring (highest eligible stage; stages are not added):\n0: No complete physically valid impression, an impression outside the box, dragging or more than one stamp. Physical impression validity means the required force, tilt and contact duration; heading is evaluated separately.\n15: Exactly one complete clean impression is inside the box, but its heading is outside this difficulty's tolerance.\n30: That impression is also within heading tolerance, but the terminal holder pose is outside the return tolerances.\n100: The complete clean single impression is inside the box within heading tolerance, and the terminal holder pose meets all return tolerances.",
+    "scoring_version": "mind2act-final-scoring-20261105",
+    "robot_rest": [
+      0.0,
+      1.1344640137963142,
+      1.7453292519943295,
+      -1.1344640137963142,
+      0.0,
+      0.0,
+      0.044,
+      0.044
+    ],
+    "material_mdl_search_asset_ids": [
+      "mdl_base",
+      "mdl_core",
+      "mdl_rtx"
+    ]
+  },
+  "assets": {
+    "station": "assets/PR5/easy/PR5-easy-train-002-source-semantic-coverage-v1/scene.usda",
+    "x5": "shared/robot/x5/ARX.usd",
+    "scene_config": "assets/PR5/easy/PR5-easy-train-002-source-semantic-coverage-v1/scene-config.json",
+    "authoring_receipt": "assets/PR5/easy/PR5-easy-train-002-source-semantic-coverage-v1/source-authoring.json",
+    "ink_clean": "assets/PR5/easy/PR5-easy-train-002-source-semantic-coverage-v1/ink_clean.png",
+    "ink_smeared": "assets/PR5/easy/PR5-easy-train-002-source-semantic-coverage-v1/ink_smeared.png",
+    "mdl_base": "assets/sdk/mdl/core/Base",
+    "mdl_core": "assets/sdk/mdl/core/mdl",
+    "mdl_rtx": "assets/sdk/mdl/rtx"
+  }
+}

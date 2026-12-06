@@ -1,0 +1,11 @@
+services:
+  simulator:
+    image: ${M2A_SIM_IMAGE:-m2a-sim:latest}
+    entrypoint: ["bash", "/opt/m2a/bin/run.sh"]
+    stop_grace_period: 5s
+    environment:
+      M2A_TOKEN: ${M2A_TOKEN:?set M2A_TOKEN on the host that runs Harbor}
+      M2A_SPEC: {{LAYOUT}}
+      M2A_ASSET_ROOT: {{ASSET_ROOT}}
+      M2A_ALLOW_JOINTS: ${M2A_ALLOW_JOINTS:-0}
+    networks: [default]

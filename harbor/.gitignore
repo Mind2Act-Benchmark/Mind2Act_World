@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+
+*.hdf5
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.mp4
+*.tar
+*.tar.*
+*.zip
+kit/
+raw-trace.jsonl
+runs/
+out/
+
+# Generated Harbor tasks (harbor/task/make_task.py)
+tasks/
