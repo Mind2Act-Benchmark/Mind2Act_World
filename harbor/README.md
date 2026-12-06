@@ -203,35 +203,6 @@ The next observation reports how close the grasp point landed.
 
 The agent looks at the images, judges whether the position is right, and decides the next step.
 
-#### What one move_eef becomes
-
-Taking step 1:
-
-1. cuRobo plans the left arm's joint path from where it is to the target. Its collision world holds only the table top; it does not see objects such as the cup.
-2. The path is cut so that each joint turns at most 0.05 rad per row. Say that gives 39 rows; opening the gripper adds 6 more (at most 0.18 per row), 45 in all. The gripper moves only after the arm has arrived.
-3. The rows go to the simulation. Each row is those 14 numbers, for example:
-
-```
-[-0.12, 1.05, -0.88, 0.02, 0.41, 0.10,  1.0,   0.0, 0.9, -0.8, 0.0, 0.3, 0.0,  0.0]
- └────── 6 left arm joint angles ──────┘  left   └─── 6 right arm joint angles ───┘ right
-```
-
-The numbers are only illustrative. Each of the 45 rows covers 4 ticks, 180 ticks in all, or 1.5 s of simulated time.
-
-#### Compared with VLAs and RobotWorld
-
-End-effector poses and joint angles convert into each other through IK, so *what* is controlled is not the key difference. The key difference is whether one action gives an end point or a whole trajectory:
-
-| | controls | one action gives | the path in between |
-|---|---|---|---|
-| VLA | joint angles or end-effector pose, depending on training data | a dense trajectory, e.g. 32 points | decided point by point by the model |
-| RobotWorld (most environments) | native low-level actions, e.g. end-effector deltas | a few "action × repeat count" | split up by the agent |
-| official Mind2Act agent, RoboDojo, this sandbox | absolute end-effector pose | one end point | connected by the planner |
-
-- **VLA:** the VLA the official code connects outputs 32 rows per inference (about 1.07 s), executes the first K (fixed per episode), then looks again. 32 is fixed by the model architecture.
-- **This sandbox:** `move_eef` only takes an end point, as the official Mind2Act agent protocol defines it, coming from RoboDojo's L3 end-effector agent (the RoboProbe implementation). RobotWorld's RoboDojo tasks use the same `move_eef`. The number of rows follows from the distance, at most 300.
-- To let the agent produce trajectories, enable `joints` or add an "end-effector path" action; but that is no longer the official agent protocol, and scores must be labelled accordingly.
-
 ## Limits of an episode
 
 - **Simulated time:** the tick limit is the official agent budget, four times the end-to-end budget. For PR5 that is about 10,000 ticks, roughly 85 s of simulated time. The episode ends when it runs out.
@@ -253,23 +224,9 @@ The same joint rows give the same result and score as the official code. But wha
 | prompts | the official fixed system prompt and per-turn template | Harbor's `instruction.md` plus the official task description, rubric and robot manual from spec, under the harness's own system prompt |
 | budget | tick limit, 150 decisions, 6 hours wall clock | same tick limit; no decision limit; 1800 s wall clock by default |
 
-Comparable scores need a separate Harbor agent that runs the official loop; see TODO.
+Comparable scores would need a separate Harbor agent that runs the official loop.
 
-## TODO
-
-- [ ] **Official-protocol track (undecided).** A custom Harbor agent that runs the official agent loop in the client container: push observations every turn, offer only the four official tools, use the official prompts verbatim, call the model API itself and count up to 150 decisions. Only such scores compare with the official agent's.
-- [ ] **Full Claude Code and Codex episodes in Harbor.** Claude Code works end to end: in a 3-minute trial on 2026-12-02 it read the description with `m2a`, looked at the images and sent one `move_eef`; after it stopped the episode was valid with 0. In a 10-minute episode it sent 12 `move_eef` (7 accepted, 5 refused as out of reach) and cropped and enlarged images to look at them; but each round of thinking with images took the model 40 to 105 s, only 3 s of simulated time passed, and the task was not completed. Codex is not there yet: it is not preinstalled in the image.
-- [ ] **Trace collection.** Each episode now leaves:
-  - `events.jsonl`: every request, refused requests, and the start and end of every motion;
-  - `outcome.json`: score and validity;
-  - `episode/`: the official output; the PR5 evidence is in `episode/PR5/raw-trace.jsonl`;
-  - `planner/`: every planning request and result;
-  - the agent's conversation and the images it looked at: in Harbor's agent logs and `$M2A_DIR`.
-
-  Still missing: one dataset of observation images, actions and joint states aligned by tick, and video.
-- [ ] **Count model calls.** Add a counting-only model proxy to the client container, see how many calls an episode uses, then decide on a limit.
-
-## Layout and development
+## Layout
 
 ```
 harbor/
@@ -289,18 +246,3 @@ harbor/
 ```
 
 The CPU tests, lint rules and GPU check scripts stay in the mind2act-harbor development repository and are run there before each sync.
-
-### Running the server without Docker
-
-Needs the Python 3.11 of Isaac Sim 5.1 and the official dependencies. The first source address that connects with the token becomes the episode's agent; other sources get `taken` even with the right token. Operators should therefore check readiness with `/healthz` rather than connecting. To finish: `touch <output>/finalize.request`, or send the server SIGTERM / Ctrl-C. The result is `<output>/outcome.json`; the `finalized` file appears once it is written, and an episode with `valid` false does not count.
-
-To start one episode with `move_eef` (as in real tasks: no `--allow-joints`, only `move_eef` and `wait`), from `harbor/`:
-
-```sh
-"$ISAAC_PYTHON" -m m2a_server --backend isaac --output /path/to/empty_dir \
-  --backend-config '{"spec": "<layout json>", "asset_root": "<asset root>", "planner": {}}'
-```
-
-- The GPU (`CUDA_VISIBLE_DEVICES`, which the official code requires) and Isaac's EULA are set by whoever starts the server.
-- The planner is a separate process the server starts (`planner_service.py`). It listens only on `127.0.0.1`, and its requests and replies have the same format as the official planning service. The robot description is cuRobo's own `robot/x5_v2`, by default in `/opt/curobo`; both arms' mount poses and the table height are read from the scene.
-- With the gripper at 0, the reading with nothing held is 0.185: the fingers' target lies 1 cm beyond the physical stop, and the reading is higher only when holding something.
