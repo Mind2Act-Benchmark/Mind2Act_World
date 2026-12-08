@@ -1,6 +1,6 @@
 {
   "task": "CP01",
-  "rule_version": "mind2act-final-scoring-20261105",
+  "rule_version": "mind2act-final-scoring-20261208",
   "snapshot": {
     "sha256": "67c5be0b77fcd7dca4c428fb7d05183bcb8fbea132b6a7128cb54d9dad0bc6e4"
   },
@@ -11,7 +11,7 @@
     "medium": 8,
     "hard": 12
   },
-  "scoring_version": "mind2act-final-scoring-20261105",
+  "scoring_version": "mind2act-final-scoring-20261208",
   "authority": "Reviewed task scoring specification",
   "core_units": {
     "easy": 3,

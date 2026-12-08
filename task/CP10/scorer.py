@@ -67,7 +67,7 @@ def _score_receipts(evidence: NativeEvidence):
                        and e["terminal_reason"] == "completed")
         n = LAYOUT[difficulty][1]
         return cp_score_from_completion(success, k, n, difficulty=difficulty,
-            components={"scoring_version": "mind2act-final-scoring-20261105",
+            components={"scoring_version": "mind2act-final-scoring-20261208",
                         "first_error_free_white_prefix": k,
                         "physical_evidence_contract": CONTRACT})
     except (KeyError, TypeError, IndexError) as exc:

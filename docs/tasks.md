@@ -37,7 +37,7 @@ Every task has Easy, Medium and Hard layouts: 20 public training and 10 validati
 
 ## Scoring notes
 
-These notes describe the implemented scorer. They do not replace the fixed model instructions or add new scoring gates. Scores use `mind2act-final-scoring-20261105`.
+These notes describe the implemented scorer. They do not replace the fixed model instructions or add new scoring gates. Scores use `mind2act-final-scoring-20261208`.
 
 | Task | Implemented rule or boundary |
 | --- | --- |
@@ -46,7 +46,7 @@ These notes describe the implemented scorer. They do not replace the fixed model
 | P1 | Replacing a requested item with a wrong type counts both one missing and one wrong item: 7.5 / 5.5 / 3.75 for Easy / Medium / Hard. Missing items are counted against the fixed total N even before all additional orders have appeared. |
 | P2 | The intermediate tier requires ceil(N/2) ≤ p < N, where p is the consecutive correct prefix from the bottom. Distractor baskets must be absent from the final stack; they may be moved aside earlier. Visiting each mat is not a scoring gate. |
 | CP04 | Recipe order is credited by longest common subsequence. Jar uprightness is not scored; the other ingredient and thermal gates remain in force. |
-| CP05 | Mallet contact, last-key release and final withdrawal are not scoring gates. Hard checks MAX before Play and at the terminal sample, not continuously between them. |
+| CP05 | Only key presses with the soft tip of a held mallet count; partial note credit uses edit distance (`max(0, N − edit distance)`). Full credit requires the exact sequence, zero invalid presses, and released stationary rack return (120 physics ticks). Hard checks MAX before Play and at the terminal sample, not continuously between them. |
 | PR1 / PR2 | Scoring reads the final T0 resistance/voltage. Release and holding are not scoring gates; the released-hold window controls scene termination only. PR1 tolerances are ±0.2 / ±0.15 / ±0.12 Ω. PR2 tolerances are ±1 / ±0.5 / ±0.5 V; Hard tightens the partial-credit zero distance, not the voltage tolerance. |
 | PR5 | Reject missing, repeated, dragged or out-of-box imprints first; then grade heading, then stamp return. |
 | DR3 | Scoring uses ordered physical aperture passage, supported tray delivery, and the withdrawal and gate-contact rules. Both arms must clear the gate corridor for automatic success. A confirmed irreversible violation ends the model rollout with zero. |

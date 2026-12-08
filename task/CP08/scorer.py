@@ -25,4 +25,4 @@ def score(evidence):
     core_ids = ['B','C','D','E','F'] if config['level']=='hard' else ['B','A','C'] + (['D'] if config['level']=='medium' else [])
     k = sum(result['block_checks'][name] for name in core_ids)
     return cp_score_from_completion(result['success'], k, len(core_ids), difficulty=config['level'],
-        components={'scoring_version': 'mind2act-final-scoring-20261105', 'physical_report': result, 'source_projection': values['source_projection']})
+        components={'scoring_version': 'mind2act-final-scoring-20261208', 'physical_report': result, 'source_projection': values['source_projection']})

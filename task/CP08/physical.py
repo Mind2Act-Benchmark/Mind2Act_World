@@ -7,7 +7,7 @@ from scipy.spatial.transform import Rotation
 from .source_rules import unwanted_robot_contacts
 from mind2act_eval.scoring import CP_PARTIAL_CAPS
 
-VERSION = 'mind2act-final-scoring-20261105'
+VERSION = 'mind2act-final-scoring-20261208'
 CONTACT_SCHEMA = 'cp08-physx-owned-support-v2'
 
 

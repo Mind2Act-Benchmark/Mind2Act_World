@@ -12,7 +12,7 @@ from mind2act_eval.contracts import NativeEvidence, Score
 from . import CONTRACT
 
 COLORS = {"easy": 1, "medium": 2, "hard": 3}
-SCORING_VERSION = "mind2act-final-scoring-20261105"
+SCORING_VERSION = "mind2act-final-scoring-20261208"
 
 
 def score_progress(evidence: NativeEvidence) -> Score:

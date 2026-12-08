@@ -130,6 +130,6 @@ class ArenaMachine:
         return dict(contract=CONTRACT, source='measured_physical_state',
                     colors=list(self.colors), shots=deepcopy(self.shots),
                     terminal_reason=reason, failure=deepcopy(self.failure), last_tick=self.tick,
-                    final_nets=deepcopy(self.final_nets), scoring_version='mind2act-final-scoring-20261105',
+                    final_nets=deepcopy(self.final_nets), scoring_version='mind2act-final-scoring-20261208',
                     collection_protocol_version=PROTOCOL_ID,
                     collection_protocol_sha256=digest(RETENTION))

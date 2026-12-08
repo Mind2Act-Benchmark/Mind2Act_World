@@ -6,7 +6,7 @@ module adds no geometric tolerance and makes no inference from gripper release.
 from dataclasses import dataclass
 from math import isfinite
 
-SCORING_VERSION = 'mind2act-final-scoring-20261105'
+SCORING_VERSION = 'mind2act-final-scoring-20261208'
 
 # FINAL-VERSION: result tasks stop after a complete model action succeeds;
 # event tasks stop when their public sequence is finished, including errors.

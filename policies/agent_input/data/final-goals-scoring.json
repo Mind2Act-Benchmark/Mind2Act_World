@@ -1,9 +1,9 @@
 {
   "authority": "Reviewed task scoring specification",
   "goal_source": "live_e2e_instruction",
-  "scoring_version": "mind2act-final-scoring-20261105",
-  "source_english_sha256": "c310d8acc3c81982505fa3f4f4c1d7cf97dcff0bd7345b847849f13fddede8eb",
-  "source_sha256": "b5d713fce7b7ef9c23c0f927c37ae7b86c44078ca3d3e2c2694e4d624c7e51b2",
+  "scoring_version": "mind2act-final-scoring-20261208",
+  "source_english_sha256": "b085dae1a86ab6956f5ee8d5f5d190298eed2cc8ede2b9abb35004d0aeafb612",
+  "source_sha256": "af3ff8817186bbaaf87300e2e5b21a60db358b96d665792c57b0501ad87eb5d7",
   "tasks": {
     "CP01": {
       "capability_en": "Order memory, dynamic picking and multi-tray management.",
@@ -135,8 +135,8 @@
     },
     "CP05": {
       "capability_en": "Demonstration sequence memory with a tool.",
-      "completion_en": "Complete when the notes are played and the mallet(s) are back on the rack. The episode ends when the required sequence is complete (or the budget is used); the recorded events and final state are scored.",
-      "description_en": "Play counts at \u22653 mm travel. A note counts when a key goes down \u22652 mm and returns below 0.5 mm before the next press, whatever touches it. N = 8 / 8 / 12 notes, counted as the longest part matching the demonstration in order; an extra note prevents 100. Play, mallet return and Hard's MAX (checked before Play and at the end) are required for 100 but earn no partial credit.",
+      "completion_en": "Complete when the notes are played and the mallet(s) are back on the rack, released, and still for about 1 s. The episode ends when the required sequence is complete (or the budget is used); the recorded events and final state are scored.",
+      "description_en": "Play counts at \u22653 mm travel. A note counts only when the soft tip of a held mallet presses a key down \u22652 mm and it returns below 0.5 mm before the next press; shaft, gripper, or other robot contact does not count and prevents 100. N = 8 / 8 / 12 notes; note credit = max(0, N \u2212 edit distance) between valid notes and the demonstration (missing, wrong, and extra notes all deduct). Play, released stationary mallet return (~1 s on the rack), and Hard's MAX (checked before Play and at the end) are required for 100 but earn no partial credit.",
       "difficulty_groups": [
         {
           "source": "8 / 8 / 12",
@@ -158,8 +158,8 @@
       "goal_en": "Goal: Hard: set the volume to MAX first and keep it at MAX. Press the triangle-marked Play button, watch the demonstration, then replay the 8 / 8 / 12 key presses in order, and return the mallet(s) to the rack.",
       "kind": "B",
       "scoring_en": [
-        "100: every step correct and no extra note.",
-        "Otherwise: 15 / 10 / 7 \u00d7 (notes in demonstrated order) / N."
+        "100: every step correct, exact sequence, no extra or invalid key press, and released stationary mallet return (~1 s).",
+        "Otherwise: 15 / 10 / 7 \u00d7 max(0, N \u2212 edit distance) / N."
       ],
       "title": "Electronic Piano Replay"
     },
