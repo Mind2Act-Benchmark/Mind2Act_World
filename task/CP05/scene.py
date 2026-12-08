@@ -22,7 +22,7 @@ def _mechanism(w, setup):
     key_press_policy=getattr(w,'key_press_policy',None) or KeyPressPolicy(w.keys);w.key_press_policy=key_press_policy
     initial={s:w.tools[s].get_world_pose()[0].copy() for s in sides}
     support_z = getattr(w, 'rack_support_z', {s: initial[s][2] for s in sides})
-    gates={s:StablePlacement(120,.003,require_manipulation=False) for s in sides}
+    gates={s:StablePlacement(120,.003,require_manipulation=True) for s in sides}
     pickup={};returned={};cloth_history=deque(maxlen=61)
     state=dict(cloth_bimanual=not setup['cloth'],cloth_front=not setup['cloth'],volume_contact=False,
                volume_max=not setup['volume_required'],cloth_evidence_available=not setup['cloth'],
@@ -75,17 +75,18 @@ def _mechanism(w, setup):
         # edge stays invalid, but later real nib contact must still be visible.
         # Rearm visual feedback only after measured release, never each tick.
         visual_pressed.intersection_update(i for i,d in depths.items() if d>=RELEASE_M)
-        feedback_keys={i for i in depths if depths[i]>=PRESS_M}
+        feedback_keys={i for i in depths if depths[i]>=PRESS_M and i in tips and i not in fingers}
         if clock.state=='replay':
             for i in feedback_keys-visual_pressed:
                 clock.flash_until[i]=max(clock.flash_until.get(i,0),step+30)
                 visual_pressed.add(i)
         state['mallet_lost'] = False
         for s in sides:
-            pos,quaternion=w.tools[s].get_world_pose();released=not w.touch(paths[s],robot_only=True)
+            pos,quaternion=w.tools[s].get_world_pose()
+            released=not w.touch(paths[s],robot_only=True) and not held[s]
             state['mallet_lost'] |= bool(pos[2] < support_z[s] - .40 and released)
             supported=w.supported(paths[s],other=root+'/Tools/'+s)
-            gates[s].update(pos,bilateral=False,elevated=False,released=released,supported=supported,
+            gates[s].update(pos,bilateral=held[s],elevated=(s in pickup),released=released,supported=supported,
                            correct=w.rack_contains(s,pos,quaternion))
             if gates[s].complete:returned.setdefault(s,step/120)
             else:returned.pop(s,None)
@@ -165,7 +166,10 @@ class PianoScene:
                  arms_withdrawn=all(not w.touch('/World/CP12', other='/World/Robot'+s) for s in w.robots),
                  tools=[dict(tool_id='single' if self.spec.difficulty == 'easy' else s.lower(),
                              returned=self.gates[s].complete,
-                             released=not w.touch(p, robot_only=True)) for s,p in self.paths.items()])
+                             released=not w.touch(p, robot_only=True) and not any(
+                                 w.touch(p, other='/World/Robot'+arm, link=link)
+                                 for arm in w.robots for link in ('link7', 'link8')
+                             )) for s,p in self.paths.items()])
         return NativeEvidence(self.spec.task_id, self.spec.instance_id, tick,
             dict(public_source_spec=to_json(self.spec), difficulty=self.spec.difficulty, target_keys=self.spec.config['setup']['sequence'],
                  normal_termination=True, cp05_evidence=e))
@@ -176,21 +180,26 @@ class PianoScene:
         evidence = self.evidence(self.tick)
         e = evidence.values['cp05_evidence']
         target = tuple(self.spec.config['setup']['sequence'])
-        if not e['demonstration_completed'] or len(e['replay_events']) < len(target):
+        if not e['demonstration_completed']:
             return False
         if 'difficulty' in evidence.values:
             result = score(evidence)
             if result.value == 100.:
                 return True
-            if result.components['note_lcs'] != len(target):
+            if result.components['valid_press_count'] < len(target) or result.components['note_lcs'] != len(target):
                 return False
-            # Full LCS still allows wrong presses, and MAX can be restored
-            # only if it was first measured before the one-shot Start edge.
-            wrong_notes = tuple(row['key'] for row in e['replay_events']) != target
+            # Full valid-nib LCS still allows wrong/extra/invalid presses, and MAX can
+            # be restored only if it was first measured before the one-shot Start edge.
+            wrong_notes = (
+                tuple(row['key'] for row in e['replay_events']) != target
+                or result.components['invalid_press_count'] > 0
+            )
             max_tick, play = e['volume_max_tick'], e['play_tick']
-            missed_max = self.spec.difficulty == 'hard' and (max_tick is None or max_tick >= play)
+            missed_max = self.spec.difficulty == 'hard' and (max_tick is None or play is None or max_tick >= play)
             return bool(wrong_notes or missed_max or getattr(self, 'state', {}).get('mallet_lost'))
 
+        if len(e['replay_events']) < len(target):
+            return False
         # The original event-only receipt has no scoring fields.
         tools = e['tools']
         return bool(Counter(t['tool_id'] for t in tools)==Counter(TOOLS[self.spec.difficulty])

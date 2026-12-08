@@ -9,10 +9,19 @@ class StablePlacement:
     def update(self, position, *, bilateral, elevated, released, supported, correct):
         self.grasped |= bool(bilateral)
         self.lifted |= bool(bilateral and elevated)
-        self.positions.clear()
-        if supported and correct:
-            self.positions.append(np.asarray(position).copy())
+        if not (released and supported and correct):
+            self.positions.clear()
+            return
+        pos = np.asarray(position, dtype=float).copy()
+        if not np.all(np.isfinite(pos)):
+            self.positions.clear()
+            return
+        if self.positions:
+            tol2 = self.tolerance * self.tolerance
+            if any(float(np.dot(pos - prev, pos - prev)) > tol2 for prev in self.positions):
+                self.positions.clear()
+        self.positions.append(pos)
 
     @property
     def complete(self):
-        return bool(self.positions)
+        return bool(len(self.positions) >= self.ticks and (not self.require_manipulation or self.lifted))

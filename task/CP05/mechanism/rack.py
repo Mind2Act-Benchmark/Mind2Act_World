@@ -27,4 +27,9 @@ class RackGeometry:
         q=np.asarray(quaternion)
         center=np.asarray(position)+Rotation.from_quat(q[[1,2,3,0]]).apply(self.centers[side])
         lo,hi=self.bounds[side]
-        return bool(np.all(center[:2]>=lo[:2]) and np.all(center[:2]<=hi[:2]))
+        return bool(
+            np.all(np.isfinite(center))
+            and np.all(center[:2]>=lo[:2])
+            and np.all(center[:2]<=hi[:2])
+            and (lo[2]-.02<=center[2]<=hi[2]+.12)
+        )

@@ -26,7 +26,8 @@ class KeyboardClock:
                 self.down.add(key)
                 if self.state=='replay':
                     self.hits.append(key)
-                    self.flash_until[key]=step+30
+                    if key in tips and key not in finger_keys:
+                        self.flash_until[key]=step+30
 
     def cue_key(self, step):
         if self.state!='cue':return None
