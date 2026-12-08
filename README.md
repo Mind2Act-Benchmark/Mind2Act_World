@@ -95,14 +95,16 @@ Training demonstrations are available in [mind2act-train](https://huggingface.co
 ## 🚀 Quick start
 
 Use Linux, an NVIDIA GPU, and the Python 3.11 launcher supplied with Isaac Sim 5.1.
-Download the [v1.0.1 development asset snapshot](https://huggingface.co/datasets/Mind2Act-World/mind2act-dev-assets/tree/8690686b0b5de5979c3fb516d5888f0df6df4b31/release-v1.0.1).
+Download the [v1.0.2 development asset snapshot](https://huggingface.co/datasets/Mind2Act-World/mind2act-dev-assets/tree/release-v1.0.2/release-v1.0.2).
 Download the [v1.0.7 evaluator wheel](https://github.com/Mind2Act/Mind2Act_World/releases/download/v1.0.7/mind2act_dev-1.0.7-py3-none-any.whl).
 Set `ASSET_SNAPSHOT` to the downloaded repository root, `ISAAC_PYTHON` to the
 launcher, and `MIND2ACT_WHEEL` to the absolute path of the downloaded wheel.
-Existing v1.0.1 asset installations can install the new wheel directly.
+`v1.0.7` requires the `release-v1.0.2` development asset snapshot (`P2` now uses
+`[640, 480]` across all three cameras and refreshes the `public_layouts.json`
+digests, so legacy `release-v1.0.1` `P2` archives are incompatible with `v1.0.7`).
 
 ```sh
-cd "$ASSET_SNAPSHOT/release-v1.0.1"
+cd "$ASSET_SNAPSHOT/release-v1.0.2"
 sha256sum -c SHA256SUMS
 for archive in archives/*.tar.zst; do tar --zstd -xf "$archive"; done
 "$ISAAC_PYTHON" -m pip install "${MIND2ACT_WHEEL}[isaac,agent,g05]"
