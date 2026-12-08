@@ -15,6 +15,9 @@ import uuid
 import weakref
 
 SCRATCH = ('cache', 'tmp', 'kit')
+CACHE_REGENERABLE = ('shaders', 'driver-shaders', 'cuda', 'extensions', 'textures')
+CACHE_RETAINED = ('station-layers',)
+CACHE_SUBDIRS = CACHE_REGENERABLE + CACHE_RETAINED
 OWNER = 'scratch-owner.json'
 LEDGER = 'scratch-ledger.json'
 RECEIPT = 'scratch-cleanup.json'
@@ -58,6 +61,21 @@ def _physical(path):
     return path
 
 
+def fallback_cache_root(attempt) -> Path:
+    """Hoist unconfigured fallback caches out of nested per-case layouts."""
+    attempt_path = _physical(attempt)
+    if attempt_path.name == 'station-relocation':
+        attempt_path = attempt_path.parent
+    parent = attempt_path.parent
+    if (parent.name == 'run'
+            and parent.parent.parent.name == 'cases'
+            and parent.parent.parent.parent != parent.parent.parent):
+        return parent.parent.parent.parent / '.mind2act-cache'
+    if parent.parent.name == 'cases' and parent.parent.parent != parent.parent:
+        return parent.parent.parent / '.mind2act-cache'
+    return parent / '.mind2act-cache'
+
+
 def node_cache(attempt, *, hostname=None, fallback_root=None):
     """M2A_CACHE_ROOT is the cluster plan's cache_root; UID/node isolation is mandatory.
 
@@ -65,7 +83,8 @@ def node_cache(attempt, *, hostname=None, fallback_root=None):
     never a user-home path or the installed SDK. Data/config/logs stay private.
     """
     configured = os.environ.get('M2A_CACHE_ROOT')
-    root = Path(configured) if configured else Path(fallback_root or Path(attempt).absolute().parent / '.mind2act-cache')
+    root = Path(configured) if configured else (
+        Path(fallback_root) if fallback_root else fallback_cache_root(attempt))
     if not root.is_absolute():
         raise ValueError('M2A_CACHE_ROOT must be absolute')
     root = _physical(root)
@@ -78,7 +97,7 @@ def node_cache(attempt, *, hostname=None, fallback_root=None):
         raise ValueError('episode output must be outside the shared cache')
     cache.mkdir(parents=True, exist_ok=True, mode=0o700)
     _physical(cache)
-    for name in ('shaders', 'driver-shaders', 'cuda', 'extensions', 'textures', 'station-layers'):
+    for name in CACHE_SUBDIRS:
         directory = _physical(cache / name)
         directory.mkdir(exist_ok=True, mode=0o700)
         _physical(directory)
@@ -126,6 +145,63 @@ def worker_cache():
     if not stat.S_ISREG(named.st_mode) or (held.st_dev, held.st_ino) != (named.st_dev, named.st_ino):
         raise ValueError('shared Kit cache active-use lock identity changed')
     return cache
+
+
+def reclaim_fallback_cache(cache) -> dict:
+    """Reclaim regenerable subdirs from an idle fallback kit-cache directory.
+
+    Acquires a non-blocking exclusive lock on active.lock so concurrent workers
+    holding LOCK_SH are never disrupted. Strictly retains station-layers,
+    active.lock, and the cache directory itself.
+    """
+    import fcntl
+    cache_dir = _physical(cache)
+    if cache_dir.parent.name != f'uid-{os.getuid()}' or cache_dir.parent.parent.name != 'kit-cache':
+        raise ValueError('fallback cache reclaim requires a uid-scoped kit-cache node directory')
+    fd = os.open(cache_dir / 'active.lock', os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+    try:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            return dict(
+                status='skipped_busy',
+                cache=str(cache_dir),
+                reclaimed_paths=[],
+                reclaimed_bytes=0,
+                retained_paths=list(CACHE_RETAINED),
+            )
+        if not shutil.rmtree.avoids_symlink_attacks:
+            raise ValueError('fallback cache reclaim needs symlink-resistant directory deletion')
+        targets = []
+        reclaimed_bytes = 0
+        for name in CACHE_REGENERABLE:
+            subdir = cache_dir / name
+            if not subdir.exists() and not subdir.is_symlink():
+                continue
+            subdir = _physical(subdir)
+            info = subdir.lstat()
+            if not stat.S_ISDIR(info.st_mode):
+                raise ValueError('fallback cache subdir is not a directory: ' + str(subdir))
+            files = _files(subdir)
+            reclaimed_bytes += sum(p.lstat().st_size for p in files)
+            targets.append((name, subdir, info.st_dev, info.st_ino))
+        reclaimed_paths = []
+        for name, subdir, dev, ino in targets:
+            subdir = _physical(subdir)
+            info = subdir.lstat()
+            if not stat.S_ISDIR(info.st_mode) or (info.st_dev, info.st_ino) != (dev, ino):
+                raise ValueError('fallback cache subdir changed before deletion: ' + str(subdir))
+            shutil.rmtree(subdir)
+            reclaimed_paths.append(name)
+        return dict(
+            status='reclaimed',
+            cache=str(cache_dir),
+            reclaimed_paths=reclaimed_paths,
+            reclaimed_bytes=reclaimed_bytes,
+            retained_paths=list(CACHE_RETAINED),
+        )
+    finally:
+        os.close(fd)
 
 
 def prepare_scratch(directory):

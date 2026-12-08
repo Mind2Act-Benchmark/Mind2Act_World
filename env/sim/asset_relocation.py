@@ -209,7 +209,7 @@ def prepare_station(original_station, assets, manifest_asset_id, output_dir, *, 
     from pxr import Sdf
     from .source_assets import asset_bytes
     from .asset_provenance import prepared_projection
-    from mind2act_eval.episode_storage import node_cache, durable_json, _physical
+    from mind2act_eval.episode_storage import node_cache, worker_cache, durable_json, _physical
     import fcntl
 
     source = Path(original_station).resolve(strict=True)
@@ -222,7 +222,10 @@ def prepare_station(original_station, assets, manifest_asset_id, output_dir, *, 
     output = _physical(output_dir)
     if source.is_relative_to(output):
         raise ValueError('relocation output must not contain the source station')
-    cache = node_cache(output) / 'station-layers'
+    base_cache = worker_cache() or node_cache(output)
+    cache = _physical(base_cache / 'station-layers')
+    cache.mkdir(exist_ok=True, mode=0o700)
+    _physical(cache)
     key = hashlib.sha256(manifest_bytes + str(source).encode() + str(assets.root).encode()
                          + Path(__file__).read_bytes()).hexdigest()
     entry = cache / key

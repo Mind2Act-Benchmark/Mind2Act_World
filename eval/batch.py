@@ -260,12 +260,25 @@ def run_attempt(job, directory: Path, *, poll_s=.1,
     dispatch_deferred = False
     scratch_owner = None
     cache_guard = None
+    cache_configured = bool(os.environ.get('M2A_CACHE_ROOT'))
+    shared_cache = None
     stop_child = _stop_owned_group
     try:
-        from mind2act_eval.episode_storage import prepare_scratch, node_cache, cache_use_lock
+        from mind2act_eval.episode_storage import (
+            prepare_scratch, node_cache, cache_use_lock, fallback_cache_root,
+        )
         scratch_owner = prepare_scratch(directory)
-        fallback_cache = directory.parent / '.mind2act-cache'
-        shared_cache = node_cache(directory, fallback_root=fallback_cache)
+        if cache_configured:
+            shared_cache = node_cache(directory)
+        else:
+            fallback_cache = fallback_cache_root(directory)
+            shared_cache = node_cache(directory, fallback_root=fallback_cache)
+            print(
+                f"[mind2act] M2A_CACHE_ROOT is not set; using fallback cache at {fallback_cache} "
+                f"(regenerable subdirs auto-reclaimed when idle). For cluster or multi-case "
+                f"evaluations, export M2A_CACHE_ROOT to a shared node-local NVMe directory.",
+                file=sys.stderr,
+            )
         cache_guard = cache_use_lock(shared_cache, cancel_event=cancel_event)
         cache_fd = cache_guard.__enter__()
         environment = dict(os.environ)
@@ -478,6 +491,13 @@ def run_attempt(job, directory: Path, *, poll_s=.1,
                 durable_json(directory / RECEIPT, scratch_cleanup)
         if cache_guard is not None:
             cache_guard.__exit__(None, None, None)
+        fallback_cache_reclaim = None
+        if not cache_configured and shared_cache is not None and worker_exit_verified:
+            from mind2act_eval.episode_storage import reclaim_fallback_cache
+            try:
+                fallback_cache_reclaim = reclaim_fallback_cache(shared_cache)
+            except Exception as exc:
+                fallback_cache_reclaim = dict(status='failed', error=f'{type(exc).__name__}: {exc}')
         write_json(directory / "batch-exit.json", {
             "worker_exit_verified": worker_exit_verified,
             **({} if launch_guard is None else dict(worker_started=child is not None, dispatch_deferred=dispatch_deferred)),
@@ -490,5 +510,7 @@ def run_attempt(job, directory: Path, *, poll_s=.1,
             if (directory / SEAL_NAME).is_file() else None,
             "worker_seal_error": seal_error,
             "scratch_cleanup": scratch_cleanup,
+            "cache_mode": "configured" if cache_configured else "fallback",
+            "fallback_cache_reclaim": fallback_cache_reclaim,
         })
     return result
