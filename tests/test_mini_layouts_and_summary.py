@@ -473,7 +473,7 @@ def test_version_and_public_layouts_verify(monkeypatch):
     raw = files("mind2act_eval.env_cfg").joinpath("public_layouts.json").read_bytes()
     assert (
         hashlib.sha256(raw).hexdigest()
-        == "43a843e578379a5c9347ce2428a84decb2724891320ac96197a982d5b5378f56"
+        == "a6bfecd129e79d56f5f7da633e59a8a9ca6aae361744297e8d7c030b720085ee"
     )
     records = public_catalogue()
     assert len(records) == 2700

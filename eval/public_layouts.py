@@ -43,7 +43,7 @@ def verify(spec):
         return validate_mini(spec)
     from mind2act_eval.spec_identity import spec_digest
     raw = files('mind2act_eval.env_cfg').joinpath('public_layouts.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != '43a843e578379a5c9347ce2428a84decb2724891320ac96197a982d5b5378f56':
+    if hashlib.sha256(raw).hexdigest() != 'a6bfecd129e79d56f5f7da633e59a8a9ca6aae361744297e8d7c030b720085ee':
         raise ValueError('public layout authority bytes differ')
     validate(spec)
     row = catalogue().get((spec.task_id, spec.difficulty, spec.instance_id))

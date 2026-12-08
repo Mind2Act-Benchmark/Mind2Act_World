@@ -1760,7 +1760,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "d431be062a53121e27f057cf0dc6d5d240813a04a0df392f8de65522ace7b487",
+        "config_sha256": "874e1854ae65ca3aa1aa520ee41352338a81f698218971ec7cd698954bc84d65",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-3b5fbc022927671e",
@@ -1769,7 +1769,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "670632048c31857661823b273b9b4cf75f778387afb7b6b353334cce3053fee8",
+      "proof_sha256": "a04fe6a6baa499fd6c07b29d6c8941e67327777b8eabb049f15ed3ad28625f4c",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1785,7 +1785,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "6f38c9c245da9aa498a2f8a509f10dd5be29f0df65a6c9ae8323e2563f11da88",
+        "config_sha256": "974357597d9a667fc1a978a9dac3804bfcc9526c757b2ac3145c0cb7f0644491",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-0e15c9f87f40067a",
@@ -1794,7 +1794,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "75b4e850c6714974e36e8b8046097b68c06575c4db1e1ccb91e995109d8906b5",
+      "proof_sha256": "05614b6e7e70157fee94cbb6b5031c5ab873f31161ca923228a0ce9ba308bd71",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1810,7 +1810,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "bcf3fbd7eece18fe9a86260bbcfcb78aafc9460b4ee496c25ccc88b36c4828b0",
+        "config_sha256": "1b57ba92e279bc66650c021c16be7e6191b36048d1ac2158d317f81ce66a8d9a",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-7f6c053f65733d55",
@@ -1819,7 +1819,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "7453f3819dd4fa24671ee31ef801c8e8274bf086fac4979fec1e77e21ea06db9",
+      "proof_sha256": "f4af2428be7ecf1051a79a360f016e1dfd94019a75e3169a07836211806510da",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1835,7 +1835,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "fb8c50529b9fe3d2b420fe369523e7dbcf025d78d79e01346d951f867a11b94a",
+        "config_sha256": "49818be1eaa332759f45fbdb74c5da3a71672e1f22fc64022476f1e5b17f95bb",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-89ef7872408c8b47",
@@ -1844,7 +1844,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "2daa0025d5e7e84e0ddad3977e4fdcb6610f7d95bccf291f836ef409d7229f52",
+      "proof_sha256": "19a68b294a0c5977c0e69f255b3a3bcf5910ab58d18b1f55190f85dd3bad1e8d",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1860,7 +1860,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "0c10b9407afc6cffc8af62cd0d497abcf72b7b02a6b5be8ce271214fb2e9712c",
+        "config_sha256": "1afda699e68e10246c6f60c89b2c939e86d0796f505a493e228402492dd51311",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-adc220dcc1d9f9fb",
@@ -1869,7 +1869,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "e6fa256ad970bd9fbe819d4d657971316bddcff266bf85072a423d2c3e081042",
+      "proof_sha256": "f25f89c17055a66e7de746133baadcfe981efda6ec9749bda917225f49a9a1f0",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1885,7 +1885,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "48dcce956b34a91fe8a4791cfbfe57380d8101ec2a111fc87282ae3f97fce165",
+        "config_sha256": "648bd1adab4769d927b5086e31253d3c667bb56f75dc91f749e72973af407ddb",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-f7d16df47c306550",
@@ -1894,7 +1894,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "5fb2b5f5feb029c2fe69d8d7858442cb5d9d423a9268441d7efcbeec31f8bbc8",
+      "proof_sha256": "d9bc090b3a64da88e7253a46bb61f035954e1476f62d2f7c84929fbbf0d7a182",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1910,7 +1910,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "ca2030c0f6e4032d1ca22a7fdaa676a736b5413827033be3ca83e206c2481230",
+        "config_sha256": "ed828266a3f4b3b1d6aeae4d7ab0ee228bc61bdcc58caa6f0a0a64034c2e6d86",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-27fcd6ec6add75eb",
@@ -1919,7 +1919,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "c074c46c046459dbf9f6974164fc39706f48f10925a5eca9dfcd3179a6067a65",
+      "proof_sha256": "961db24059d243a68b5894d584f4e997c3245faacac35c374ed88baf5540223d",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1935,7 +1935,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "bbb77a3189f599a07f2458c7bd3e39856de30e6d1fa978a5f68e5d017f17853a",
+        "config_sha256": "3eafea2443c1a6a64bb2285ac170034283a462874a1752a71d68b0d041e4200a",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-8f6edfebffc260ff",
@@ -1944,7 +1944,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "a64393a29a942420dbce7f6e7ad2adf2b004c8278acbf7691fa656103f7b9d25",
+      "proof_sha256": "6c014283c83d28d68fe74048562233beebfff33447c95a71d0fd769960d0659d",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1960,7 +1960,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "f69c544a433453767e958e28932747f71d459484c08cf888c5cebf592534307a",
+        "config_sha256": "58a824f4390000794a54efdb5526c25b36ee1fe492965aa8b41599ca244102f3",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-cf622f2ab39580be",
@@ -1969,7 +1969,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "c3b9c0fc7d6b97c70d207151e48d4d346a6d1c77fde20c55ab60cdaa0de5d77f",
+      "proof_sha256": "f401ba50065e1d05e2fe67a6f5822e2430423c58458654fc5a5b899adb5e787d",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -1985,7 +1985,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "4eedf40a82c3146096693d310511c075797284ee12e0463b43e7401d929f2291",
+        "config_sha256": "5132fdd999962d22da9f33d8d430b3e1bbe369018872b8680aab74f6ef60476f",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "easy",
         "instance_id": "VAL-P2-easy-e42c2a044091bed0",
@@ -1994,7 +1994,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "ee015c19eb03b887911a6187a78be95eaa8192bb45959d2a28bc2516403a32e8",
+      "proof_sha256": "f6ee1cbe2e53b1a58f2bce4c7ac6ba56c744fd46e2cccc837af74e1e33f68615",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2010,7 +2010,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "51bb8bec9bb2fbf124d67b786f590ccb929586cbe359c1d366beec98eeff4805",
+        "config_sha256": "3be1499482ad806f9550b0847084debe3ed30a9b0064366ed2fe1dd0614ec0b0",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-49547a41724d4c6d",
@@ -2019,7 +2019,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "fb2617ca4ce2fe2557e0ad9d03064aeea5523e1b2429b00e8c939aa00fd62027",
+      "proof_sha256": "958bdd41dea2ac1277ddd435a16ba41b626bf37ed430c2ffc604414cc5e01d40",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2035,7 +2035,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "18afbed3ec0fc52049017fa152b3bc177b98428a4db8433a4b998d8ec465ad04",
+        "config_sha256": "84875f11763498f52c2139353bc57a836cb80551cceef57eabc4f89345443990",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-1f1803394e9c269e",
@@ -2044,7 +2044,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "e47d21e36387142dc31708eee25d8bfb7f739a6163d6593f6db289602ac87530",
+      "proof_sha256": "6c4caa0bc50ba838c3620991cd9ae5c7c22fbca2d4ae76a0a70d39e8d400edcd",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2060,7 +2060,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "7d634486a192b208805709f2f51b5e7f4db3c77edd1df72bbf705497c0ce5273",
+        "config_sha256": "2bf400dfb79111fcfbc7f6a055b69cee4708fe4bb66a105ddae73fee3de10f2b",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-43c66222c9c0ad67",
@@ -2069,7 +2069,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "2d21ec20484e81f002c2997c4fa14ee1345299bb916344650f1371947caa73a6",
+      "proof_sha256": "64644cc32629808dec91b9350b533200cdf0609e110961a63b5bf1ba5caba768",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2085,7 +2085,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "e4829f31a2919fb28dccf51f030820a208d5681d4cf323850daff5c5fa8b8137",
+        "config_sha256": "b33c341906e425dea85e988825ad12b4b5a6eed4a011e365a0a5847eb6e517ba",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-7b8f331e9efb7a33",
@@ -2094,7 +2094,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "0043e242fc66196dd15ff8b1db25f182f29d3e6b626ae03a9e9c0c9c3f88b76d",
+      "proof_sha256": "27162ec96542dbc2f828d9c016638bc3c8f410e64e6d13591e9da60041febc7c",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2110,7 +2110,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "f3a0f49bfe282a322db24e43834140dfd3b4a22c6447cca8011616b41a531751",
+        "config_sha256": "492c990f5e15d683bbef38a7d1e2db2ed3ba810c05214450e05ba52f9b433614",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-1ab7bbad6e2bf54a",
@@ -2119,7 +2119,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "f40a18e5a00aa0d98135b78e2e28b4f985012f3bcbf694cd0795529f69eec219",
+      "proof_sha256": "75203e7d102dff30b66f7779988debfc57d6c1f9783a58c3f8afdca3cea6cedf",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2135,7 +2135,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "1dfebd4b958dd03a1785ddc6e27e87c817f60328e20c957c7c4574386bfd08e6",
+        "config_sha256": "ff12f18393d72d7997a6539872595a88bb8a2f576de2de2af28167535aa47008",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-0968fa6798a453c3",
@@ -2144,7 +2144,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "fdbf8902ed02c3658914bbf262fef2bf95ab6a367b02c7aa1ca772a02d761799",
+      "proof_sha256": "b9ece0656cbad64eda13d39f551cfdadec69ca84c0e3a6163eea2a4abdc014bc",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2160,7 +2160,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "965b9a5cd0c59c4abfc9a6c316bc6fd9acef1d17d35832e8fa2e2ebc0fdcdf7e",
+        "config_sha256": "7b5b5b4f6241dcee1a8a8319834bbe3f91ce5fbdf9f5884b9b8f4818121103c3",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-bbe455bb34014449",
@@ -2169,7 +2169,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "497a4d196e0e3902c7b023f6affc37152255836bb672d59f6bcf716d43d1a287",
+      "proof_sha256": "a13e178efe1cf58567f9b6856cc5fe510b417c9748580245dd3170df5ee17349",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2185,7 +2185,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "4f86bdeb3f8096ae9b7b58f8cfe5925f11ba88a2c46a18852fc7e03bde25ad2a",
+        "config_sha256": "be10eb3f896a07e74ca72666a2efda6116a0c4ec48a92756587e73a14181dc32",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-bdcf77a644fb8dd1",
@@ -2194,7 +2194,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "73501d409330b022a497ee915f8e00d6600bc5fcb1316995bcb8c04f78d03f05",
+      "proof_sha256": "0f2a3c25f6946a4952f442d4e0a995386201b2da3ab1eb65156ce2167e8dda40",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2210,7 +2210,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "f9da2bb46d146af1f3a27b13d8bc4d7d7296f0910df43acacee522526ef5ca72",
+        "config_sha256": "7e4978d233f48cdeb6b7fca7346f5741dfb07349632bb07f950ba6181984518d",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-b88a04562f9c4b87",
@@ -2219,7 +2219,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "c1e7019c9de5b252c797590089ddf87973d5e5d8aa2681dd6cf1dc9fd8a13b05",
+      "proof_sha256": "a3eb805255f9388b36c104589bd4dde654865555fdc65694bf8ce2135f1a534f",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2235,7 +2235,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "a7a76935b2b6d0dea71358a1ec33bac73fffe955879583ce80d19349a350b154",
+        "config_sha256": "5fcf221d5eac70650cea433c784325f8219742e6913ebbfe4a633be3dedf05f2",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "medium",
         "instance_id": "VAL-P2-medium-b48e27f9d30b9032",
@@ -2244,7 +2244,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "1b24ba0b053060beb51124ee842a9fd5238846f5164e903bec8c263dc7ede946",
+      "proof_sha256": "0d91bf3ca51ece3752a379d56584c08a1bc9ce0954ec3c69c7d92eeeb36b0c3f",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2260,7 +2260,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "685304251f10598695aba50b300c89f7a49b11ec910bee948a80a4945bbd9ad9",
+        "config_sha256": "5555bf415b072c19c5b375c384b7d3843c84c24c39eddb2047df1a7462904080",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-47ea9e15868e9d90",
@@ -2269,7 +2269,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "d233d901413f65122cefce44774f20efcf16ee77dd1ebc17587fe0c6c9ee51f5",
+      "proof_sha256": "22deee1c979de96490bce08343ece46b563aee428d69fbbf680674b9e239e780",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2285,7 +2285,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "dfed572715d1993d60780858c8051ca49b4fb0024f07a6df7f4f6bf5184f88da",
+        "config_sha256": "da5c4eb2844b0fece6fa93398223996da100fee154117972c8fe924c2f92f7c6",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-dd5397ee96cfc6f2",
@@ -2294,7 +2294,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "4c13588761f559607d8f9ed3ac6d45d8086d5d4120a5e1e89658743d1a596bd4",
+      "proof_sha256": "8220b9437dac7496f1058f61fb10cd8deda50fab0f15d0c6cdc3dcb0b1c9a8cd",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2310,7 +2310,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "054f732e901ed1377b755376ea6b498abcb97dc56bbfed24bf4c401f63023fc0",
+        "config_sha256": "879f10e852d966cc72c8d3c43000426d9aa9acbffcf84fd299fdb8b23b3ac362",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-6a164f077dbd4bb7",
@@ -2319,7 +2319,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "de9dfc395aaec5fb0aae6c496c115b18f8973583aa4e628892e2b1db15634a50",
+      "proof_sha256": "f87a0cc32563042b22d2c542033f8e2bd319e12a44bd2e5ae72d20b8a024fe90",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2335,7 +2335,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "62bedebefe5d0554563d75ded5a74d430525d02105dfbc37e31d5f073f1904e1",
+        "config_sha256": "67130fb15ee18f4bcbfe94357d1aecafa250d7d137880309e5dd80a42fd272e6",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-4486e0c855592e63",
@@ -2344,7 +2344,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "bf35e030a7612f0badf7bb4ac82131131b4fb1e0aaadbaaf015ed74efb3d1ec5",
+      "proof_sha256": "39c8f949ff827c0bee8f58c3fa1d44e58565fe6656737eed24d4886aba18089f",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2360,7 +2360,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "c23bf2ed0e61fd3272a07964d3b233251aeee9318cc688df323d4e0bf69ad340",
+        "config_sha256": "db2a0994eeb61e4810e2d1b3b1f4ee1e840620c76cb40350fc68fda3b1c92abb",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-6df743453ddd2b9c",
@@ -2369,7 +2369,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "a362ced2d31bc90c31ed4e1595e65ffc447de5865163c6fcb66588af61c19202",
+      "proof_sha256": "bb9f1bc0c651af54b789db7be9c267e5a1357fb06434fa7c8c660c28618a4692",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2385,7 +2385,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "51a220dbd32a69a8d1762217a206a3efa2852c12e209d4845a21ced06d54de53",
+        "config_sha256": "c699283fb367a1b16aa879c66eecb8478c3e6ddf4573ef3dbe5bf7291697b4ef",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-49acef6683f0b0e8",
@@ -2394,7 +2394,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "7339a6e016c3e98194c9abfa366f443eff766db75d62f127f02a3f0ae8d99e2c",
+      "proof_sha256": "8ad9ac343035b4833c0371f56a007bb717ef6e445a10956c4739a485a72c8a3a",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2410,7 +2410,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "cfe83e079b98d157f606408b1f6ef9b26c8f330f16c7c7c1ad02ffdb094431b5",
+        "config_sha256": "74956e9583a123f74e1294feb59dde9754e9a13a1ab2869272174c0e0b0f440f",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-311cc3b27593e275",
@@ -2419,7 +2419,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "3311f8db1116e7091e9be0a36b85f272251a89a3452f7f5327663e5f000aef62",
+      "proof_sha256": "23d9baefc048da88adbc89da7316b84be226a54b10e6e7b883ffd79fa98fa007",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2435,7 +2435,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "9013317cf024b99599c6513b87299eb27a500d852342723444a378c00f55f125",
+        "config_sha256": "e4720891e8daadea740735376a8b23c3ceeeeda5a586465ca22ca9aa771bd7ed",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-7c41c9f449c0a4d1",
@@ -2444,7 +2444,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "06996fd66d42f5d710b777a490d801eda6c146bc097aad4916e32c8df85f62a8",
+      "proof_sha256": "b298df6a6affac7c7497e92be2e161ce840caec58f46e7459bb7729fbee7fd91",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2460,7 +2460,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "71fd3b2390ce5c63df567cd4d858dd17184d80ef09496cc2d0b03fd74e2d98ad",
+        "config_sha256": "306532865ee789f5a52591abc273198283474e1a846d23deb71c501e84dae1d8",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-33ca61e1ea8563ba",
@@ -2469,7 +2469,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "f14ec6622fbfa130feac57e7748bec745bf54f0d570b064b26e28a6d2e74e635",
+      "proof_sha256": "27f9e71b5786013f5c4dfc38cda469fbb2e8a4e88aa22193108f681d4eacf370",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",
@@ -2485,7 +2485,7 @@
           "physics_hz": 120,
           "rgb_hz": 30
         },
-        "config_sha256": "ffdf80fe519b7f43b3b51bbe7e46dadbfc322765d669bc037a041dd111461f5d",
+        "config_sha256": "67c324887b0b76e8a86974950e2e7c688317a79902445d85eeab0e57ee06a07a",
         "config_version": "p2-spec-20261030-v1",
         "difficulty": "hard",
         "instance_id": "VAL-P2-hard-b7706d8ea6f2a38b",
@@ -2494,7 +2494,7 @@
         "source_id": "p-steamer-wrist-continuous",
         "task_id": "P2"
       },
-      "proof_sha256": "01ae9ae7bc81c30eadc9f76ec07aa4013ff002c2cea8444b2246f71f1493e3bd",
+      "proof_sha256": "706653029fe6cfa0111b36ac5c945d18e59406db412d9b7ae59fe4dd10400994",
       "restoration_kind": "usd",
       "runtime_path": "portable/936968e75b580acf19eec8bd9f6a2eb1d1a0af1f72afe95d8c5654017438fcb1.usda",
       "runtime_sha256": "51e357ce02e8bdcded32802bf2d0d98e4b04f19244ebc858bce9d2a5e5968036",

@@ -9124,7 +9124,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_001",
       "seed": 1,
-      "spec_sha256": "53bf1131ed7cff48481718fff021b0f30d175dc0c5d7b7e2f3f818daf9c8d81a",
+      "spec_sha256": "57f775a01a6dec0b7b125ddb236539b2bc948175c3f759c928b7d14229ed2078",
       "split": "train",
       "task_id": "P2"
     },
@@ -9132,7 +9132,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_002",
       "seed": 2,
-      "spec_sha256": "adc6ae6fc6fc620e23b3425f0456434bc1707361edbc0bf32b967d31af9569e2",
+      "spec_sha256": "e65e15ee214b866b23f4afcec3685941ef9af74b9cbede70d6cdbadc62a5e5e8",
       "split": "train",
       "task_id": "P2"
     },
@@ -9140,7 +9140,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_004",
       "seed": 4,
-      "spec_sha256": "f0c165db67f1d8283e7ec1d6888d9189f0ca0cfcd479091779baee958755a87b",
+      "spec_sha256": "4fdb5a32b35d71681554c16db82bb6259af5894050152fc731e358d84e318376",
       "split": "train",
       "task_id": "P2"
     },
@@ -9148,7 +9148,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_005",
       "seed": 5,
-      "spec_sha256": "023a4ae2202132a793ccf91b509b4ad0b62fd89c4978cdb27b1595e43798ed80",
+      "spec_sha256": "91b3b9e8003eaeea845d64f4cdacfe737d758158e4ae6ab6881e7ff4a90fdc56",
       "split": "train",
       "task_id": "P2"
     },
@@ -9156,7 +9156,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_006",
       "seed": 6,
-      "spec_sha256": "81c856c1e91240b20b04dd1d423c77b4e131c8fc5ae483c1285f1bc722898891",
+      "spec_sha256": "4fdf5b6a0e7295dd1ee93cbcfdde6e2445ffa915925bbf3e652202dbabfb557e",
       "split": "train",
       "task_id": "P2"
     },
@@ -9164,7 +9164,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_008",
       "seed": 8,
-      "spec_sha256": "30ce7ff5745baf645fea8da384d4bd7d59bdbb386790b1663a94ea1f6d9acddf",
+      "spec_sha256": "177eff6af71e8eec25001a6223d76488d9c6fc465e937c365efb77ec5fea0ad5",
       "split": "train",
       "task_id": "P2"
     },
@@ -9172,7 +9172,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_011",
       "seed": 11,
-      "spec_sha256": "005ce5a4a0cd4f3da16645a838b55aad9efa8ec74f75eaea86c1f1c3128c0ccc",
+      "spec_sha256": "b71ba6601c9adccb15ea5c47fff56c81edee8c79f3606aab08852d2a6895dc19",
       "split": "train",
       "task_id": "P2"
     },
@@ -9180,7 +9180,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_014",
       "seed": 14,
-      "spec_sha256": "d69bea86d3a3844ff53b77f5ca92baecddb453c53c1919b90aceedbb744562d8",
+      "spec_sha256": "c3e34c52fd9be13076a6e91f409feb2ff6e0fcc9706cb421303e14ef66073608",
       "split": "train",
       "task_id": "P2"
     },
@@ -9188,7 +9188,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_015",
       "seed": 15,
-      "spec_sha256": "e2747e1846b16de917fe78a30cbb07a266448ed67877c2f104c0533ad7673a7f",
+      "spec_sha256": "7aaf0c3c8308133238bc07b419364775d3946640dcce6826cbfde2faf8da5630",
       "split": "train",
       "task_id": "P2"
     },
@@ -9196,7 +9196,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_018",
       "seed": 18,
-      "spec_sha256": "f9e6db51529a5fe74f287d1f5ba8684fe315daa45864391eb03743a333655686",
+      "spec_sha256": "48b5cba53802f68639364623bcdc68ea9552a685dfc94afaf438ef93cdf414c8",
       "split": "train",
       "task_id": "P2"
     },
@@ -9204,7 +9204,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_019",
       "seed": 19,
-      "spec_sha256": "6f83019b4a0958173e51da440d625b21c8a126c712d717477eaef7b69077753e",
+      "spec_sha256": "88d3814a1185f7950bdd84caf3eeb14d63dcb8c78473342655bb239ff3cae891",
       "split": "train",
       "task_id": "P2"
     },
@@ -9212,7 +9212,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_020",
       "seed": 20,
-      "spec_sha256": "52244ed0702b136e696a11d20dc9eaa1a392b2e9d678028a79fb3a5ee5410814",
+      "spec_sha256": "4a9087be0a3bc294ed80c380a6459dc3ac865a007278614b7dd1b34054bd49ae",
       "split": "train",
       "task_id": "P2"
     },
@@ -9220,7 +9220,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_024",
       "seed": 24,
-      "spec_sha256": "ffb5853acb1c1c27ed0ba36e89650d21f552a69ad2641f00d5a867b8680846c5",
+      "spec_sha256": "fce439dece684b406a96c93bf7851bfd9ee635a67c779a1d359a97e8080853ad",
       "split": "train",
       "task_id": "P2"
     },
@@ -9228,7 +9228,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_027",
       "seed": 27,
-      "spec_sha256": "db08a55de92512488e0c6e374f5889e32e805593275053fcd840db0f3e5db9c4",
+      "spec_sha256": "c91e20d99e14e3b8dca7a5258f684b802e39043b6b48785e9475e061d41fa42c",
       "split": "train",
       "task_id": "P2"
     },
@@ -9236,7 +9236,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_030",
       "seed": 30,
-      "spec_sha256": "b1945f4d535c0ca4ad079a231e9a701d29dcbdaedfeb30111633fd8412f348eb",
+      "spec_sha256": "bdc367e144d323999049374909c73438abbd6eb52781c9c8b3c27cf138d53e0b",
       "split": "train",
       "task_id": "P2"
     },
@@ -9244,7 +9244,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_035",
       "seed": 35,
-      "spec_sha256": "09dfe44d9b827b477723937bee9191ebd5cf5ea14b996f98261ba36c048563b2",
+      "spec_sha256": "4978bf4de60c6d2b62df5bfc9950d4423388bdd8fd292ae148c0cd6a1cd5b23c",
       "split": "train",
       "task_id": "P2"
     },
@@ -9252,7 +9252,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_044",
       "seed": 44,
-      "spec_sha256": "cdd2f5344c8a9b17bd2ea97b9797a5fb048cedbc977928c343d8edf03b803661",
+      "spec_sha256": "2c28d97ed21b2d40e882b5d111aef2093bbf9b1951fa289a78cfb4ea677508e2",
       "split": "train",
       "task_id": "P2"
     },
@@ -9260,7 +9260,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_045",
       "seed": 45,
-      "spec_sha256": "b6293999e4e9f63a453bde1d2b84454e92e30122aaeb3a2504399f5a173c55ca",
+      "spec_sha256": "20939452594db1eefbca35f1ed4bec8715f088b44896f15cc101c28878668163",
       "split": "train",
       "task_id": "P2"
     },
@@ -9268,7 +9268,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_048",
       "seed": 48,
-      "spec_sha256": "4240d3117e5d51dc79a0475da2f9d3dece78909a1a2e5c3e60ea37d6d167b4ec",
+      "spec_sha256": "968830f97dc6c1da56ac12ad3b633aceb697271c27d6da64e3220a96d4619f2a",
       "split": "train",
       "task_id": "P2"
     },
@@ -9276,7 +9276,7 @@
       "difficulty": "easy",
       "instance_id": "P_STEAMER_easy_train_049",
       "seed": 49,
-      "spec_sha256": "23e89f86436675e1f4a7fe6aa7f9861069095d8deb40225220d0f6abd6d21d58",
+      "spec_sha256": "88881b2db8033f927beddaac32cbba662f093f3f7dfeb8de03df7025dd32f38c",
       "split": "train",
       "task_id": "P2"
     },
@@ -9284,7 +9284,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_000",
       "seed": 0,
-      "spec_sha256": "e246047f5fdbfb5fec1b686f1526e32420ab13eec57fe2abe01ffb6c11656c86",
+      "spec_sha256": "c395d22689adc2f390ca939f93ddb93082b68df157d141f6833c0fd24fed3a94",
       "split": "train",
       "task_id": "P2"
     },
@@ -9292,7 +9292,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_003",
       "seed": 3,
-      "spec_sha256": "8e83b6ec97c5b64ac6b7c8bd7418a2db21f31af6de8754e0479afeaee654b9b5",
+      "spec_sha256": "c92c13c31a33882f0045d3db878cd06d7fb7104a883e42d8040f3adedb06bb45",
       "split": "train",
       "task_id": "P2"
     },
@@ -9300,7 +9300,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_006",
       "seed": 6,
-      "spec_sha256": "a9e6d4e60ed4dd083dbe039186bda5a09f81d555477c6b2b7741ed80d9fdfd49",
+      "spec_sha256": "21714dfbb81ddb49366947b73ada1b014926d7a9f6dad0ac6556cad1ad82ea86",
       "split": "train",
       "task_id": "P2"
     },
@@ -9308,7 +9308,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_007",
       "seed": 7,
-      "spec_sha256": "b25d2f7d2a274dc646e629f8aae2d7443aef58a2c3e15f45504ef13fdccb1ceb",
+      "spec_sha256": "511e28800a9bf6380acada6169c35f9df5f691bc2aaeb0233a9c259e676a16ef",
       "split": "train",
       "task_id": "P2"
     },
@@ -9316,7 +9316,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_008",
       "seed": 8,
-      "spec_sha256": "e16b2fb24554b2c6fbc616bb4af54792b229f18ec87c36843937da2a1b055eaa",
+      "spec_sha256": "d1b9796fabbab9b5b7aff2aa30abc1189de2b034e29b33034b1be4561a46ea9f",
       "split": "train",
       "task_id": "P2"
     },
@@ -9324,7 +9324,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_010",
       "seed": 10,
-      "spec_sha256": "77247bbcd77b2050d2a09db47a0cf1b3d21af1dd550035e53842207d03530ae5",
+      "spec_sha256": "424b26ea7abf966557860ecd142edc81adcef2ac65c235d7aaac5675e5f4c9f8",
       "split": "train",
       "task_id": "P2"
     },
@@ -9332,7 +9332,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_011",
       "seed": 11,
-      "spec_sha256": "b4b837627941e212db0c09292b2cfb30ae61ae781bc625bcb4d39120c2102bb4",
+      "spec_sha256": "b572c364f4d93dac1b6779e6d0074453d2c12eb5952a3b93593e9c6946fe9eec",
       "split": "train",
       "task_id": "P2"
     },
@@ -9340,7 +9340,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_013",
       "seed": 13,
-      "spec_sha256": "13880b3b31edd6b142c4eb17157a427aea31da7f02abf58da6dde4bc698f4f7f",
+      "spec_sha256": "ddd1bfb57c40dd69763a823b2e2c07ec10b8795df716086623d6d2f444cfae8f",
       "split": "train",
       "task_id": "P2"
     },
@@ -9348,7 +9348,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_021",
       "seed": 21,
-      "spec_sha256": "30a8c0af02eda8865d45222e7bfbc15f8d5b297b101079c9b5722c8db664250c",
+      "spec_sha256": "1e612f9c52bb8ed9e6fa4ee29708b93219f9d53190e7cfd5abc71fcc11fe874c",
       "split": "train",
       "task_id": "P2"
     },
@@ -9356,7 +9356,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_028",
       "seed": 28,
-      "spec_sha256": "bdfa0c313c284b99b4db448b8ed2812422128f030943339cc89b8864372f1b88",
+      "spec_sha256": "749770ba963549141e6a5bcd75cceba0f5a3a7948c20e12586bcab46def24f71",
       "split": "train",
       "task_id": "P2"
     },
@@ -9364,7 +9364,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_029",
       "seed": 29,
-      "spec_sha256": "f3226b74c873d7dd4fb1997f4098cbe197289f7067e61a167fbb6b64d0e6bd97",
+      "spec_sha256": "631cd9637e90fa98eda74ef4c6d416dcbe6e995aa50191870aa729b02e176dbd",
       "split": "train",
       "task_id": "P2"
     },
@@ -9372,7 +9372,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_031",
       "seed": 31,
-      "spec_sha256": "77606cf243256697ef3e36065a913524fd7106c58864eb404f2666e2b384e892",
+      "spec_sha256": "65c6df4ebf2d355c152a5f459299374b840fdfb3b8beb087bf7c375153384c18",
       "split": "train",
       "task_id": "P2"
     },
@@ -9380,7 +9380,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_032",
       "seed": 32,
-      "spec_sha256": "ce6b15f9b5071fc28f198e0847ca0c6f31116bb89a2757052005c0053dedd228",
+      "spec_sha256": "d3060cbc27ff618ca38f81e079a1d88c3063ead24ccf2368c958f07f0d05c5e5",
       "split": "train",
       "task_id": "P2"
     },
@@ -9388,7 +9388,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_035",
       "seed": 35,
-      "spec_sha256": "16070c6329e49f6a6a3e5dc59180efda5b325c5a588c0b9b1b4b82f29df52f3c",
+      "spec_sha256": "44488c275aa3c005b45299cba9dc726e207e2af77bbce3902c25d25877c3281b",
       "split": "train",
       "task_id": "P2"
     },
@@ -9396,7 +9396,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_040",
       "seed": 40,
-      "spec_sha256": "ca583c58434daf6f717caad56e9a1dd912d693700c3867c0fb0258fa87807686",
+      "spec_sha256": "c7e7b883ed66b8395992d5adafc7b8d9d86f1f63eec4a025243dabd9add113a0",
       "split": "train",
       "task_id": "P2"
     },
@@ -9404,7 +9404,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_041",
       "seed": 41,
-      "spec_sha256": "430e29d97a866ee0dece0cf9671a1bcd65dce497b9ff09f166bed7cad2eed279",
+      "spec_sha256": "7e74e51072f809c2435e1a35a0d16a632d8b331472c90244f0718feda5768e9d",
       "split": "train",
       "task_id": "P2"
     },
@@ -9412,7 +9412,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_043",
       "seed": 43,
-      "spec_sha256": "b1dfe5380639911ee7bea8c2fdb0fad7d346893aebdb6c73d348e516b94dceeb",
+      "spec_sha256": "cb1ba9417a1d65e5431f3b1f50d86c6a48f4e01bc2fac24e27c0ddb3d020b0f5",
       "split": "train",
       "task_id": "P2"
     },
@@ -9420,7 +9420,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_045",
       "seed": 45,
-      "spec_sha256": "02de41347ac223bc24e11f9e3204c7b9bda940533c737cbc2984a97d82b8aa8b",
+      "spec_sha256": "bf6e13e906446a9dfba980a4d8a28182e9fd9cd55c91150f9b5da3cd941f47aa",
       "split": "train",
       "task_id": "P2"
     },
@@ -9428,7 +9428,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_047",
       "seed": 47,
-      "spec_sha256": "9a9b6b55548b96fd51ed0ba5952870eb19c2f8091b10748f21c5961412324d96",
+      "spec_sha256": "3db75c9efb3985879376b32f6d9dfd90db33acf88ab58e880f257211166c1696",
       "split": "train",
       "task_id": "P2"
     },
@@ -9436,7 +9436,7 @@
       "difficulty": "hard",
       "instance_id": "P_STEAMER_hard_train_049",
       "seed": 49,
-      "spec_sha256": "08d9bb1f15561d1652d412c9fe1c99c03d7b3f1ceda1639f022cf06f646c3933",
+      "spec_sha256": "cfdd073ae2b418df5524d9c95b9faa70dbefb3909a570be3c8f3e92b77778b34",
       "split": "train",
       "task_id": "P2"
     },
@@ -9444,7 +9444,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_002",
       "seed": 2,
-      "spec_sha256": "5ecde8172301f10f79d060f38a4efa4beb068c4a16326ac75bfe309895cebe31",
+      "spec_sha256": "481a08269772436cfb862536866a0ca195e29a5071a67ee5f10a36f994aba6b7",
       "split": "train",
       "task_id": "P2"
     },
@@ -9452,7 +9452,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_004",
       "seed": 4,
-      "spec_sha256": "5c681d051664a2f46bb82bc10326756cb08ae67eba9f2abcf3e9f36e99816f94",
+      "spec_sha256": "38eeca5e1809d395f6dbc379749f8f99ccca4514dab45b4754e64cf22674757f",
       "split": "train",
       "task_id": "P2"
     },
@@ -9460,7 +9460,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_005",
       "seed": 5,
-      "spec_sha256": "178ed14e93ce6a8f7239717ee69b733cc38217ef20e14ff051e99a120618fb83",
+      "spec_sha256": "07eabaa6e24b860594ece121ab20ddb89a8923277a81fc8d5b9926369fa43e51",
       "split": "train",
       "task_id": "P2"
     },
@@ -9468,7 +9468,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_007",
       "seed": 7,
-      "spec_sha256": "c87ccb32bda4126e46c7daf39a2b4d00f14537d942453642464291c032463b09",
+      "spec_sha256": "12dc84c81ab8243d2248ca1d8a65849e9341856ef1b143548e005e9b850585d8",
       "split": "train",
       "task_id": "P2"
     },
@@ -9476,7 +9476,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_009",
       "seed": 9,
-      "spec_sha256": "0dbdf58f7926e310c60232d682f6fa1e64a6798e2326f87803c5ebb12a6a98ec",
+      "spec_sha256": "5a8e93e90b807e8525feca8459ff5e79c190ff7f0620729ce0110862e0aceb25",
       "split": "train",
       "task_id": "P2"
     },
@@ -9484,7 +9484,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_011",
       "seed": 11,
-      "spec_sha256": "2959342d3044596e0a1637a902b20fd473f7760191e646d87ecbd987c2efeee3",
+      "spec_sha256": "b80fb00c2c96b3b290459bf3657f2638b9de91edafed558b59f70b05b8188b6f",
       "split": "train",
       "task_id": "P2"
     },
@@ -9492,7 +9492,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_012",
       "seed": 12,
-      "spec_sha256": "d8c2cff36ca1f6be4236fbce687f2e315e7c07e9c5cf4481dd47eb22f7b64252",
+      "spec_sha256": "6ec0922973b28a8263392b902b527ae3e7486ef2d6b9d4c1450d0cd03551fd78",
       "split": "train",
       "task_id": "P2"
     },
@@ -9500,7 +9500,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_015",
       "seed": 15,
-      "spec_sha256": "beaaa909b813ebac05f3e73141fe9840a3290c0f160ef97144e6ebece5ab7292",
+      "spec_sha256": "721b722c703039c5dde7a57fb8fc3f271083cc18c8f1d13b3376bca4e075fd39",
       "split": "train",
       "task_id": "P2"
     },
@@ -9508,7 +9508,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_021",
       "seed": 21,
-      "spec_sha256": "80be32f3d7051f2c9ea042f208836534883426643239d865b36c3d47a289df8b",
+      "spec_sha256": "8db14303a597986e9b3c156c4ad7b31d161b1b9bda4af4de2cec45fb94c9ba4b",
       "split": "train",
       "task_id": "P2"
     },
@@ -9516,7 +9516,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_026",
       "seed": 26,
-      "spec_sha256": "859fce1ea5cdaeded1fecabbddd54a456e2a69e9332f150367545a440fcd3294",
+      "spec_sha256": "837bd05ebf4cf1afae0104f1c3858f937d44df88182438472993023ee600e4c8",
       "split": "train",
       "task_id": "P2"
     },
@@ -9524,7 +9524,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_027",
       "seed": 27,
-      "spec_sha256": "15f53f25bccd9132a2a7668253ffb1e01a0514d03febce9858788c9ba3f7e00d",
+      "spec_sha256": "7a432fbfd548255b9294733b7774c4d1bb9ee46d0d0e73569cea8dabc18a5d12",
       "split": "train",
       "task_id": "P2"
     },
@@ -9532,7 +9532,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_032",
       "seed": 32,
-      "spec_sha256": "0648ddb3c6c5448daa317bab4c4cd47c9cb33198d439e7d1e5a58144a4d7a34f",
+      "spec_sha256": "f4b8f38de65e13228d697f1238086dd54b74ed037fe11e55e909937f19bcb279",
       "split": "train",
       "task_id": "P2"
     },
@@ -9540,7 +9540,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_036",
       "seed": 36,
-      "spec_sha256": "040a3e1c109d969aa93dae90823afaee2f26f0da05bbba0840c4b87a193688bf",
+      "spec_sha256": "c405c9402a0be90fed6f05a181a5290b4d4698881d155e52d0bce5750c9547df",
       "split": "train",
       "task_id": "P2"
     },
@@ -9548,7 +9548,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_039",
       "seed": 39,
-      "spec_sha256": "b0ba15c53f0bafd1ddd775a787bd4d697e245fb2e99413596b05bdd443c60c2b",
+      "spec_sha256": "aacb06a15b128bdd2f650941d8fd3630b1cd59447a7709574ffd31d1653a11e5",
       "split": "train",
       "task_id": "P2"
     },
@@ -9556,7 +9556,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_040",
       "seed": 40,
-      "spec_sha256": "0723136898ca87f4651b29c519877870efed27653c22a08637dfffb0f465fc04",
+      "spec_sha256": "4cbb81efe701f30813c21484b3b31fe4ca25b9ec24480663bd80890cd13c3160",
       "split": "train",
       "task_id": "P2"
     },
@@ -9564,7 +9564,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_043",
       "seed": 43,
-      "spec_sha256": "aa4924ca71a57d4b338ef932320b364ba40a26b65621716be3bfcd075e5e4b81",
+      "spec_sha256": "5b726a591435733f1659f60df0db70bfba071704402752c9cfd52267c23a9062",
       "split": "train",
       "task_id": "P2"
     },
@@ -9572,7 +9572,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_044",
       "seed": 44,
-      "spec_sha256": "385b315ea1515597389aa4cb5241321fdd99983d9f2280d6c7b5784e9d4eeed1",
+      "spec_sha256": "f94c61cf78e25551e474b1ed8187b6e8e06b2c637129ff9c42701163464dc38a",
       "split": "train",
       "task_id": "P2"
     },
@@ -9580,7 +9580,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_045",
       "seed": 45,
-      "spec_sha256": "7a0ff3e1ed4d021159b885851199ed1dde9238337a7207ae44010a5dc1d2860c",
+      "spec_sha256": "439b0a76a4d5f084a76a3c2242dd03134430753f9c6cfe423f22314026f1cd6c",
       "split": "train",
       "task_id": "P2"
     },
@@ -9588,7 +9588,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_046",
       "seed": 46,
-      "spec_sha256": "ac329167189e0255a1c16e180b8268d8dc2251ecf5a4521550bdd926c4388b27",
+      "spec_sha256": "a8db0888a8683270325f5812b969c8256f843565d8c5e9740901129d0a2b90a4",
       "split": "train",
       "task_id": "P2"
     },
@@ -9596,7 +9596,7 @@
       "difficulty": "medium",
       "instance_id": "P_STEAMER_medium_train_049",
       "seed": 49,
-      "spec_sha256": "ee43e7ef8ac0ca139ca6b96b370af1a92a214cb40095e59390c638ff0b210dc7",
+      "spec_sha256": "14be03b206bb40b70feaef0937a33de3587c7e2732a664fb834958ff513e5e9a",
       "split": "train",
       "task_id": "P2"
     },
@@ -13444,7 +13444,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-3b5fbc022927671e",
       "seed": 0,
-      "spec_sha256": "c991bcd1db3d1850f061c219ea4ad4a3776e2c0e5f3cdae7fe45f8794304a095",
+      "spec_sha256": "98633cba12c39ae60a3de32c5fdae80624bfd60c62f10c5fd612f58b8ccab66c",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13452,7 +13452,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-0e15c9f87f40067a",
       "seed": 0,
-      "spec_sha256": "62dd051a850bd52ea06e39ca3d23ec60d79f01dece4b1d2b41db2b4220083fcf",
+      "spec_sha256": "b062ba535594d949edf2f1b947061dc353aa5415f2ed87265c9ae64f640fc4b3",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13460,7 +13460,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-7f6c053f65733d55",
       "seed": 0,
-      "spec_sha256": "3a33dbb580094aa10ee4b05512e88c210f75a327587da1eead3c816cc5803ec6",
+      "spec_sha256": "18529b4b15c3f0102fbeb47507f23c5c3832330fbadfce8e8f48eab15521bb8c",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13468,7 +13468,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-89ef7872408c8b47",
       "seed": 0,
-      "spec_sha256": "6d3cf57b45ecef7cb678d626bc90bd1af3b72200216e3bae17da733d11066f64",
+      "spec_sha256": "ec9037c59b02619ccd38f6f72ec8a7ec792850ff2321672b8b804878a19d0ff6",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13476,7 +13476,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-adc220dcc1d9f9fb",
       "seed": 0,
-      "spec_sha256": "2bb008f339410eb27174c914e476921fc49ef39c00f8fb89c3f15d3cbb41c4cf",
+      "spec_sha256": "45eb22876677de538f88e6a71c6f2590205142dfa502ab7ea03b05371d42e6ef",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13484,7 +13484,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-f7d16df47c306550",
       "seed": 0,
-      "spec_sha256": "3d466016c5598468a5c72ac14d4dbbdbbd6112a6c20f574d3b8d61903354311c",
+      "spec_sha256": "530b229e10969bfb870d8c61ba51fc843adca757e5791adc84a75b01ef7c11fa",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13492,7 +13492,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-27fcd6ec6add75eb",
       "seed": 0,
-      "spec_sha256": "1cf5eb5ae838c95ff342d5c2d8c0885f25ac894909778edf4f7d50a3336f2702",
+      "spec_sha256": "4798c7cc142705a565f97efd433ceb5646a20feef72078683e6f73e0fb3a5c3a",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13500,7 +13500,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-8f6edfebffc260ff",
       "seed": 0,
-      "spec_sha256": "eeedaa03ae31d59d7f3a829da960a23d39c5c3ba6b0d6679cf39456abc314f8d",
+      "spec_sha256": "bf0d33f488d1ba216e585ce06a2c18d7479a8aab9c55476ec09d3de661fcb095",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13508,7 +13508,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-cf622f2ab39580be",
       "seed": 0,
-      "spec_sha256": "bab6593994d40033f67b987510737f2364e85dbf09f139cc710bbca5cf7fcae1",
+      "spec_sha256": "856b96a0fb9e914ca841c574d975fcf5682e8ae45e132d15953873de576788bc",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13516,7 +13516,7 @@
       "difficulty": "easy",
       "instance_id": "VAL-P2-easy-e42c2a044091bed0",
       "seed": 0,
-      "spec_sha256": "2090b00b24f95a37d919b0188f95b3d448e1bf85341652c83401b36dc8072fea",
+      "spec_sha256": "60f5a78e688af85d24605ca9cc425ef362cb2266605a7a856aef1d0cc5798cad",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13524,7 +13524,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-49547a41724d4c6d",
       "seed": 0,
-      "spec_sha256": "cc293e36fc7910b90eee07e147f517824313f12322ab8a5bf004f56affa336a7",
+      "spec_sha256": "77e2fc81e092b586782191d97b8424ed495bcf75c791df6aa41a1dcd25c7eb13",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13532,7 +13532,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-1f1803394e9c269e",
       "seed": 0,
-      "spec_sha256": "20e6be95d128f6ff421a15461f09369278ea52691f1e5974afd396ede39729a6",
+      "spec_sha256": "3c0fec2a17ab9761873ef5341c3b5aeb535b37e71eee8950727dff2a2091fd7a",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13540,7 +13540,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-43c66222c9c0ad67",
       "seed": 0,
-      "spec_sha256": "413208c6b39875a2c06759227b2c912df121043cd836e94057fdd85b40bdd68f",
+      "spec_sha256": "efbbcfed4618022cb6db27defd920d498a243d0f2f47f0193710675799b47173",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13548,7 +13548,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-7b8f331e9efb7a33",
       "seed": 0,
-      "spec_sha256": "4818216744484d279c889449ac6d2cfa4b391214b90fb5c1a073259107f0947f",
+      "spec_sha256": "ee8edc4a2af11214d492235d07e9d3526ce3552a67edb1bb10d144650727cfc3",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13556,7 +13556,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-1ab7bbad6e2bf54a",
       "seed": 0,
-      "spec_sha256": "e49dfc26a2ce67243d58e091d34f2a001273b216f96be16904ed864276c2048f",
+      "spec_sha256": "79da8cfa4240e1d1443cf9c0d1d6c114d57c4073616a70f89b8433c668f6f2c0",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13564,7 +13564,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-0968fa6798a453c3",
       "seed": 0,
-      "spec_sha256": "53d73f40dbab0736d88c878269131e26c4546dff70e489ed9abe9d795b8b4a6a",
+      "spec_sha256": "562eec32922f3305568959a695d9b845fc61c359cae39b8e6dddf31933e1f5d6",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13572,7 +13572,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-bbe455bb34014449",
       "seed": 0,
-      "spec_sha256": "c9ca361a29153e92acabc570f0c1a6d962313e93aa907b627bd261db60f456be",
+      "spec_sha256": "a487d649ee3aa94e8990f1fd99935496d1aab66647ef65bdf13195bb281b6a5d",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13580,7 +13580,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-bdcf77a644fb8dd1",
       "seed": 0,
-      "spec_sha256": "098f1e4faba95adb63273f8a614526e611fb439e357683016549c2ff7311e8f0",
+      "spec_sha256": "37c27b9e6f5800c8b6ae001ed20bd39d649cb5411cb20be0171cfc6eff8286fa",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13588,7 +13588,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-b88a04562f9c4b87",
       "seed": 0,
-      "spec_sha256": "b7025bbdb7ab9cb08aa7bd37b7d8ee2999437ad6bfe7e449e7bfcf05d7ebab66",
+      "spec_sha256": "a0a0cf0060ae6ace57c1540e02e88fb9cf6f8f43972f46c835dd24488f1f710f",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13596,7 +13596,7 @@
       "difficulty": "medium",
       "instance_id": "VAL-P2-medium-b48e27f9d30b9032",
       "seed": 0,
-      "spec_sha256": "00008b152a54a886a3ccc1b37f3978507fb7f83a55fb2d217fde5a9bf6f77375",
+      "spec_sha256": "01776df7c7df9f8976eb86a5d6af2eecdfae0b2db28b1e2d7bdf4349d0c24b47",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13604,7 +13604,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-47ea9e15868e9d90",
       "seed": 0,
-      "spec_sha256": "feba5520b62e68ccc410581137c027fd19ee7be43bdf1117f372ccf0bd204581",
+      "spec_sha256": "66074d8b46a33a55eaeb596551a7aa63d7a29ad18fed90867429767bcc26d625",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13612,7 +13612,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-dd5397ee96cfc6f2",
       "seed": 0,
-      "spec_sha256": "314d27873bbda1eda9264380fcbc57a8856a55791a24573a7887f95992e88a73",
+      "spec_sha256": "aa3a53570db3dd027711b553015be55515945e664c39033007d3c18b71a2d42d",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13620,7 +13620,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-6a164f077dbd4bb7",
       "seed": 0,
-      "spec_sha256": "84b643aa391dabdccd8062ad2b2a1497387b8b6eecec155cc4b0a5c39658f053",
+      "spec_sha256": "8ab25a62f025115b4715be1be62095c3251f5082f63a2860c24dd536c12ce3cd",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13628,7 +13628,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-4486e0c855592e63",
       "seed": 0,
-      "spec_sha256": "5a6430e2b518ec9676150eeffb341daa4be32279fb2709cf90f76f22347e6111",
+      "spec_sha256": "e01c51cdaf05cb1335766f170a741e6bad616815d3aefdc11d7558418045bb37",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13636,7 +13636,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-6df743453ddd2b9c",
       "seed": 0,
-      "spec_sha256": "6b79f1843e6d091e7cde110dad4208cf87d600dc0d519b2612ff8a668465606f",
+      "spec_sha256": "a4930ae492d5a3e5ff3fe8db386e4225cfb1666abf85ac723f1bb02b3ba3c82d",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13644,7 +13644,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-49acef6683f0b0e8",
       "seed": 0,
-      "spec_sha256": "2d4e2090ac7d7c1ddc59e195392b5a747ed7c54b82d443896d9abb59bdca4c67",
+      "spec_sha256": "5e2bc0173bcf8ae6c3e9fff8546416dc889292d66d2acce970570b7234860c5a",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13652,7 +13652,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-311cc3b27593e275",
       "seed": 0,
-      "spec_sha256": "370fb12bd9173830a77b757a93c097ca7941a65a3ac4f85145827e5084d745fc",
+      "spec_sha256": "9a8bad4970e927569fd33f87909b0b284e60515f15fd9b78b756f274623340d3",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13660,7 +13660,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-7c41c9f449c0a4d1",
       "seed": 0,
-      "spec_sha256": "4f4d9bc1c8ef25cf497928c8fd87f0f881606b4eb71d206e3f260ac5b7d52199",
+      "spec_sha256": "dfd82386bb0a402448a0a5083ca985598e1c4e83ae708d3df366acfbf1eaeee9",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13668,7 +13668,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-33ca61e1ea8563ba",
       "seed": 0,
-      "spec_sha256": "d235725293724d43e1456a2394953b39f65f9ecfcd61a2550f008d5bb9a00cf5",
+      "spec_sha256": "969ed9d92f4a1166e7f937ce1560046e04c70d32cc25bb9f748a39f06caf0197",
       "split": "validation",
       "task_id": "P2"
     },
@@ -13676,7 +13676,7 @@
       "difficulty": "hard",
       "instance_id": "VAL-P2-hard-b7706d8ea6f2a38b",
       "seed": 0,
-      "spec_sha256": "198e4b063c01fb66ce16aec96b05472f0aa09cf5cd0859c1943ba616213e7ec3",
+      "spec_sha256": "69219a04d3ee1b4a00468b9cbe63325d492b0d78cc1b4686181da70db24e1f9c",
       "split": "validation",
       "task_id": "P2"
     },
@@ -26560,7 +26560,9 @@
     "CP04",
     "CP05",
     "CP06",
+    "CP07",
     "CP08",
+    "CP09",
     "CP10",
     "DR1",
     "DR2",
