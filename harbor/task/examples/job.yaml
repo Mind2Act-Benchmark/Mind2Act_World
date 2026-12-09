@@ -1,0 +1,14 @@
+jobs_dir: jobs
+n_attempts: 1
+n_concurrent_trials: 1
+environment:
+  type: docker
+  extra_docker_compose:
+    - </path/on/this/host/host.yaml>
+agents:
+  - name: claude-code
+    model_name: <model name>
+    base_url: <model API base URL>
+    model_api_key_name: <KEY_VARIABLE>
+datasets:
+  - path: harbor/tasks

@@ -1,0 +1,7 @@
+*
+!m2a_server/
+!m2a_client
+!task/simulator/
+task/simulator/Dockerfile
+task/simulator/Dockerfile.dockerignore
+**/__pycache__
