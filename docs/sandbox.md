@@ -27,8 +27,9 @@ All endpoints except `/healthz` require `Authorization: Bearer <M2A_TOKEN>`. Clo
 
 See [`sandbox/README.md`](../sandbox/README.md) for complete instructions covering:
 
-1. Preparing a verified `release-v1.0.2` + `v1.0.7` data package with `sandbox/tools/make_package.py`.
+1. Preparing a verified `mind2act-dev-assets` (`release-v1.0.2`) or [`Mind2Act-Mini-Assets`](mini-world.md) data package with `sandbox/tools/make_package.py` (supports both Clean and Random Mini World modes).
 2. Running without Docker (direct `sandbox/docker/sim/run.sh` or `python -m m2a_server` — suitable for unprivileged Kubernetes pods and local data collection).
 3. Running the standalone `m2a-sim:latest` Docker/K8s container (`sandbox/docker/build.sh sim`) with any external agent container.
-4. Running Harbor single-episode evaluations (`sandbox/harbor/make_task.py` and `make_host_compose.py`).
-5. Running CPU regression checks (`sandbox/tools/check.sh`) and GPU replay parity verification (`sandbox/tools/check_isaac.sh`).
+4. Running Harbor single-episode evaluations (`sandbox/harbor/make_task.py` and `make_host_compose.py`), including paired Clean/Random Mini World episodes.
+5. Aggregating Mini World runs with `mind2act_eval.cli summarize-mini --no-seal-check` (formal `coding_agent` / `coding-agent-e2e-x4-v1` budget metadata is written to each episode's `result.json` automatically).
+6. Running CPU regression checks (`sandbox/tools/check.sh`) and GPU replay parity verification (`sandbox/tools/check_isaac.sh`).

@@ -650,6 +650,96 @@ class ExitTest(unittest.TestCase):
             spec, _ = resolve_instance(data, cell="CP09/medium")
             self.assertTrue(spec.endswith("CP09/specs/medium/seed000.json"))
 
+    def test_resolve_instance_from_mini_world_scenes_json(self):
+        from m2a_server.app import resolve_instance
+
+        with tempfile.TemporaryDirectory() as folder:
+            data = Path(folder)
+            iid = "M_easy_0afeff50be06b450"
+            rows = []
+            for mode in ("clean", "random"):
+                spec_rel = f"specs/M1/easy/{mode}/{iid}.json"
+                spec_path = data / spec_rel
+                spec_path.parent.mkdir(parents=True)
+                spec_path.write_text("{}")
+                rows.append({
+                    "task_id": "M1",
+                    "difficulty": "easy",
+                    "instance_id": iid,
+                    "split": "mini",
+                    "mode": mode,
+                    "spec": spec_rel,
+                    "asset_root": ".",
+                    "variation_manifest": "variation-M1.json" if mode == "random" else None,
+                })
+            (data / "SCENES.json").write_text(json.dumps(rows))
+            with self.assertRaisesRegex(ValueError, "ambiguous.*M2A_MODE"):
+                resolve_instance(data, instance_id=iid)
+            spec, root = resolve_instance(data, instance_id=iid, mode="random")
+            self.assertTrue(spec.endswith(f"specs/M1/easy/random/{iid}.json"))
+            self.assertEqual(root, str(data))
+            spec, _ = resolve_instance(data, instance_id=iid, cell="M1/easy/clean")
+            self.assertTrue(spec.endswith(f"specs/M1/easy/clean/{iid}.json"))
+            spec, _ = resolve_instance(data, cell="M1/easy/mini/random")
+            self.assertTrue(spec.endswith(f"specs/M1/easy/random/{iid}.json"))
+            spec, _ = resolve_instance(data, instance_id=f"random_{iid}")
+            self.assertTrue(spec.endswith(f"specs/M1/easy/random/{iid}.json"))
+            spec, _ = resolve_instance(data, instance_id=f"clean_M1_easy_{iid}")
+            self.assertTrue(spec.endswith(f"specs/M1/easy/clean/{iid}.json"))
+
+    def test_formal_coding_agent_budget_metadata_is_written_to_result_and_outcome(self):
+        import contextlib
+        import io
+        from mind2act_eval.budgets import task_policy_limits
+        from mind2act_eval.contracts import InstanceSpec, Result
+        from mind2act_eval.mini_summary import _validate_loaded_result
+        from m2a_server import app as server_app
+        from m2a_server.backends import fake
+
+        probe_spec = InstanceSpec("PR1", "fake-mini-instance", "medium", "fake", "v1", "v1", "v1", seed=7)
+        formal_limits, formal_source = task_policy_limits(probe_spec, "coding_agent")
+
+        class FormalFakeBackend(fake.FakeBackend):
+            physics_ticks = formal_limits["physics_ticks"]
+            policy_kind = "coding_agent"
+            budget_version = formal_source["budget_version"]
+            policy_wall_s = formal_limits["wall_s"]
+            budget_source = formal_source
+
+            def prepare(self, output):
+                _, task, ctx = super().prepare(output)
+                return probe_spec, task, ctx
+
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "run"
+
+            def finalize_immediately(_httpd, _port):
+                (output / "finalize.request").write_text("stop\n")
+
+            args = server_app.parse(["--backend", "fake", "--output", str(output), "--port", "0"])
+            with (
+                mock.patch.dict(os.environ, {"M2A_TOKEN": TOKEN}),
+                mock.patch.object(
+                    fake, "create", lambda _cfg: FormalFakeBackend(physics_ticks=formal_limits["physics_ticks"])
+                ),
+                contextlib.redirect_stdout(io.StringIO()),
+            ):
+                code = server_app.serve(args, on_listening=finalize_immediately)
+            self.assertEqual(code, 0)
+            outcome = json.loads((output / "outcome.json").read_text())
+            self.assertEqual(outcome["policy_kind"], "coding_agent")
+            self.assertEqual(outcome["budget_version"], "coding-agent-e2e-x4-v1")
+            episode_dir = output / "episode"
+            result_data = json.loads((episode_dir / "result.json").read_text())
+            self.assertEqual(result_data["policy_kind"], "coding_agent")
+            self.assertEqual(result_data["budget_version"], "coding-agent-e2e-x4-v1")
+            self.assertEqual(result_data["budget_limits"]["wall_s"], 21600)
+            self.assertTrue((episode_dir / "run-budget.json").is_file())
+            self.assertTrue((episode_dir / "call-budget.json").is_file())
+            loaded_spec = InstanceSpec.from_dict(json.loads((episode_dir / "spec.json").read_text()))
+            loaded_result = Result(**result_data)
+            _validate_loaded_result(episode_dir, loaded_spec, {"mode": "clean"}, loaded_result, strict_seal=False)
+
     def test_run_sh_resolves_cell_and_gracefully_finalizes_on_sigusr1(self):
         import signal
         import socket

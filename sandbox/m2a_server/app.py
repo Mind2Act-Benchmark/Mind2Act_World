@@ -27,59 +27,97 @@ def _row_task(row):
     return str(row.get("task") or row.get("task_id") or "")
 
 
+def _row_mode(row):
+    return str(row.get("mode") or "")
+
+
 def _case_id(row):
     if row.get("case_id"):
         return str(row["case_id"])
-    return f"{_row_task(row)}_{row.get('difficulty', '')}_{row.get('instance_id', '')}"
+    base = f"{_row_task(row)}_{row.get('difficulty', '')}_{row.get('instance_id', '')}"
+    mode = _row_mode(row)
+    return f"{mode}_{base}" if mode else base
 
 
-def resolve_instance(data_dir, *, instance_id=None, cell=None):
-    """Resolve (spec_path, asset_root_path) from INSTANCE-MAP.json under ``data_dir``."""
+def _mode_instance_id(row):
+    mode = _row_mode(row)
+    instance_id = str(row.get("instance_id") or "")
+    return f"{mode}_{instance_id}" if mode and instance_id else ""
+
+
+def resolve_instance(data_dir, *, instance_id=None, cell=None, mode=None):
+    """Resolve (spec_path, asset_root_path) from INSTANCE-MAP.json or SCENES.json under ``data_dir``."""
     if not instance_id and not cell:
         raise ValueError("provide instance_id, cell, or both")
     root = Path(data_dir)
-    index = root / "INSTANCE-MAP.json"
-    if not index.is_file():
-        raise ValueError(f"missing INSTANCE-MAP.json under {data_dir}")
+    index = next((root / name for name in ("INSTANCE-MAP.json", "SCENES.json") if (root / name).is_file()), None)
+    if index is None:
+        raise ValueError(f"missing INSTANCE-MAP.json or SCENES.json under {data_dir}")
     rows = json.loads(index.read_text(encoding="utf-8"))
     if not isinstance(rows, list):
-        raise ValueError("INSTANCE-MAP.json must be a JSON list")
+        raise ValueError(f"{index.name} must be a JSON list")
     candidates = rows
+    if mode:
+        candidates = [row for row in candidates if (_row_mode(row) or "clean") == mode]
+        if not candidates:
+            raise ValueError(f"no instance in {index.name} matches mode: {mode}")
     if cell:
         parts = [part.strip() for part in cell.split("/") if part.strip()]
-        if len(parts) not in (2, 3):
-            raise ValueError(f"cell must be TASK/DIFFICULTY or TASK/DIFFICULTY/SPLIT, got: {cell}")
+        if len(parts) not in (2, 3, 4):
+            raise ValueError(
+                f"cell must be TASK/DIFFICULTY, TASK/DIFFICULTY/(SPLIT|MODE), or TASK/DIFFICULTY/SPLIT/MODE, got: {cell}"
+            )
         task, difficulty = parts[0], parts[1]
-        split = parts[2] if len(parts) == 3 else None
+        split = None
+        cell_mode = None
+        if len(parts) == 3:
+            if parts[2] in ("clean", "random"):
+                cell_mode = parts[2]
+            else:
+                split = parts[2]
+        elif len(parts) == 4:
+            split, cell_mode = parts[2], parts[3]
         candidates = [
             row for row in candidates
             if _row_task(row) == task
             and row.get("difficulty") == difficulty
             and (split is None or row.get("split") == split)
+            and (cell_mode is None or (_row_mode(row) or "clean") == cell_mode)
         ]
         if not candidates:
-            raise ValueError(f"no instance in INSTANCE-MAP.json matches cell: {cell}")
+            raise ValueError(f"no instance in {index.name} matches cell: {cell}")
     if instance_id:
-        matches = [row for row in candidates if row.get("spec") == instance_id or _case_id(row) == instance_id]
+        matches = [
+            row for row in candidates
+            if row.get("spec") == instance_id
+            or _case_id(row) == instance_id
+            or _mode_instance_id(row) == instance_id
+        ]
         if not matches:
             matches = [row for row in candidates if row.get("instance_id") == instance_id]
         if not matches:
             detail = f"{instance_id} (cell={cell})" if cell else instance_id
-            raise ValueError(f"instance_id not found in INSTANCE-MAP.json: {detail}")
+            raise ValueError(f"instance_id not found in {index.name}: {detail}")
         distinct_specs = {row.get("spec") for row in matches}
         if len(distinct_specs) > 1:
             choices = ", ".join(_case_id(row) for row in matches[:5])
             raise ValueError(
                 f"ambiguous instance_id {instance_id!r} matches {len(distinct_specs)} specs "
-                f"({choices}); specify M2A_CELL, case_id, or M2A_SPEC"
+                f"({choices}); specify M2A_CELL, M2A_MODE, case_id, or M2A_SPEC"
             )
     else:
         matches = sorted(
             candidates,
-            key=lambda row: (row.get("split") != "validation", row.get("instance_id", ""), row.get("spec", "")),
+            key=lambda row: (
+                row.get("split") != "validation",
+                (_row_mode(row) or "clean") != "clean",
+                row.get("instance_id", ""),
+                row.get("spec", ""),
+            ),
         )
-    spec = root / matches[0]["spec"]
-    asset_root = root / matches[0]["asset_root"]
+    spec = Path(os.path.normpath(root / matches[0]["spec"]))
+    asset_rel = matches[0]["asset_root"]
+    asset_root = Path(os.path.normpath(root / asset_rel)) if asset_rel not in ("", ".") else root
     if not spec.is_file():
         raise ValueError(f"resolved spec does not exist: {spec}")
     if not asset_root.is_dir():
@@ -187,14 +225,33 @@ def serve(args, *, on_listening=None):
     try:
         spec, task, context = backend.prepare(episode)
         handle_signals()
+        policy_kind = getattr(backend, "policy_kind", None)
+        budget_version = getattr(backend, "budget_version", None)
+        policy_wall_s = getattr(backend, "policy_wall_s", None)
+        budget_source = getattr(backend, "budget_source", None)
+        use_formal_budget = (
+            policy_kind is not None
+            and budget_version is not None
+            and policy_wall_s is not None
+            and not args.allow_joints
+            and (args.physics_ticks is None or args.physics_ticks == backend.physics_ticks)
+            and args.wall_s <= policy_wall_s
+        )
+        if use_formal_budget:
+            limits = EpisodeLimits(ticks, policy_wall_s, policy_kind, budget_version)
+            run_kwargs = {"budget_source": budget_source} if budget_source else {}
+        else:
+            limits = EpisodeLimits(ticks, args.wall_s + 3600.)
+            run_kwargs = {}
         result = run_episode(
             spec,
             task,
             context,
             port,
             consumer_kind=ConsumerKind.MODEL,
-            limits=EpisodeLimits(ticks, args.wall_s + 3600.),
+            limits=limits,
             on_worker_exit_prepared=lambda _: None,
+            **run_kwargs,
         )
         outcome = {
             "schema": OUTCOME_SCHEMA,
@@ -204,6 +261,8 @@ def serve(args, *, on_listening=None):
             "stop_detail": port.stop_detail,
             "ticks": result.ticks,
             "physics_ticks": ticks,
+            "policy_kind": result.policy_kind,
+            "budget_version": result.budget_version,
             "task_id": result.task_id,
             "instance_id": result.instance_id,
             "difficulty": spec.difficulty,

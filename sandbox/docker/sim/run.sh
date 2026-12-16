@@ -6,11 +6,13 @@
 #   Either:
 #     M2A_SPEC + M2A_ASSET_ROOT
 #   Or:
-#     M2A_INSTANCE_ID         instance_id, case_id, or spec path in INSTANCE-MAP.json (combine with M2A_CELL if ambiguous)
-#     M2A_CELL                TASK/DIFFICULTY[/SPLIT] in INSTANCE-MAP.json (e.g. CP01/easy)
+#     M2A_INSTANCE_ID         instance_id, case_id, or spec path in INSTANCE-MAP.json or SCENES.json
+#     M2A_CELL                TASK/DIFFICULTY[/SPLIT|/MODE] (e.g. CP01/easy, M1/easy/random)
+#     M2A_MODE                optional mode filter (clean or random) for Mini World packs
 #
 # Optional env:
 #   M2A_DATA_DIR=/data        mounted data package root
+#   M2A_VARIATION_MANIFEST    optional variation manifest path relative to M2A_ASSET_ROOT
 #   M2A_OUTPUT=/runs          server output directory
 #   M2A_LOG_DIR=/var/log/m2a  server pid/log directory
 #   M2A_HOST=0.0.0.0          bind host
@@ -45,7 +47,7 @@ if [[ -z "${M2A_SPEC:-}" ]]; then
     echo "m2a: set M2A_SPEC + M2A_ASSET_ROOT, or M2A_INSTANCE_ID, or M2A_CELL" >&2
     exit 2
   fi
-  resolved=$("$python_bin" -c 'import sys; from m2a_server.app import resolve_instance; print("\t".join(resolve_instance(sys.argv[1], instance_id=sys.argv[2] or None, cell=sys.argv[3] or None)))' "$data_dir" "${M2A_INSTANCE_ID:-}" "${M2A_CELL:-}")
+  resolved=$("$python_bin" -c 'import sys; from m2a_server.app import resolve_instance; print("\t".join(resolve_instance(sys.argv[1], instance_id=sys.argv[2] or None, cell=sys.argv[3] or None, mode=sys.argv[4] or None)))' "$data_dir" "${M2A_INSTANCE_ID:-}" "${M2A_CELL:-}" "${M2A_MODE:-}")
   IFS=$'\t' read -r M2A_SPEC M2A_ASSET_ROOT <<< "$resolved"
 fi
 : "${M2A_ASSET_ROOT:?set M2A_ASSET_ROOT to the asset root inside the container}"
@@ -54,7 +56,11 @@ mkdir -p "$logs" "$output"
 args=(--backend "$backend"
       --output "$output" --host "$host" --port "$port")
 if [[ "$backend" == "isaac" ]]; then
-  args+=(--backend-config "{\"spec\": \"$M2A_SPEC\", \"asset_root\": \"$M2A_ASSET_ROOT\"}")
+  if [[ -n "${M2A_VARIATION_MANIFEST:-}" ]]; then
+    args+=(--backend-config "{\"spec\": \"$M2A_SPEC\", \"asset_root\": \"$M2A_ASSET_ROOT\", \"variation_manifest\": \"$M2A_VARIATION_MANIFEST\"}")
+  else
+    args+=(--backend-config "{\"spec\": \"$M2A_SPEC\", \"asset_root\": \"$M2A_ASSET_ROOT\"}")
+  fi
 fi
 if [[ "${M2A_ALLOW_JOINTS:-0}" == 1 ]]; then
   args+=(--allow-joints)

@@ -38,19 +38,29 @@ Every endpoint except `GET /healthz` requires `Authorization: Bearer <M2A_TOKEN>
 
 ### Step 0: Prepare a data package (shared by all modes)
 
-Verify and unpack the official `release-v1.0.2` development assets and `mind2act_dev` `v1.0.7` wheel into one package directory:
+Verify and unpack either `mind2act-dev-assets` (`release-v1.0.2`) or [`Mind2Act-Mini-Assets`](../docs/mini-world.md) together with the `mind2act_dev` `v1.0.7` wheel into one package directory:
 
 ```sh
 cd sandbox
 
+# Development assets (mind2act-dev-assets/release-v1.0.2)
 python3 tools/make_package.py \
   --release /path/to/mind2act-dev-assets/release-v1.0.2 \
   --wheel /path/to/mind2act_dev-1.0.7-py3-none-any.whl \
   --out /path/to/m2a-package \
   --task PR5 --split validation
+
+# Mind2Act Mini World (720 Clean + Random episodes from Mind2Act-Mini-Assets)
+python3 tools/make_package.py \
+  --release /path/to/Mind2Act-Mini-Assets \
+  --wheel /path/to/mind2act_dev-1.0.7-py3-none-any.whl \
+  --out /path/to/mini-package \
+  --task PR1 --difficulty medium --mode clean --mode random
 ```
 
-`tools/make_package.py` verifies `SHA256SUMS`, unpacks `.tar.zst` or `.tar.gz` archives, installs `code/mind2act_eval/`, validates every selected layout and referenced asset, and writes `INSTANCE-MAP.json`.
+`tools/make_package.py` detects `INSTANCE-MAP.json` or `SCENES.json`, verifies `SHA256SUMS`, unpacks `.tar.zst` or `.tar.gz` archives (`shared-common.tar.zst` + `mini-<TASK>.tar.zst` for Mini World), installs `code/mind2act_eval/`, validates every selected layout, asset, and variation manifest, and writes a unified `INSTANCE-MAP.json`.
+
+> If you already extracted `Mind2Act-Mini-Assets` following [docs/mini-world.md](../docs/mini-world.md), you can also point `M2A_DATA_DIR` (or `M2A_SPEC` + `M2A_ASSET_ROOT`) directly at `$MINI_ASSETS` (`SCENES.json` is recognized natively). For Random Mini World episodes, `mind2act_eval` automatically resolves `variation-<TASK>.json` from the Mini World catalogue.
 
 ---
 
@@ -74,8 +84,17 @@ bash docker/sim/run.sh
 ```
 
 - Wait for readiness: `curl -fsS http://127.0.0.1:8765/healthz` returns `200`.
-- Disambiguate bare instance IDs across difficulties: pass `M2A_CELL="CP09/medium"` together with `M2A_INSTANCE_ID="seed000"`, or pass `M2A_INSTANCE_ID="CP09_medium_seed000"`, or pass `M2A_SPEC` + `M2A_ASSET_ROOT` directly.
+- Disambiguate instance IDs:
+  - Development packs with bare IDs: pass `M2A_CELL="CP09/medium"` together with `M2A_INSTANCE_ID="seed000"`, or pass `M2A_INSTANCE_ID="CP09_medium_seed000"`, or pass `M2A_SPEC` + `M2A_ASSET_ROOT` directly.
+  - Mini World paired Clean/Random IDs (Clean and Random share the same `instance_id`): pass `M2A_CELL="PR1/medium/random"` (or `M2A_MODE=random`) together with `M2A_INSTANCE_ID="PR1_medium_04b867fb0d33c0b3"`, or pass `M2A_INSTANCE_ID="random_PR1_medium_04b867fb0d33c0b3"`.
 - Finalize and read official score: send `SIGUSR1` / `SIGTERM` or `touch /tmp/m2a-run-01/finalize.request`, then read `/tmp/m2a-run-01/outcome.json` once `/tmp/m2a-run-01/finalized` appears.
+- Aggregating Mini World runs: `m2a_server` records formal `coding_agent` (`coding-agent-e2e-x4-v1`) budget metadata in `<M2A_OUTPUT>/episode/result.json`, so you can summarize runs under a results root with:
+
+  ```sh
+  "$ISAAC_PYTHON" -m mind2act_eval.cli summarize-mini \
+    --results-root ./outputs/mini-coding-agent \
+    --no-seal-check --allow-incomplete
+  ```
 - Optional shared Kit/CUDA cache: set `M2A_CACHE_ROOT=/path/to/shared-cache` to acquire the `mind2act_eval.episode_storage` cache lease via `docker/sim/launch_with_cache.py`.
 
 ---

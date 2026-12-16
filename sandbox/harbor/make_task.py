@@ -39,24 +39,33 @@ def default_task_name(spec):
     task_id = str(spec["task_id"])
     difficulty = str(spec["difficulty"])
     if task_id in instance_id and difficulty in instance_id:
-        return instance_id
-    return f"{task_id}_{difficulty}_{instance_id}"
+        base = instance_id
+    else:
+        base = f"{task_id}_{difficulty}_{instance_id}"
+    mode = str(((spec.get("variation") or {}).get("mode")) or "").strip()
+    if (spec.get("config") or {}).get("layout_split") == "mini" or mode == "random":
+        return f"{mode or 'clean'}_{base}"
+    return base
 
 
 def is_package(folder):
     return (folder / "code" / "mind2act_eval").is_dir() and (
-        (folder / "INSTANCE-MAP.json").is_file() or (folder / "scene").is_dir())
+        (folder / "INSTANCE-MAP.json").is_file()
+        or (folder / "SCENES.json").is_file()
+        or (folder / "scene").is_dir()
+    )
 
 
 def asset_root(package, layout):
-    index = package / "INSTANCE-MAP.json"
-    if not index.is_file():
+    index = next((package / name for name in ("INSTANCE-MAP.json", "SCENES.json") if (package / name).is_file()), None)
+    if index is None:
         return "/data/scene"
     spec = layout.relative_to(package).as_posix()
     roots = [row["asset_root"] for row in json.loads(index.read_text()) if row["spec"] == spec]
     if not roots:
         raise SystemExit(f"{spec} is not listed in {index}")
-    return "/data/" + roots[0]
+    rel = roots[0].strip("/")
+    return "/data" if rel in ("", ".") else "/data/" + rel
 
 
 def render(text, values):

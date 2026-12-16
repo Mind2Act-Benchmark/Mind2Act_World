@@ -46,6 +46,11 @@ class ActionPort:
         self.last_target = None
         self.stop_detail = self._failure = None
         self._touched = self._started = None
+        self._decision_budget = None
+
+    def bind_decision_budget(self, budget):
+        """Store the official run_episode DecisionBudget handle."""
+        self._decision_budget = budget
 
     def touch(self):
         self._touched = self._clock()

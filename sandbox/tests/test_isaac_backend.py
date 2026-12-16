@@ -110,6 +110,19 @@ class LayoutTest(unittest.TestCase):
                 for c in range(4):
                     self.assertAlmostEqual(reconstructed[r][c], actual[r][c], places=9)
 
+    def test_isaac_backend_sets_formal_coding_agent_budget_and_variation_manifest(self):
+        spec_path = layouts()[0]
+        backend = isaac.create({
+            "spec": str(spec_path),
+            "asset_root": str(spec_path.parent),
+            "variation_manifest": "variation-PR1.json",
+        })
+        self.assertEqual(backend.policy_kind, "coding_agent")
+        self.assertEqual(backend.budget_version, "coding-agent-e2e-x4-v1")
+        self.assertEqual(backend.policy_wall_s, 21600)
+        self.assertEqual(backend.budget_source["budget_version"], "coding-agent-e2e-x4-v1")
+        self.assertEqual(backend.inputs.variation_manifest, "variation-PR1.json")
+
 
 if __name__ == "__main__":
     unittest.main()

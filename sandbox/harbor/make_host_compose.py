@@ -47,7 +47,7 @@ def driver_files():
 def compose(gpu, package, *, nvidia_runtime=False, cache_root=None):
     if not is_package(package):
         raise SystemExit(f"{package} is not a data package: it needs code/mind2act_eval, "
-                         "and INSTANCE-MAP.json or scene/")
+                         "and INSTANCE-MAP.json, SCENES.json, or scene/")
     if nvidia_runtime:
         lines = [
             "# Specific to one host: NVIDIA Container Toolkit GPU reservation and the data package.",

@@ -85,16 +85,21 @@ class IsaacBackend:
 
     public = {"robot": "Two ARX X5 arms, six joints and one parallel gripper each."}
 
-    def __init__(self, *, spec, asset_root):
+    def __init__(self, *, spec, asset_root, variation_manifest=None):
         """Read the official layout spec and fix the simulated-time budget."""
         self.spec = internal.read_spec(spec)
         self.public = {**self.public, "task_id": self.spec.task_id, "difficulty": self.spec.difficulty}
         self.inputs = SimpleNamespace(
             spec=str(Path(spec).resolve()),
             asset_root=str(Path(asset_root).resolve()),
-            variation_manifest=None,
+            variation_manifest=variation_manifest,
         )
-        self.physics_ticks = task_policy_limits(self.spec, "agent")[0]["physics_ticks"]
+        limits, budget_source = task_policy_limits(self.spec, "coding_agent")
+        self.physics_ticks = limits["physics_ticks"]
+        self.policy_kind = "coding_agent"
+        self.budget_version = budget_source["budget_version"]
+        self.policy_wall_s = limits["wall_s"]
+        self.budget_source = budget_source
         self._sim = None
 
     def poses(self, _obs):

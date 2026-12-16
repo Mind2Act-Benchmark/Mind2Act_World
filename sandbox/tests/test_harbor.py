@@ -294,6 +294,58 @@ class MakeTaskTest(unittest.TestCase):
         self.assertIn("M2A_CACHE_ROOT: ${M2A_CACHE_ROOT:-}", med_compose)
         self.assertIn("GET /spec", (med_dir / "instruction.md").read_text().splitlines()[0])
 
+    def test_mini_world_clean_and_random_pairs_generate_distinct_task_dirs_from_scenes_json(self):
+        package = self.folder / "mini-assets"
+        (package / "code" / "mind2act_eval").mkdir(parents=True)
+        rows = []
+        layouts = {}
+        pairs = [
+            ("M1", "easy", "M_easy_0afeff50be06b450"),
+            ("PR1", "medium", "PR1_medium_04b867fb0d33c0b3"),
+        ]
+        for task_id, diff, iid in pairs:
+            for mode in ("clean", "random"):
+                spec_rel = f"specs/{task_id}/{diff}/{mode}/{iid}.json"
+                layout_path = package / spec_rel
+                layout_path.parent.mkdir(parents=True, exist_ok=True)
+                layout_path.write_text(json.dumps({
+                    "task_id": task_id,
+                    "instance_id": iid,
+                    "difficulty": diff,
+                    "variation": {"mode": mode},
+                    "config": {"layout_split": "mini", "instruction": f"{task_id} {mode}"},
+                }))
+                layouts[(task_id, mode)] = layout_path
+                rows.append({
+                    "task_id": task_id,
+                    "difficulty": diff,
+                    "instance_id": iid,
+                    "split": "mini",
+                    "mode": mode,
+                    "spec": spec_rel,
+                    "asset_root": ".",
+                    "variation_manifest": f"variation-{task_id}.json" if mode == "random" else None,
+                })
+        (package / "SCENES.json").write_text(json.dumps(rows))
+        with (
+            mock.patch.object(make_task, "ROOT", self.folder),
+            mock.patch.object(make_task.shutil, "which", return_value=None),
+            contextlib.redirect_stdout(io.StringIO()),
+        ):
+            for layout_path in layouts.values():
+                self.assertEqual(make_task.main(["--layout", str(layout_path)]), 0)
+        expected_dirs = {
+            "clean_M1_easy_M_easy_0afeff50be06b450",
+            "random_M1_easy_M_easy_0afeff50be06b450",
+            "clean_PR1_medium_04b867fb0d33c0b3",
+            "random_PR1_medium_04b867fb0d33c0b3",
+        }
+        actual_dirs = {path.name for path in (self.folder / "tasks").iterdir() if path.is_dir()}
+        self.assertEqual(actual_dirs, expected_dirs)
+        rand_compose = (self.folder / "tasks" / "random_PR1_medium_04b867fb0d33c0b3" / "environment" / "docker-compose.yaml").read_text()
+        self.assertIn("M2A_SPEC: /data/specs/PR1/medium/random/PR1_medium_04b867fb0d33c0b3.json\n", rand_compose)
+        self.assertIn("M2A_ASSET_ROOT: /data\n", rand_compose)
+
 
 class MakePackageTest(unittest.TestCase):
     """A small stand-in for the released assets: two archives, their checksums and the instance map."""
@@ -427,6 +479,76 @@ class MakePackageTest(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertTrue((self.out / root / "scene.usda").is_file())
         self.assertEqual(self.held(), ["seed003"])
+
+    def test_mini_world_scenes_json_unpacks_shared_common_and_task_archives(self):
+        mini_release = self.folder / "mini-release"
+        (mini_release / "archives").mkdir(parents=True)
+        shared_stage = self.folder / "stage" / "shared-common"
+        (shared_stage / "shared" / "robots" / "x5").mkdir(parents=True)
+        (shared_stage / "shared" / "robots" / "x5" / "x5.usda").write_text("usd")
+        subprocess.run(
+            ["tar", "--zstd", "-cf", str(mini_release / "archives" / "shared-common.tar.zst"), "-C", str(shared_stage), "."],
+            check=True,
+        )
+        task_stage = self.folder / "stage" / "mini-PR1"
+        task_stage.mkdir(parents=True)
+        (task_stage / "variation-PR1.json").write_text("{}")
+        (task_stage / "pr1_scene.usda").write_text("usd")
+        scenes = []
+        iid = "PR1_medium_04b867fb0d33c0b3"
+        for mode in ("clean", "random"):
+            spec_rel = f"specs/PR1/medium/{mode}/{iid}.json"
+            spec_path = task_stage / spec_rel
+            spec_path.parent.mkdir(parents=True, exist_ok=True)
+            spec_path.write_text(json.dumps({
+                "task_id": "PR1",
+                "instance_id": iid,
+                "difficulty": "medium",
+                "variation": {"mode": mode},
+                "assets": {"x5": "shared/robots/x5/x5.usda", "station": "pr1_scene.usda"},
+                "config": {"layout_split": "mini", "instruction": "Adjust slider."},
+            }))
+            scenes.append({
+                "task_id": "PR1",
+                "difficulty": "medium",
+                "instance_id": iid,
+                "split": "mini",
+                "mode": mode,
+                "pair_index": 0,
+                "seed": 12345,
+                "spec": spec_rel,
+                "asset_root": ".",
+                "variation_manifest": "variation-PR1.json" if mode == "random" else None,
+            })
+        subprocess.run(
+            ["tar", "--zstd", "-cf", str(mini_release / "archives" / "mini-PR1.tar.zst"), "-C", str(task_stage), "."],
+            check=True,
+        )
+        scenes_path = mini_release / "SCENES.json"
+        scenes_path.write_text(json.dumps(scenes))
+        entries = [scenes_path, *sorted((mini_release / "archives").iterdir())]
+        (mini_release / "SHA256SUMS").write_text("".join(
+            f"{make_package.sha256(path)}  {path.relative_to(mini_release).as_posix()}\n" for path in entries
+        ))
+        mini_out = self.folder / "mini-pkg"
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = make_package.main([
+                "--release", str(mini_release), "--wheel", str(self.wheel),
+                "--out", str(mini_out), "--task", "PR1", "--mode", "random",
+            ])
+        self.assertEqual(code, 0)
+        saved = json.loads((mini_out / "INSTANCE-MAP.json").read_text())
+        self.assertEqual([(row["mode"], row["instance_id"]) for row in saved], [("random", iid)])
+        self.assertTrue((mini_out / "variation-PR1.json").is_file())
+        self.assertTrue((mini_out / "shared" / "robots" / "x5" / "x5.usda").is_file())
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = make_package.main([
+                "--release", str(mini_release), "--wheel", str(self.wheel),
+                "--out", str(mini_out), "--task", "PR1", "--mode", "clean",
+            ])
+        self.assertEqual(code, 0)
+        saved = json.loads((mini_out / "INSTANCE-MAP.json").read_text())
+        self.assertEqual([(row["mode"], row["instance_id"]) for row in saved], [("clean", iid), ("random", iid)])
 
 
 class HostComposeTest(unittest.TestCase):
