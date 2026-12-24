@@ -1,3 +1,4 @@
+from mind2act_eval.public_layouts import validate_pr_scoring_version
 from mind2act_eval.scoring import SCORING_VERSION
 """Bind a selected PR5 training/evaluation source row without regenerating its seed."""
 import hashlib
@@ -102,9 +103,9 @@ def validate(spec):
         raise ValueError('PR5 reset joint state differs from selected source')
     if spec.config['instruction'] != instruction(spec.difficulty):
         raise ValueError('PR5 instruction differs from the delivered instruction')
-    if (spec.config['goal_recipe'] != goal_recipe(spec.difficulty)
-            or spec.config['scoring_version'] != SCORING_VERSION):
-        raise ValueError('PR5 input/scoring rule binding mismatch')
+    if spec.config['goal_recipe'] != goal_recipe(spec.difficulty):
+        raise ValueError('PR5 goal recipe mismatch')
+    validate_pr_scoring_version(spec)
     return case
 
 

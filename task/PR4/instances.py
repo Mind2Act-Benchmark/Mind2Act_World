@@ -1,4 +1,5 @@
 """Exact source-byte binding with all physical conditions preserved."""
+from mind2act_eval.public_layouts import validate_pr_scoring_version
 from mind2act_eval.scoring import SCORING_VERSION
 import hashlib
 import json
@@ -75,8 +76,9 @@ def validate(spec):
     if c['portable_config_sha256']!=digest(c['source_case']) or tuple(c['robot_rest'])!=tuple(source_rest()):
         raise ValueError('PR4 frozen config/reset changed')
     instruction,recipe=public_inputs(spec.difficulty)
-    if c['instruction']!=instruction or c['goal_recipe']!=recipe or c['scoring_version']!=RULE_VERSION:
-        raise ValueError('PR4 current public input/scoring mismatch')
+    if c['instruction']!=instruction or c['goal_recipe']!=recipe:
+        raise ValueError('PR4 current public input mismatch')
+    validate_pr_scoring_version(spec)
 
 
 def main():
