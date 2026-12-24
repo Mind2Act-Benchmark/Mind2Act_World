@@ -138,6 +138,7 @@ For self-contained training and local Clean + Random evaluation across 8 view-al
 | [Mind2Act Mini World](docs/mini-world.md) | 8-task (`2 + 2 + 4`) open training (`1,200` episodes) and local evaluation (`720` episodes) suite across `easy`, `medium`, and `hard`, with `summarize-mini` scoring. |
 | [Task catalogue](docs/tasks.md) | Instruction excerpts and success definitions for all 30 tasks. |
 | [Agent runtime](docs/agent-runtime.md) | Tool calls and observations for multimodal agents. |
+| [Coding-Agent sandbox](docs/sandbox.md) | Closed-book, zero-cuRobo, pure-RGB HTTP sandbox (`m2a_server`), Docker images, and optional Harbor integration. |
 | [Policy interfaces](policies/README.md) | XPolicyLab and G0.5 connections for end-to-end policies. |
 | [Container setup](docker/README.md) | Isaac Sim 5.1 image built from the pinned source. |
 | [Source layout](docs/source-layout.md) | Source directories, installed modules and where to make changes. |
@@ -152,6 +153,7 @@ task/       30 task definitions with scenes, instructions and scorers
 env/        Isaac Sim scene, X5 robot and scene variations
 env_cfg/    shared layout admission and budget configs
 policies/   Mind2Act tool Agent and XPolicyLab adapters
+sandbox/    closed-book pure-RGB HTTP sandbox (m2a_server, Docker images, optional Harbor integration)
 docker/     Isaac Sim 5.1 image definition
 tools/      dependency installation helpers
 tests/      runtime and Agent regression tests

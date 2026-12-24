@@ -44,6 +44,8 @@ identifies its contact algorithm origin as SHA256
 Only contact indexing/thresholds and directed flange tilt are retained; world
 attachment, control, warmup and expert hooks are excluded. The baseline changes remain subject to applicable upstream permissions.
 
+`sandbox/m2a_server/devices/robot-model/X5A.urdf` (SHA256 `7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423`) is the public ARX X5 kinematic URDF XML from RoboDojo assets `35efbc7dedfdbeeb6e95fb749bd885d73d483e41` (Apache-2.0); no binary STL/GLB meshes or scene assets are bundled. See `sandbox/m2a_server/devices/robot-model/PROVENANCE.txt`.
+
 PR4 source_id `pr4-original-time-v3` derives from Mind2Act benchmark
 contributors' source revision `b6432b408607981059acf36ee668b731e36d70a0`.
 The relative source file/function SHA ledger is
