@@ -2,7 +2,7 @@
 
     python3 tools/make_package.py --release <release dir> --wheel <mind2act_dev-*.whl> --out <package>
                                    [--task PR5 ...] [--split train|validation|mini ...]
-                                   [--difficulty easy ...] [--mode clean|random ...]
+                                   [--difficulty easy ...] [--mode clean|random ...] [--mujoco-models <dir>]
 
 --release is either a mind2act-dev-assets release directory (with INSTANCE-MAP.json and SHA256SUMS)
 or a Mind2Act-Mini-Assets release directory (with SCENES.json and SHA256SUMS), with the needed
@@ -65,6 +65,17 @@ def select(rows, tasks, splits, difficulties, modes=()):
     ]
 
 
+def matching_models(rows, models):
+    """Select the exact clean seeds in a prepared model index before unpacking any archives."""
+    entries = json.loads((models / "index.json").read_bytes())
+    return [
+        row for row in rows
+        if (row.get("mode") or "clean") == "clean"
+        and row["instance_id"] in entries
+        and row.get("spec_file_sha256") == entries[row["instance_id"]]["spec_sha256"]
+    ]
+
+
 def required_archives(rows):
     if all("archive" in row for row in rows):
         return sorted({row["archive"] for row in rows})
@@ -121,6 +132,7 @@ def main(argv=None):
     parser.add_argument("--difficulty", action="append", default=[], choices=("easy", "medium", "hard"))
     parser.add_argument("--mode", action="append", default=[], choices=("clean", "random"),
                         help="Mini World mode filter; default: all")
+    parser.add_argument("--mujoco-models", type=Path, help="restrict the release to clean layouts matching the prepared model index")
     args = parser.parse_args(argv)
 
     release = args.release.resolve(strict=True)
@@ -129,6 +141,8 @@ def main(argv=None):
     if table.get(index_name) != sha256(release / index_name):
         raise SystemExit(f"{index_name} does not match SHA256SUMS")
     rows = select(json.loads((release / index_name).read_text()), args.task, args.split, args.difficulty, args.mode)
+    if args.mujoco_models:
+        rows = matching_models(rows, args.mujoco_models)
     if not rows:
         raise SystemExit(f"no instance in {index_name} matches")
     archives = required_archives(rows)

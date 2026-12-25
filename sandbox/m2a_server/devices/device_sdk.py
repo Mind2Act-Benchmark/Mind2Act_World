@@ -40,7 +40,7 @@ def _smoothstep_rows(start, goal, duration):
     for idx in range(steps):
         t = (idx + 1) / steps
         s = 3.0 * t * t - 2.0 * t * t * t
-        rows.append([float(a) + (float(b) - float(a)) * s for a, b in zip(start, goal)])
+        rows.append([float(a) + (float(b) - float(a)) * s for a, b in zip(start, goal, strict=True)])
     return rows
 
 

@@ -23,6 +23,9 @@
 #   M2A_WALL_S / M2A_IDLE_S   override wall/idle timeout seconds
 #   M2A_CACHE_ROOT            optional host-mounted shared Kit/CUDA cache root
 #   M2A_BACKEND=isaac         backend module under m2a_server.backends
+#   M2A_MJCF_DIR=/data/mujoco  prepared simulator-only MuJoCo models
+#   M2A_CYCLES_SAMPLES=4       CPU Cycles samples per pixel
+#   M2A_CYCLES_THREADS=8       CPU rendering threads
 #   M2A_PYTHON=/isaac-sim/python.sh
 #
 # Shutdown:
@@ -61,6 +64,14 @@ if [[ "$backend" == "isaac" ]]; then
   else
     args+=(--backend-config "{\"spec\": \"$M2A_SPEC\", \"asset_root\": \"$M2A_ASSET_ROOT\"}")
   fi
+elif [[ "$backend" == "mujoco" ]]; then
+  if [[ "${M2A_MODE:-clean}" != "clean" || -n "${M2A_VARIATION_MANIFEST:-}" ]]; then
+    echo "m2a: the experimental MuJoCo backend only supports clean layouts" >&2
+    exit 2
+  fi
+  config=$("$python_bin" -c 'import json, sys; print(json.dumps(dict(zip(("spec", "asset_root", "mjcf_dir", "samples", "threads"), sys.argv[1:], strict=True))))' \
+    "$M2A_SPEC" "$M2A_ASSET_ROOT" "${M2A_MJCF_DIR:-$data_dir/mujoco}" "${M2A_CYCLES_SAMPLES:-4}" "${M2A_CYCLES_THREADS:-8}")
+  args+=(--backend-config "$config")
 fi
 if [[ "${M2A_ALLOW_JOINTS:-0}" == 1 ]]; then
   args+=(--allow-joints)
@@ -83,7 +94,7 @@ printf '[%s] spec %s, assets %s, joints %s, bind_ip %s\n' \
   | tee -a "$logs/server.log"
 
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
-if [[ -n "${M2A_CACHE_ROOT:-}" ]]; then
+if [[ -n "${M2A_CACHE_ROOT:-}" && "$backend" != "mujoco" ]]; then
   output_abs="$(cd "$output" && pwd -P)"
   ( cd /tmp && exec "$python_bin" "$script_dir/launch_with_cache.py" "$output_abs" -- "$python_bin" -m m2a_server "${args[@]}" ) > >(tee -a "$logs/server.log") 2>&1 &
 else
@@ -93,14 +104,13 @@ server_pid=$!
 echo "$server_pid" > "$logs/server.pid"
 
 stopping=0
-on_signal() {
+trap '
   stopping=1
   touch "$output/finalize.request" 2>/dev/null || true
   if kill -0 "$server_pid" 2>/dev/null; then
     kill -TERM "$server_pid" 2>/dev/null || true
   fi
-}
-trap on_signal TERM INT USR1
+' TERM INT USR1
 
 server_rc=0
 while true; do
@@ -117,9 +127,6 @@ fi
 
 sleep infinity &
 sleeper_pid=$!
-on_idle_signal() {
-  kill "$sleeper_pid" 2>/dev/null || true
-}
-trap on_idle_signal TERM INT USR1
+trap 'kill "$sleeper_pid" 2>/dev/null || true' TERM INT USR1
 wait "$sleeper_pid" || true
 exit 0

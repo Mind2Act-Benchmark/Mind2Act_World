@@ -1,16 +1,13 @@
 """Write the compose file that carries what is specific to one host.
 
     python3 harbor/make_host_compose.py --gpu 5 --package /path/to/package > /somewhere/on/this/host/host.yaml
+    python3 harbor/make_host_compose.py --mujoco /path/to/models --package /path/to/package > host.yaml
     harbor run --extra-docker-compose /somewhere/on/this/host/host.yaml ...
 
-Three things cannot travel with a task package and are added to the simulator service here:
-the GPU device, the host's NVIDIA driver libraries (this kind of host has no NVIDIA container
-toolkit, so the libraries are bind-mounted one by one), and the data package, mounted at /data.
-A data package is what make_task.py takes (see there); any of them is mounted the same way, so
-a new one needs no new image.
-The file names this host's paths, so it stays outside the task package and outside the
-repository; another host generates its own. Inside the container the chosen GPU is the only
-one, so it is index 0 there.
+The MuJoCo overlay mounts the model and data directories read-only on the simulator.
+The Isaac Sim overlay adds the selected GPU, NVIDIA driver libraries and the data package.
+Both overlays refer to host paths. Generate a separate overlay on each host and keep it
+outside the task directory and repository.
 
     python3 harbor/make_host_compose.py --compare mind2act-eval-run.sh
 
@@ -19,6 +16,7 @@ script is known to work on the machine this was written on.
 """
 import argparse
 import glob
+import json
 import os
 from pathlib import Path
 import re
@@ -82,6 +80,17 @@ def compose(gpu, package, *, nvidia_runtime=False, cache_root=None):
     return "\n".join(lines) + "\n"
 
 
+def cycles_compose(package, models):
+    """Keep the SDK and the prepared models in separate read-only simulator mounts."""
+    if not is_package(package) or not (models / "index.json").is_file():
+        raise SystemExit("Expected an official package and a prepared MuJoCo directory")
+    return json.dumps({"services": {"simulator": {
+        "image": "${M2A_SIM_IMAGE:-m2a-mujoco:4.2.0}",
+        "environment": {"M2A_BACKEND": "mujoco", "M2A_MJCF_DIR": "/models"},
+        "volumes": [f"{package}:/data:ro",f"{models}:/models:ro"],
+    }}}, indent=2) + "\n"
+
+
 def compare(script):
     """Every driver-library bind of a launch script must be among this host's files."""
     known = re.findall(r"^(/\S+?):\S+:\S+\s*$", Path(script).read_text(), flags=re.M)
@@ -96,6 +105,7 @@ def compare(script):
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Write the host-specific compose file for the simulator.")
     group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--mujoco", type=Path, help="prepared directory for the MuJoCo and Cycles image")
     group.add_argument("--gpu", type=int, help="host index of the GPU for the simulator")
     group.add_argument("--compare", type=Path, help="a launch script with driver binds, to compare against")
     parser.add_argument("--package", type=Path, help="the data package; needed with --gpu")
@@ -104,6 +114,11 @@ def main(argv=None):
     parser.add_argument("--cache-root", type=Path,
                         help="optional host directory mounted at /cache and passed via M2A_CACHE_ROOT")
     args = parser.parse_args(argv)
+    if args.mujoco:
+        if args.package is None or args.nvidia_runtime or args.cache_root:
+            parser.error("--mujoco needs --package and uses CPU Cycles without Kit caches or GPU mounts")
+        sys.stdout.write(cycles_compose(args.package.resolve(), args.mujoco.resolve()))
+        return 0
     if args.gpu is not None and args.package is None:
         parser.error("--gpu needs --package")
     if args.compare is not None:

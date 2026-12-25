@@ -13,7 +13,7 @@ COPY --from=claude-code /usr/local/lib/node_modules/@anthropic-ai/claude-code/bi
 ARG PIP_INDEX_URL=https://pypi.org/simple
 RUN chmod +x /usr/local/bin/claude \
     && claude --version \
-    && pip install --no-cache-dir --index-url "$PIP_INDEX_URL" pillow==13.0.0 numpy==2.5.5 scipy==1.15.2 opencv-python-headless==5.1.0.95
+    && pip install --no-cache-dir --index-url "$PIP_INDEX_URL" pillow==13.0.0 numpy==2.4.6 scipy==1.15.2 opencv-python-headless==5.1.0.95
 
 COPY m2a_server/devices/ /opt/devices/
 ENV PYTHONPATH=/opt/devices

@@ -2,9 +2,11 @@
 
 This directory packages the official Mind2Act dual-arm simulation (`mind2act_eval`) behind a closed-book, zero-cuRobo, pure-RGB HTTP device server (`m2a_server`). Coding agents or model policies interact over six standard HTTP endpoints and are scored natively by `mind2act_eval` at episode end.
 
+The default simulator uses Isaac Sim. The [experimental MuJoCo 4.2 and CPU Cycles backend](docs/MUJOCO.md) runs selected clean layouts on CPU hosts using separately prepared MJCF models. Both backends expose the same device API. Scores from different physics engines should be reported separately.
+
 ## Design principles
 
-- **Unmodified official simulation and scoring**: scene construction, ARX X5 physics (120 Hz internal physics, 30 Hz control), termination rules, budgets, and scoring all call `mind2act_eval` directly.
+- **Default Isaac Sim simulation and scoring**: scene construction, ARX X5 physics (120 Hz internal physics, 30 Hz control), termination rules, budgets, and scoring all call `mind2act_eval` directly.
 - **What the agent receives**: natural-language task instruction (`GET /spec`), three 640x480 lossless RGB PNG streams (no depth images), live robot state (joints, grippers, base and `link6` poses), three-camera OpenCV intrinsics/extrinsics and `link6` wrist mounts, plus a downloadable ~10 KB client bundle (`device_sdk.py`, editable local FK/IK `robot_kinematics.py`, `public_fk.py`, `X5A.urdf`, and `README.txt` — no binary meshes).
 - **What the agent sends**: 30 Hz joint/gripper target trajectories (`POST /robot/trajectory`). The server runs no cuRobo or Cartesian planner and performs no hidden interpolation; local smoothstep helpers live transparently in `device_sdk.py`.
 - **Closed-book isolation**: `/camera/*/rgbd`, `/environment/reset`, and all unexposed paths return `404`. No layout files, privileged object poses, or live scores are exposed to the agent.
@@ -30,6 +32,8 @@ Every endpoint except `GET /healthz` requires `Authorization: Bearer <M2A_TOKEN>
 
 ## Choosing a Deployment Mode
 
+The examples below use Isaac Sim. For CPU simulation, follow the [MuJoCo setup](docs/MUJOCO.md).
+
 | Mode | Best for | Requires Docker? | Requires Harbor? |
 | --- | --- | --- | --- |
 | **1. Direct process (no Docker)** | Unprivileged Kubernetes dev pods, local data collection, debugging | No | No |
@@ -38,7 +42,7 @@ Every endpoint except `GET /healthz` requires `Authorization: Bearer <M2A_TOKEN>
 
 ### Step 0: Prepare a data package (shared by all modes)
 
-Verify and unpack either `mind2act-dev-assets` (`release-v1.0.2`) or [`Mind2Act-Mini-Assets`](../docs/mini-world.md) together with the `mind2act_dev` `v1.0.7` wheel into one package directory:
+Verify and unpack either `mind2act-dev-assets` (`release-v1.0.2`) or [`Mind2Act-Mini-Assets`](../docs/mini-world.md) together with the `mind2act_dev` `v1.0.8` wheel into one package directory:
 
 ```sh
 cd sandbox
@@ -46,14 +50,14 @@ cd sandbox
 # Development assets (mind2act-dev-assets/release-v1.0.2)
 python3 tools/make_package.py \
   --release /path/to/mind2act-dev-assets/release-v1.0.2 \
-  --wheel /path/to/mind2act_dev-1.0.7-py3-none-any.whl \
+  --wheel /path/to/mind2act_dev-1.0.8-py3-none-any.whl \
   --out /path/to/m2a-package \
   --task PR5 --split validation
 
 # Mind2Act Mini World (720 Clean + Random episodes from Mind2Act-Mini-Assets)
 python3 tools/make_package.py \
   --release /path/to/Mind2Act-Mini-Assets \
-  --wheel /path/to/mind2act_dev-1.0.7-py3-none-any.whl \
+  --wheel /path/to/mind2act_dev-1.0.8-py3-none-any.whl \
   --out /path/to/mini-package \
   --task PR1 --difficulty medium --mode clean --mode random
 ```

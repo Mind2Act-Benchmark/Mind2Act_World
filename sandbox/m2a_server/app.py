@@ -280,6 +280,8 @@ def serve(args, *, on_listening=None):
             "termination": "error",
             "error": f"{type(error).__name__}: {error}",
         }
+    if args.backend == "mujoco":
+        outcome["backend"] = "mujoco-4.2.0-cycles-experimental"
     port.close()
     code = write_result(output, outcome)
     if code:
