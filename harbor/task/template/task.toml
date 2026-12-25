@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+[metadata]
+benchmark = "Mind2Act"
+task_id = "{{TASK_ID}}"
+instance_id = "{{INSTANCE_ID}}"
+difficulty = "{{DIFFICULTY}}"
+
+[environment]
+docker_image = "{{CLIENT_IMAGE}}"
+build_timeout_sec = 1800.0
+
+[environment.env]
+M2A_URL = "http://simulator:8765"
+M2A_TOKEN = "${M2A_TOKEN}"
+M2A_DIR = "/tmp/m2a_obs"
+
+[environment.healthcheck]
+command = "curl -fsS -m 5 http://simulator:8765/healthz"
+interval_sec = 5.0
+timeout_sec = 10.0
+start_period_sec = 20.0
+retries = 90
+
+[agent]
+timeout_sec = {{AGENT_TIMEOUT_S}}
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+service = "simulator"
+command = "/opt/m2a/bin/finalize.sh"
+timeout_sec = 330.0
+
+[[artifacts]]
+source = "/runs"
+destination = "simulation"
+service = "simulator"
+exclude = ["episode/kit/cache"]

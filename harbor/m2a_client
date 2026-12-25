@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Talk to the Mind2Act server. Standard library only; copy this one file anywhere.
+
+  m2a spec                                  task, robot and action formats (read once)
+  m2a observe                               look, without moving or spending time
+  m2a move_eef '{"left_z": 0.9}'            move, then look
+  m2a wait 120                              hold still for 120 ticks (1 s), then look
+  m2a joints rows.json                      raw joint rows, only if the server allows it
+
+Environment: M2A_URL (default http://127.0.0.1:8765), M2A_TOKEN, M2A_DIR (images, default ./m2a_obs).
+Prints one JSON object. Images are saved as files; open only the ones you need.
+The server is never contacted through a proxy.
+Exit code: 0 ok, 1 refused or episode over, 2 usage or connection error.
+"""
+import base64
+import json
+import os
+from pathlib import Path
+import sys
+import time
+import urllib.error
+import urllib.request
+import uuid
+
+URL = os.environ.get("M2A_URL", "http://127.0.0.1:8765").rstrip("/")
+TIMEOUT_S, GIVE_UP_S = 60, 1800
+OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+
+def call(path, body=None):
+    request = urllib.request.Request(URL + path, data=None if body is None else json.dumps(body, allow_nan=False).encode(),
+                                     headers={"Authorization": "Bearer " + os.environ.get("M2A_TOKEN", ""),
+                                              "Content-Type": "application/json"})
+    try:
+        with OPENER.open(request, timeout=TIMEOUT_S) as response:
+            return response.status, json.load(response)
+    except urllib.error.HTTPError as error:
+        try:
+            return error.code, json.load(error)
+        except ValueError:
+            return error.code, {"ok": False, "error": "http", "message": f"HTTP {error.code}"}
+
+
+def fail(message, **extra):
+    print(json.dumps({"ok": False, "message": message, **extra}))
+    raise SystemExit(2)
+
+
+def step(action):
+    """Resend the same request_id until the reply arrives, so an action never runs twice."""
+    body = {"request_id": uuid.uuid4().hex, "action": action}
+    deadline, pause = time.monotonic() + GIVE_UP_S, 0.2
+    while True:
+        try:
+            status, reply = call("/v1/step", body)
+        except (OSError, ValueError) as error:
+            if isinstance(getattr(error, "reason", None), ConnectionRefusedError):
+                fail("server is not reachable at " + URL)
+            status, reply = 0, {"error": "connection", "message": str(error)}
+        kind = reply.get("error")
+        retry = status == 0 or kind in ("in_progress", "overloaded") or action is None and kind == "busy"
+        if not retry or time.monotonic() > deadline:
+            return status, reply
+        time.sleep(pause)
+        pause = min(2., pause * 1.5)
+
+
+def save_images(reply):
+    observation = reply.get("observation")
+    if not isinstance(observation, dict):
+        return
+    folder = Path(os.environ.get("M2A_DIR", "m2a_obs")) / f"tick_{int(observation['tick']):06d}"
+    folder.mkdir(parents=True, exist_ok=True)
+    paths = {}
+    for name, image in observation.get("images", {}).items():
+        if not name.replace("_", "").isalnum():
+            continue
+        path = folder / (name + ".jpg")
+        path.write_bytes(base64.b64decode(image["base64"], validate=True))
+        paths[name] = str(path.resolve())
+    observation["images"] = paths
+
+
+def main(argv):
+    if not argv or argv[0] in ("-h", "--help"):
+        print(__doc__)
+        return 0 if argv else 2
+    name, rest = argv[0], argv[1:]
+    try:
+        if name == "spec" and not rest:
+            status, reply = call("/v1/spec")
+            print(json.dumps(reply, indent=1, ensure_ascii=False))
+            return 0 if status == 200 else 2
+        if name == "observe" and not rest:
+            action = None
+        elif name == "move_eef" and len(rest) == 1:
+            action = {"type": "move_eef", "targets": json.loads(rest[0])}
+        elif name == "wait" and len(rest) == 1:
+            action = {"type": "wait", "ticks": int(rest[0])}
+        elif name == "joints" and len(rest) == 1:
+            action = {"type": "joints", "rows": json.loads(Path(rest[0]).read_text())}
+        else:
+            fail("unknown command; run: m2a --help")
+    except (ValueError, OSError) as error:
+        fail(f"{type(error).__name__}: {error}")
+    status, reply = step(action)
+    if reply.get("error") == "busy":
+        reply["message"] += "; the previous action has not finished. Run `m2a observe` to wait for it."
+    save_images(reply)
+    print(json.dumps(reply, ensure_ascii=False))
+    if status != 200:
+        return 2
+    return 0 if reply["ok"] and not reply["done"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

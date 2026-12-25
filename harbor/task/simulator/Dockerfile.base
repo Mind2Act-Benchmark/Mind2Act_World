@@ -1,0 +1,35 @@
+FROM nvcr.io/nvidia/isaac-sim:5.1.0
+
+USER root
+ARG APT_MIRROR=
+RUN if [ -n "$APT_MIRROR" ]; then sed -i "s#//archive.ubuntu.com/ubuntu/#//$APT_MIRROR/ubuntu/#; s#//security.ubuntu.com/ubuntu/#//$APT_MIRROR/ubuntu/#" /etc/apt/sources.list.d/ubuntu.sources; fi \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+ARG CUROBO_COMMIT=d17b54ce32cba095c0b000c4c58777075d11de0e
+ARG CUROBO_URL=https://codeload.github.com/yuechen0614/curobo/tar.gz/$CUROBO_COMMIT
+RUN curl -fsSL "$CUROBO_URL" -o /tmp/curobo.tar.gz \
+    && echo "64684411db8afcb8f372dfd6896a513a778b2319111a391f488082c5c5dced53  /tmp/curobo.tar.gz" | sha256sum -c - \
+    && tar -xzf /tmp/curobo.tar.gz -C /opt \
+    && mv "/opt/curobo-$CUROBO_COMMIT" /opt/curobo \
+    && chown -R isaac-sim:isaac-sim /opt/curobo \
+    && rm /tmp/curobo.tar.gz
+
+USER isaac-sim
+ARG PIP_INDEX_URL=https://pypi.org/simple
+COPY --chown=isaac-sim:isaac-sim task/simulator/base-requirements.txt /tmp/base-requirements.txt
+RUN export PYTHONDONTWRITEBYTECODE=1 \
+    && /isaac-sim/python.sh -m pip install --no-cache-dir --no-deps --require-hashes --index-url "$PIP_INDEX_URL" -r /tmp/base-requirements.txt \
+    && rm /tmp/base-requirements.txt
+
+RUN export PYTHONDONTWRITEBYTECODE=1 SETUPTOOLS_SCM_PRETEND_VERSION_FOR_NVIDIA_CUROBO=0.8.0.post29.dev0 \
+    && /isaac-sim/python.sh -m pip install --no-cache-dir --no-deps --no-build-isolation --no-index -e /opt/curobo \
+    && SP="$(/isaac-sim/python.sh -c 'import sysconfig; print(sysconfig.get_paths()["purelib"])' 2>/dev/null | tail -1)" \
+    && for lib in cuda_nvrtc cuda_runtime; do \
+         mkdir -p "$SP/nvidia/$lib" \
+         && cp -r "/isaac-sim/exts/omni.isaac.ml_archive/pip_prebundle/nvidia/$lib/include" "$SP/nvidia/$lib/include"; \
+       done
+
+ENTRYPOINT ["bash"]
+CMD ["-c", "sleep infinity"]
