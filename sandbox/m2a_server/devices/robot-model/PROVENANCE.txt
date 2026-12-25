@@ -1,0 +1,12 @@
+Public ARX X5 robot geometry from fixed Mind2Act asset release
+ e50e5baa22cf5a96b70ddd86e0d6b3f9d2fd05a0, shared/robots/x5.
+The benchmark profile traces the robot to RoboDojo assets
+35efbc7dedfdbeeb6e95fb749bd885d73d483e41 (Apache-2.0).
+X5A.urdf SHA256: 7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423
+Only the URDF is distributed to the agent (no binary meshes).
+No task scene, instance, scorer, object pose or reference policy is included.
+
+public_fk.py is copied unchanged from mind2act-eval commit
+fdcab83c7e629b20d520cb521f2a1cce0ab87027,
+src/mind2act_eval/adapters/roboprobe_kinematics.py.
+robot_kinematics.py adds an explicit client-side scipy least-squares IK helper.

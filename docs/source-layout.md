@@ -31,6 +31,7 @@ actions, then calls the task scorer and writes the episode results.
 | Shared layout admission and budgets | `env_cfg/` and their readers `eval/public_layouts.py` and `eval/budgets.py` |
 | Simulator, assets, and shared robot behavior | `env/sim/`, `env/robot/`, and `env/variations/` |
 | Mind2Act tool Agent | `policies/m2a_agent.py`, with observation and tool input assembly in `policies/agent_input/` |
+| Coding-Agent HTTP sandbox, Docker images, and Harbor templates | `sandbox/` (`m2a_server/`, `docker/`, `harbor/`, `tools/`, `tests/`) |
 | Model transport and motion planning | `policies/roboprobe/` for the Agent and `policies/xpolicylab/` for end-to-end policies |
 | Dependency installation and container setup | `tools/` and `docker/` |
 | Runtime and Agent regression tests | `tests/` |

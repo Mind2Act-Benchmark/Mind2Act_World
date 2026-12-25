@@ -1,0 +1,12 @@
+bpy==4.3.0
+mujoco==4.2.0
+numpy==1.26.4
+usd-core==25.11
+scipy==1.17.1
+trimesh==5.2.6
+h5py==3.16.0
+pillow==13.0.0
+opencv-python-headless==4.11.0.86
+shapely==2.2.0
+pyyaml==6.0.5
+zstandard==0.26.0

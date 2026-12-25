@@ -1,0 +1,6 @@
+*
+!m2a_server/
+!docker/sim/
+docker/sim/Dockerfile
+docker/sim/Dockerfile.dockerignore
+**/__pycache__
