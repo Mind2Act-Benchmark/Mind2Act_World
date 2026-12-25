@@ -458,7 +458,7 @@ def test_summarize_mini_cli_seal_mode_filter_and_m1_scoring_version(tmp_path, mo
 
 
 def test_version_and_public_layouts_verify(monkeypatch):
-    assert mind2act_eval.__version__ == "1.0.7"
+    assert mind2act_eval.__version__ == "1.0.8"
 
     clean_spec = InstanceSpec.from_dict(REAL_PR1_CLEAN)
     random_spec = InstanceSpec.from_dict(REAL_PR1_RANDOM)
@@ -520,8 +520,10 @@ def test_version_and_public_layouts_verify(monkeypatch):
     patched_public[(val_row["task_id"], val_row["difficulty"], val_row["instance_id"])] = expected_val
     monkeypatch.setattr("mind2act_eval.public_layouts.catalogue", lambda: patched_public)
 
-    assert verify_public(synth_train_spec) == expected_train
-    assert verify_public(synth_val_spec) == expected_val
+    # The development cache must never authorize a replacement release digest.
+    for spec in (synth_train_spec, synth_val_spec):
+        with pytest.raises(ValueError, match="layout differs from the released example"):
+            verify_public(spec)
 
     mismatched_spec = InstanceSpec.from_dict({**synth_train_dict, "config": {"tampered": True}})
     with pytest.raises(ValueError, match="layout differs from the released example"):

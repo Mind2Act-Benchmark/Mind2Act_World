@@ -8,7 +8,7 @@ Mind2Act Mini World is an open subset for local training and evaluation: **8 tas
 | :-- | :-- | :-- |
 | Training dataset | [`Mind2Act-World/Mind2Act-Mini-Train`](https://huggingface.co/datasets/Mind2Act-World/Mind2Act-Mini-Train) | `1,200` HDF5 episodes (`8 tasks × 3 levels × 50 demos`, `339.70 GiB`) |
 | Evaluation assets | [`Mind2Act-World/Mind2Act-Mini-Assets`](https://huggingface.co/datasets/Mind2Act-World/Mind2Act-Mini-Assets) | `720` evaluation episodes (`8 tasks × 3 levels × 15 Clean + 15 Random`, `3.24 GiB` compressed across 9 `.tar.zst` archives) |
-| Evaluator & CLI | [`Mind2Act/Mind2Act_World`](https://github.com/Mind2Act/Mind2Act_World) | Episode runner, layout verification (`env_cfg/mini_layouts.json`), and `summarize-mini` CLI |
+| Evaluator & CLI | [`Mind2Act-Benchmark/Mind2Act_World`](https://github.com/Mind2Act-Benchmark/Mind2Act_World) | Episode runner, layout verification (`env_cfg/mini_layouts.json`), and `summarize-mini` CLI |
 
 ## 1. Tasks and Scale
 
@@ -59,10 +59,10 @@ hf download Mind2Act-World/Mind2Act-Mini-Assets --repo-type dataset --local-dir 
 
 For a single-task smoke check, you only need to extract `archives/shared-common.tar.zst` and the matching `archives/mini-<TASK>.tar.zst` inside `"$MINI_ASSETS"`.
 
-Install the [v1.0.7 evaluator wheel](https://github.com/Mind2Act/Mind2Act_World/releases/download/v1.0.7/mind2act_dev-1.0.7-py3-none-any.whl) (or the wheel bundled in "$MINI_ASSETS/code/"):
+Install the [v1.0.8 evaluator wheel](https://github.com/Mind2Act-Benchmark/Mind2Act_World/releases/download/v1.0.8/mind2act_dev-1.0.8-py3-none-any.whl) from GitHub.
 
 ```sh
-export MIND2ACT_WHEEL=/path/to/mind2act_dev-1.0.7-py3-none-any.whl
+export MIND2ACT_WHEEL=/path/to/mind2act_dev-1.0.8-py3-none-any.whl
 "$ISAAC_PYTHON" -m pip install "${MIND2ACT_WHEEL}[isaac,agent,g05]"
 ```
 

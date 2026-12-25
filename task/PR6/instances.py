@@ -1,6 +1,7 @@
 """Bind exact selected PR8 source bytes; public task ID is PR6."""
 import hashlib
 import json
+from mind2act_eval.public_layouts import validate_pr_scoring_version
 from mind2act_eval.scoring import SCORING_VERSION
 import math
 from pathlib import Path
@@ -82,8 +83,9 @@ def validate(spec):
     if c['source_config_sha256'] != digest(c['source_case']) or tuple(c['robot_rest']) != tuple(source_rest()):
         raise ValueError('PR6 frozen config/reset changed')
     instruction, recipe = public_inputs(spec.difficulty)
-    if c['instruction'] != instruction or c['goal_recipe'] != recipe or c['scoring_version'] != RULE_VERSION:
-        raise ValueError('PR6 public input/scoring version mismatch')
+    if c['instruction'] != instruction or c['goal_recipe'] != recipe:
+        raise ValueError('PR6 public input mismatch')
+    validate_pr_scoring_version(spec)
 
 
 def main():
