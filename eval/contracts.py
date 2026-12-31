@@ -11,7 +11,7 @@ from enum import Enum
 from math import isfinite
 from pathlib import Path
 from types import MappingProxyType
-from typing import Any, Mapping, Protocol
+from typing import Any, Mapping, Protocol, runtime_checkable
 
 from .scoring import SCORING_VERSION
 
@@ -430,6 +430,13 @@ class Simulator(Protocol):
     def world(self) -> Any: ...
     def step(self, *, render: bool) -> None: ...
     def close(self) -> None: ...
+
+
+@runtime_checkable
+class SnapshotableSimulator(Simulator, Protocol):
+    """Optional L2 state-checkpoint simulator protocol for counterfactual forking."""
+    def capture_state(self) -> Any: ...
+    def restore_state(self, snapshot: Any) -> None: ...
 
 
 class AssetResolver(Protocol):
