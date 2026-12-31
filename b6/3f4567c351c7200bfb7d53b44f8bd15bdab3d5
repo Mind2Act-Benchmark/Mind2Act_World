@@ -1,0 +1,34 @@
+eval/attribution.py
+  h_c76f4ec917e583 1-358
+eval/contracts.py
+  h_c76f4ec917e583 14,435-441
+eval/counterfactual_fork.py
+  h_c76f4ec917e583 1-490
+eval/invariance_eval.py
+  h_c76f4ec917e583 1-575
+eval/stl.py
+  h_c76f4ec917e583 1-724
+eval/vv_guard.py
+  h_c76f4ec917e583 1-640
+task/PR1/stl_spec.py
+  h_c76f4ec917e583 1-315
+task/PR5/stl_spec.py
+  h_c76f4ec917e583 1-513
+tests/test_axiom_attribution_and_invariance.py
+  h_c76f4ec917e583 1-466
+tests/test_axiom_stl_and_tasks.py
+  h_c76f4ec917e583 1-509
+tests/test_axiom_vv_and_fork.py
+  h_c76f4ec917e583 1-393
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b63f4567c351c7200bfb7d53b44f8bd15bdab3d5",
+  "prompts": {},
+  "humans": {
+    "h_c76f4ec917e583": {
+      "author": "TentacleCat <131333217+TentacleCat@users.noreply.github.com>"
+    }
+  }
+}
